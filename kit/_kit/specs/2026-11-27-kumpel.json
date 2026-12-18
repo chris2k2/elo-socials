@@ -1,0 +1,239 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Neu: Direktvergleich!",
+      "schlagzeile": "Bist du besser als dein Kumpel?",
+      "rot": "Kumpel?",
+      "teaser": "Spielstärke, alte Matches und gemeinsame Gegner – alles auf einen Blick."
+    },
+    "end": {
+      "frage": "Bist du besser als dein Kumpel?",
+      "rot": "Kumpel?",
+      "schick das": "deinem Kumpel"
+    },
+    "style": "panorama",
+    "source": "Stand 24.11.2026 · Namen anonymisiert",
+    "slides": [
+      {
+        "type": "duel",
+        "kicker": "Christian vs. Max",
+        "title": "Wer kennt *das?*",
+        "values": [
+          {
+            "value": "84 %",
+            "label": "Siegchance im **Einzel** – heute laut ELO"
+          },
+          {
+            "value": "4-8",
+            "label": "die **echte Bilanz** der beiden"
+          }
+        ],
+        "note": "Die 12 Duelle waren 2014–2017 – damals war Max der Favorit."
+      },
+      {
+        "type": "shot",
+        "kicker": "Direktvergleich",
+        "title": "Zwei Namen *eintippen*",
+        "src": "screens/kumpel-auswahl.png",
+        "maxH": 600
+      },
+      {
+        "type": "shot",
+        "kicker": "Siegchance je Disziplin",
+        "title": "Wer gewinnt *heute?*",
+        "src": "screens/kumpel-wahrscheinlichkeit.png",
+        "maxH": 600,
+        "cap": "Einzel, Doppel, Mixed – mit **ELO-Abstand.**"
+      },
+      {
+        "type": "shot",
+        "kicker": "Was wäre wenn …",
+        "title": "Was bringt dir *der Sieg?*",
+        "src": "screens/kumpel-was-waere-wenn.png",
+        "maxH": 600,
+        "cap": "Selbst ein Sieg in drei Sätzen kann ELO **kosten**, wenn du klarer Favorit bist."
+      },
+      {
+        "type": "shot",
+        "kicker": "Matches gegeneinander",
+        "title": "Und wer hat *gewonnen?*",
+        "src": "screens/kumpel-matches-top.png",
+        "maxH": 600,
+        "cap": "Alle Duelle mit Ergebnis – Bilanz hier: **4-8.**"
+      }
+    ]
+  },
+  "reel": {
+    "theme": "hell",
+    "progress": true,
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "Direktvergleich",
+        "headline": "Bist du besser als dein *Kumpel?*",
+        "sub": "Finde es heraus.",
+        "dur": 3.6
+      },
+      {
+        "type": "image",
+        "kicker": "Direktvergleich",
+        "title": "Zwei Namen *eintippen.*",
+        "src": "screens/kumpel-auswahl.png",
+        "dur": 4.2
+      },
+      {
+        "type": "image",
+        "title": "Gewinnst du *heute?*",
+        "src": "screens/kumpel-wahrscheinlichkeit.png",
+        "cap": "Laut ELO: **84 %** im Einzel.",
+        "dur": 5.0
+      },
+      {
+        "type": "image",
+        "title": "Was wäre, wenn du *gewinnst?*",
+        "src": "screens/kumpel-was-waere-wenn.png",
+        "cap": "Klarer Favorit? Dann gibt's nur wenig Punkte.",
+        "dur": 5.0
+      },
+      {
+        "type": "image",
+        "title": "Wie oft habt ihr schon *gespielt?*",
+        "src": "screens/kumpel-matches-top.png",
+        "dur": 4.6
+      },
+      {
+        "type": "image",
+        "title": "Und hast du auch mal *gewonnen?*",
+        "src": "screens/kumpel-bilanz.png",
+        "cap": "**4-8.** Damals war Max der Favorit.",
+        "dur": 4.4
+      },
+      {
+        "type": "outro",
+        "headline": "Und? Bist du besser als dein *Kumpel?*",
+        "cta": "Findet es heraus – Link in Bio"
+      }
+    ],
+    "sfx": [
+      [
+        "hook",
+        0.0,
+        0.15
+      ],
+      [
+        "whoosh",
+        3.27
+      ],
+      [
+        "tap",
+        3.8,
+        0
+      ],
+      [
+        "whoosh",
+        7.47
+      ],
+      [
+        "tap",
+        8.03,
+        0
+      ],
+      [
+        "tap_soft",
+        9.43,
+        2
+      ],
+      [
+        "whoosh",
+        12.47
+      ],
+      [
+        "tap",
+        13.03,
+        0
+      ],
+      [
+        "tap_soft",
+        14.43,
+        2
+      ],
+      [
+        "whoosh",
+        17.43
+      ],
+      [
+        "tap",
+        18.03,
+        0
+      ],
+      [
+        "whoosh",
+        22.07
+      ],
+      [
+        "tap",
+        22.63,
+        0
+      ],
+      [
+        "pop",
+        24.03
+      ],
+      [
+        "whoosh",
+        26.47
+      ],
+      [
+        "end",
+        26.95,
+        69
+      ],
+      [
+        "end",
+        27.45,
+        76
+      ],
+      [
+        "cta",
+        28.0
+      ]
+    ],
+    "stimme": [
+      [
+        0,
+        1.56,
+        0.1
+      ],
+      [
+        2.01,
+        4.01,
+        3.57
+      ],
+      [
+        4.41,
+        8.29,
+        7.17
+      ],
+      [
+        8.77,
+        12.87,
+        12.77
+      ],
+      [
+        13.33,
+        15.67,
+        17.73
+      ],
+      [
+        15.99,
+        19.52,
+        22.9
+      ],
+      [
+        19.94,
+        23.17,
+        26.77
+      ]
+    ]
+  }
+}

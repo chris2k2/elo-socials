@@ -1,0 +1,369 @@
+{
+ "carousel": {
+  "deck": {
+   "thema": "Neu auf der Vereinsseite!",
+   "schlagzeile": "Was eure Bilanz wirklich verrät",
+   "rot": "wirklich",
+   "teaser": "Neuer Reiter Statistik: Siegquote gegen Erwartung, Heim gegen Auswärts, Überraschungen."
+  },
+  "end": {
+   "frage": "Was zeigt eure Statistik?",
+   "rot": "eure",
+   "schick das": "deinem Mannschaftsführer"
+  },
+  "style": "panorama",
+  "source": "Stand 06.12.2026 · Beispielvereine · Namen anonymisiert",
+  "slides": [
+   {
+    "type": "shot",
+    "kicker": "Neuer Reiter Statistik",
+    "title": "Siegquote *gegen Erwartung*",
+    "src": "screens/vs-lim-tabelle.png",
+    "maxH": 640,
+    "cap": "Beispielverein, aktuelle Saison: im Doppel und Mixed unter, im Einzel über der Erwartung."
+   },
+   {
+    "type": "points",
+    "kicker": "So liest du die Tabelle",
+    "title": "Drei Spalten, *eine Frage*",
+    "points": [
+     "**Quote:** so viele Spiele habt ihr gewonnen.",
+     "**Erwartet:** so viele hätte eure ELO vorhergesagt.",
+     "**Über Erwartung:** die Differenz. Plus heißt, ihr spielt über euch hinaus."
+    ]
+   },
+   {
+    "type": "shot",
+    "kicker": "Heim und Auswärts",
+    "title": "Ist eure Halle *eine Festung?*",
+    "src": "screens/vs-festung-heim.png",
+    "maxH": 600,
+    "cap": "Roter Strich = Erwartung. Beispielverein: daheim 70 % gewonnen, erwartet waren 56 %."
+   },
+   {
+    "type": "shot",
+    "kicker": "Überraschungen",
+    "title": "Underdog-Siege und *enge Spiele*",
+    "src": "screens/vs-ueberraschungen.png",
+    "maxH": 600,
+    "cap": "Wie oft schlagt ihr Favoriten, und wie laufen eure Drei-Satz-Spiele?"
+   }
+  ]
+ },
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Neu auf der Vereinsseite",
+    "headline": "Warum wir jetzt wieder mehr *Doppel* spielen!",
+    "dur": 3.0
+   },
+   {
+    "type": "custom",
+    "script": "custom/bildfolge.js",
+    "name": "bildfolge",
+    "dur": 4.6,
+    "title": "Neuer Reiter *Statistik*",
+    "imgW": 1242,
+    "imgH": 1485,
+    "W": 760,
+    "frames": [
+     {
+      "src": "screens/vs-lim-tabelle.png",
+      "at": 0
+     }
+    ],
+    "marks": [
+     {
+      "r": [
+       264,
+       48,
+       153,
+       86
+      ],
+      "at": 0.9,
+      "puls": true
+     }
+    ],
+    "cap": "Siegquote gegen Erwartung, *für jede Disziplin.*",
+    "capAt": 1.6
+   },
+   {
+    "type": "custom",
+    "script": "custom/bildfolge.js",
+    "name": "bildfolge",
+    "dur": 6.2,
+    "title": "Im *Doppel* unter Erwartung",
+    "imgW": 1242,
+    "imgH": 1485,
+    "W": 760,
+    "frames": [
+     {
+      "src": "screens/vs-lim-tabelle.png",
+      "at": 0
+     }
+    ],
+    "marks": [
+     {
+      "r": [
+       48,
+       851,
+       1146,
+       119
+      ],
+      "at": 0.8
+     },
+     {
+      "r": [
+       48,
+       998,
+       1146,
+       119
+      ],
+      "at": 1.4
+     },
+     {
+      "r": [
+       48,
+       1145,
+       1146,
+       119
+      ],
+      "at": 2.0
+     },
+     {
+      "r": [
+       48,
+       557,
+       1146,
+       119
+      ],
+      "at": 3.2,
+      "farbe": "navy"
+     }
+    ],
+    "cap": "Im Einzel dagegen *über* Erwartung.",
+    "capAt": 3.4
+   },
+   {
+    "type": "lines",
+    "kicker": "So liest du's · Herrendoppel",
+    "lines": [
+     "Gewonnen *45 %*",
+     "Erwartet 54 %",
+     {
+      "text": "Unter Erwartung *9,3 %*"
+     }
+    ],
+    "cap": "Erwartet = was eure ELO vorhergesagt hätte.",
+    "size": 130,
+    "dur": 5.2
+   },
+   {
+    "type": "custom",
+    "script": "custom/bildfolge.js",
+    "name": "bildfolge",
+    "dur": 5.6,
+    "title": "Side-Quest: Wer muss *mehr miteinander* spielen?",
+    "imgW": 1242,
+    "imgH": 1614,
+    "W": 640,
+    "frames": [
+     {
+      "src": "screens/vs-lim-paarungen-unten.png",
+      "at": 0
+     }
+    ],
+    "marks": [
+     {
+      "r": [
+       686,
+       518,
+       350,
+       80
+      ],
+      "at": 0.9
+     },
+     {
+      "r": [
+       62,
+       1335,
+       1118,
+       230
+      ],
+      "at": 2.0,
+      "puls": true
+     }
+    ],
+    "cap": "Ganz unten: *5–15*, fast 8 Siege waren erwartet.",
+    "capAt": 2.6
+   },
+   {
+    "type": "outro",
+    "headline": "Wo verliert *euer* Verein Punkte?",
+    "dur": 4.2
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Warum wir jetzt wieder mehr Doppel spielen!"
+   ],
+   [
+    3.2,
+    "Neu auf der Vereinsseite: der Reiter Statistik."
+   ],
+   [
+    7.7,
+    "Im Doppel und Mixed gewinnen wir weniger, als unsere Elo erwarten lässt. Im Einzel mehr."
+   ],
+   [
+    14.0,
+    "Herrendoppel: fünfundvierzig Prozent gewonnen, vierundfünfzig erwartet. Minus neun."
+   ],
+   [
+    19.2,
+    "Side-Quest: Welches Paar bleibt unter Erwartung? Die müssen mehr miteinander spielen."
+   ],
+   [
+    24.8,
+    "Wo verliert euer Verein Punkte? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "whoosh",
+    2.87
+   ],
+   [
+    "tap",
+    3.9,
+    1
+   ],
+   [
+    "tap_soft",
+    4.6,
+    2
+   ],
+   [
+    "whoosh",
+    7.47
+   ],
+   [
+    "tap",
+    8.4,
+    0
+   ],
+   [
+    "tap",
+    9.0,
+    1
+   ],
+   [
+    "tap",
+    9.6,
+    2
+   ],
+   [
+    "tap_soft",
+    10.8,
+    2
+   ],
+   [
+    "whoosh",
+    13.67
+   ],
+   [
+    "tap",
+    14.0,
+    0
+   ],
+   [
+    "tap",
+    15.3,
+    1
+   ],
+   [
+    "pop",
+    16.6
+   ],
+   [
+    "whoosh",
+    18.87
+   ],
+   [
+    "tap",
+    19.9,
+    0
+   ],
+   [
+    "tap",
+    20.8,
+    2
+   ],
+   [
+    "tap_soft",
+    21.4,
+    2
+   ],
+   [
+    "whoosh",
+    24.47
+   ],
+   [
+    "end",
+    24.7,
+    69
+   ],
+   [
+    "end",
+    25.4,
+    76
+   ],
+   [
+    "cta",
+    25.6
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    2.46,
+    0.1
+   ],
+   [
+    18.57898,
+    21.64898,
+    3.2
+   ],
+   [
+    3.08,
+    8.76,
+    7.7
+   ],
+   [
+    9.39,
+    15.34,
+    13.9,
+    1.18
+   ],
+   [
+    33.82898,
+    39.068979999999996,
+    19.3
+   ],
+   [
+    39.36898,
+    42.428979999999996,
+    24.8
+   ]
+  ]
+ }
+}

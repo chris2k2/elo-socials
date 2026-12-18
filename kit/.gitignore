@@ -1,0 +1,6 @@
+_kit/arbeit/
+output/
+posted/
+__pycache__/
+_kit/state.json
+*.pyc

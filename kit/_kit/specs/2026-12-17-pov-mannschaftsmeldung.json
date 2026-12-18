@@ -1,0 +1,879 @@
+{
+ "carousel": {
+  "deck": {
+   "thema": "Die Rangliste",
+   "schlagzeile": "POV: Sportwart vor der Rückrunde",
+   "rot": "Rückrunde",
+   "teaser": "Eine Excel-Liste, ein Gruppenchat und ganz viele Meinungen."
+  },
+  "end": {
+   "frage": "Seid ihr das?",
+   "rot": "das?",
+   "schick das": "deinem Mannschaftsführer"
+  },
+  "style": "panorama",
+  "source": "Beispieldaten · Namen erfunden",
+  "slides": [
+   {
+    "type": "shot",
+    "kicker": "Der Vorschlag",
+    "title": "Rangliste_final_*v3*.xlsx",
+    "src": "screens/pov-k-4.55.png",
+    "maxH": 560,
+    "cap": "Kaum verschickt, schon geht's los."
+   },
+   {
+    "type": "shot",
+    "kicker": "Zwei Minuten später",
+    "title": "Die *Diskussion*",
+    "src": "screens/pov-k-12.0.png",
+    "maxH": 560,
+    "cap": "Training, Urlaub, Stadtmeister. Jeder hat ein Argument."
+   },
+   {
+    "type": "shot",
+    "kicker": "Fünf Minuten später",
+    "title": "47 *ungelesene* Nachrichten",
+    "src": "screens/pov-k-17.4.png",
+    "maxH": 560,
+    "cap": "Bis der Sportwart schreibt: Leute..."
+   },
+   {
+    "type": "shot",
+    "kicker": "Plan B",
+    "title": "Wer spielt *wirklich* wie stark?",
+    "src": "screens/pov-k-23.9.png",
+    "maxH": 560,
+    "cap": "badminton-elo.de → Vereinsname → unten auf **Rangliste**"
+   },
+   {
+    "type": "shot",
+    "kicker": "Zurück in der Gruppe",
+    "title": "*So?*",
+    "src": "screens/pov-k-30.3.png",
+    "maxH": 560,
+    "cap": "Zehn Daumen. Tim als Letzter."
+   }
+  ]
+ },
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/pov-chat.js",
+    "name": "pov-handy",
+    "dur": 30.5,
+    "t0": 0.0,
+    "chat": [
+     {
+      "me": true,
+      "kind": "file",
+      "text": "Hier mal ein Vorschlag für die Rangliste.",
+      "file": "Rangliste_final_v3.xlsx",
+      "rows": [
+       "Chris",
+       "Andi",
+       "Tim",
+       "Michi",
+       "Jens",
+       "Olli"
+      ],
+      "at": 0.15
+     },
+     {
+      "who": "Tim",
+      "text": "Ich schlag Andi im Training!",
+      "at": 4.6
+     },
+     {
+      "who": "Andi",
+      "text": "Und ich Chris. Der hat dich letzte Woche zerlegt.",
+      "at": 6.3
+     },
+     {
+      "who": "Michi",
+      "text": "Wer ist nochmal Stadtmeister? 💪🏸",
+      "at": 9.2
+     },
+     {
+      "who": "Tim",
+      "text": "Da war Andi krank und ich im Urlaub!!!",
+      "at": 11.2
+     },
+     {
+      "me": true,
+      "text": "Leute...",
+      "at": 16.75
+     },
+     {
+      "me": true,
+      "kind": "link",
+      "title": "BC Musterhausen | Badminton ELO",
+      "url": "badminton-elo.de/clubs/bc-musterhausen",
+      "img": "screens/pov-verein-voll.png",
+      "at": 26.15
+     },
+     {
+      "me": true,
+      "text": "So?",
+      "at": 26.6,
+      "reacts": [
+       [
+        27.6,
+        "👍"
+       ],
+       [
+        27.8,
+        "👍"
+       ],
+       [
+        27.95,
+        "👍"
+       ],
+       [
+        28.1,
+        "👍"
+       ],
+       [
+        28.22,
+        "👍"
+       ],
+       [
+        28.34,
+        "👍"
+       ],
+       [
+        28.46,
+        "👍"
+       ],
+       [
+        28.58,
+        "👍"
+       ],
+       [
+        28.95,
+        "💪"
+       ],
+       [
+        29.9,
+        "👍"
+       ]
+      ]
+     }
+    ],
+    "flut": {
+     "from": 13.5,
+     "to": 16.3,
+     "stop": 16.5,
+     "count": 47,
+     "g0": 0.55,
+     "blurFrom": 14.6,
+     "texts": [
+      [
+       "Tim",
+       "Lass das nächste Woche ausspielen!!"
+      ],
+      [
+       "Andi",
+       "Da kann ich nicht ... Übernächste Woche?"
+      ],
+      [
+       "Lena",
+       "Wer kommt heute ins Training?"
+      ],
+      [
+       "Jens",
+       "Platz 7? Ernsthaft?"
+      ],
+      [
+       "Sabine",
+       "Wer hat das denn gemacht?"
+      ],
+      [
+       "Kathi",
+       "Die Liste ist ein Witz."
+      ],
+      [
+       "Basti",
+       "Ich hatte Rücken!"
+      ],
+      [
+       "Uwe",
+       "Früher war ich Platz 2."
+      ],
+      [
+       "Nina",
+       "Und wo bin ich?"
+      ],
+      [
+       "Steffi",
+       "Nach welcher Logik bitte?"
+      ],
+      [
+       "Olli",
+       "Hat jemand meinen Schläger gesehen?"
+      ],
+      [
+       "Jens",
+       "Dann spiel ich halt gar nicht."
+      ],
+      [
+       "Julia",
+       "Wer bringt heute Bälle mit?"
+      ],
+      [
+       "Olli",
+       "Gegen den verlier ich nie."
+      ],
+      [
+       "Uwe",
+       "Ich sag da jetzt nichts zu."
+      ],
+      [
+       "Sabine",
+       "Weihnachtsfeier am 20., wer ist dabei?"
+      ],
+      [
+       "Basti",
+       "Excel. Im Ernst?"
+      ],
+      [
+       "Kathi",
+       "Halle 2 ist heute zu!"
+      ],
+      [
+       "Uwe",
+       "Doch, ich sag was."
+      ]
+     ],
+     "names": [
+      "Sabine",
+      "Jens",
+      "Lena",
+      "Olli",
+      "Kathi",
+      "Basti",
+      "Steffi",
+      "Uwe",
+      "Nina",
+      "Julia",
+      "Markus",
+      "Andi"
+     ]
+    },
+    "gruppe": "BC Musterhausen",
+    "mitglieder": "Andi, Michi, Tim, du und 9 weitere",
+    "url": "badminton-elo.de",
+    "club": "BC Musterhausen",
+    "start": {
+     "src": "screens/pov-start.png",
+     "offset": 270,
+     "field": [
+      62,
+      592
+     ],
+     "fieldW": 330
+    },
+    "verein": {
+     "src": "screens/pov-verein-voll.png",
+     "scrollTo": 905,
+     "row1": 1042
+    },
+    "swipe": [
+     18.0,
+     19.0
+    ],
+    "zurueck": [
+     25.7,
+     26.1
+    ],
+    "tabs": {
+     "url": [
+      19.05,
+      19.85
+     ],
+     "club": [
+      20.55,
+      21.15
+     ],
+     "go": 21.25,
+     "scroll": [
+      21.65,
+      23.0
+     ],
+     "hl": 23.2,
+     "sheet": 24.8,
+     "ziel": 25.45
+    },
+    "taps": [
+     [
+      21.25,
+      452,
+      919
+     ],
+     [
+      24.65,
+      444,
+      1148
+     ],
+     [
+      25.45,
+      115,
+      962
+     ]
+    ],
+    "pov": [
+     "POV:",
+     "Sportwart vor der",
+     "*Rückrunde*"
+    ],
+    "povBis": 4.2,
+    "povSize": 86,
+    "povTop": 150
+   },
+   {
+    "type": "outro",
+    "headline": "Seid ihr *das?*",
+    "path": "Schick das deinem **Mannschaftsführer.**",
+    "pathSize": 46,
+    "dur": 4.5,
+    "cta": "Macht's einfacher – Link in Bio",
+    "ctaSize": 40
+   }
+  ],
+  "sprechtext": [
+   [
+    0.4,
+    "Hier mal ein Vorschlag für die Rangliste."
+   ],
+   [
+    4.6,
+    "Ich schlag Andi im Training!"
+   ],
+   [
+    6.3,
+    "Und ich Chris. Der hat dich letzte Woche zerlegt."
+   ],
+   [
+    9.2,
+    "Wer ist nochmal Stadtmeister?"
+   ],
+   [
+    11.2,
+    "Da war Andi krank und ich im Urlaub!"
+   ],
+   [
+    16.8,
+    "Leute ..."
+   ],
+   [
+    19.0,
+    "Okay. Dann halt so."
+   ],
+   [
+    20.7,
+    "Da steht, wie stark jeder wirklich spielt."
+   ],
+   [
+    23.25,
+    "Ach, Michi."
+   ],
+   [
+    24.6,
+    "Diskutiert das mit der Rangliste."
+   ],
+   [
+    26.65,
+    "So?"
+   ],
+   [
+    30.6,
+    "Seid ihr das? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.3
+   ],
+   [
+    "pop",
+    0.15
+   ],
+   [
+    "pop",
+    4.6
+   ],
+   [
+    "pop",
+    6.3
+   ],
+   [
+    "pop",
+    9.2
+   ],
+   [
+    "pop",
+    11.2
+   ],
+   [
+    "pop",
+    13.5
+   ],
+   [
+    "pop",
+    14.05
+   ],
+   [
+    "pop",
+    14.491
+   ],
+   [
+    "pop",
+    14.845
+   ],
+   [
+    "pop",
+    15.129
+   ],
+   [
+    "pop",
+    15.356
+   ],
+   [
+    "pop",
+    15.539
+   ],
+   [
+    "pop",
+    15.685
+   ],
+   [
+    "pop",
+    15.802
+   ],
+   [
+    "pop",
+    15.896
+   ],
+   [
+    "pop",
+    15.972
+   ],
+   [
+    "pop",
+    16.033
+   ],
+   [
+    "pop",
+    16.081
+   ],
+   [
+    "pop",
+    16.12
+   ],
+   [
+    "tap_soft",
+    16.151,
+    2
+   ],
+   [
+    "tap_soft",
+    16.176,
+    3
+   ],
+   [
+    "tap_soft",
+    16.196,
+    4
+   ],
+   [
+    "tap_soft",
+    16.213,
+    5
+   ],
+   [
+    "tap_soft",
+    16.225,
+    6
+   ],
+   [
+    "tap_soft",
+    16.236,
+    2
+   ],
+   [
+    "tap_soft",
+    16.244,
+    3
+   ],
+   [
+    "tap_soft",
+    16.251,
+    4
+   ],
+   [
+    "tap_soft",
+    16.256,
+    5
+   ],
+   [
+    "tap_soft",
+    16.26,
+    6
+   ],
+   [
+    "tap_soft",
+    16.264,
+    2
+   ],
+   [
+    "tap_soft",
+    16.267,
+    3
+   ],
+   [
+    "tap_soft",
+    16.269,
+    4
+   ],
+   [
+    "tap_soft",
+    16.271,
+    5
+   ],
+   [
+    "tap_soft",
+    16.272,
+    6
+   ],
+   [
+    "tap_soft",
+    16.273,
+    2
+   ],
+   [
+    "tap_soft",
+    16.274,
+    3
+   ],
+   [
+    "tap_soft",
+    16.275,
+    4
+   ],
+   [
+    "tap_soft",
+    16.275,
+    5
+   ],
+   [
+    "tap_soft",
+    16.276,
+    6
+   ],
+   [
+    "tap_soft",
+    16.276,
+    2
+   ],
+   [
+    "tap_soft",
+    16.277,
+    3
+   ],
+   [
+    "tap_soft",
+    16.277,
+    4
+   ],
+   [
+    "tap_soft",
+    16.277,
+    5
+   ],
+   [
+    "tap_soft",
+    16.277,
+    6
+   ],
+   [
+    "tap_soft",
+    16.277,
+    2
+   ],
+   [
+    "tap_soft",
+    16.277,
+    3
+   ],
+   [
+    "tap_soft",
+    16.277,
+    4
+   ],
+   [
+    "tap_soft",
+    16.278,
+    5
+   ],
+   [
+    "tap_soft",
+    16.278,
+    6
+   ],
+   [
+    "tap_soft",
+    16.278,
+    2
+   ],
+   [
+    "tap_soft",
+    16.278,
+    3
+   ],
+   [
+    "tap_soft",
+    16.278,
+    4
+   ],
+   [
+    "pop",
+    16.75
+   ],
+   [
+    "whoosh",
+    18.2,
+    0.25
+   ],
+   [
+    "typing",
+    [
+     19.05,
+     19.1,
+     19.15,
+     19.2,
+     19.25,
+     19.3,
+     19.35,
+     19.4,
+     19.45,
+     19.5,
+     19.55,
+     19.6,
+     19.65,
+     19.7,
+     19.75,
+     19.8
+    ]
+   ],
+   [
+    "typing",
+    [
+     20.55,
+     20.59,
+     20.63,
+     20.67,
+     20.71,
+     20.75,
+     20.79,
+     20.83,
+     20.87,
+     20.91,
+     20.95,
+     20.99,
+     21.03,
+     21.07,
+     21.11
+    ]
+   ],
+   [
+    "click",
+    21.25
+   ],
+   [
+    "swell",
+    21.65,
+    1.3
+   ],
+   [
+    "pop",
+    23.2
+   ],
+   [
+    "click",
+    24.65
+   ],
+   [
+    "click",
+    25.45
+   ],
+   [
+    "whoosh",
+    25.75,
+    0.25
+   ],
+   [
+    "pop",
+    26.15
+   ],
+   [
+    "pop",
+    26.6
+   ],
+   [
+    "pop",
+    27.6
+   ],
+   [
+    "pop",
+    27.8
+   ],
+   [
+    "pop",
+    27.95
+   ],
+   [
+    "pop",
+    28.1
+   ],
+   [
+    "pop",
+    28.22
+   ],
+   [
+    "pop",
+    28.34
+   ],
+   [
+    "pop",
+    28.46
+   ],
+   [
+    "pop",
+    28.58
+   ],
+   [
+    "pop",
+    28.95
+   ],
+   [
+    "pop",
+    29.9
+   ],
+   [
+    "whoosh",
+    30.4
+   ],
+   [
+    "end",
+    30.6,
+    76
+   ],
+   [
+    "cta",
+    31.3
+   ]
+  ],
+  "musik": {
+   "grid": 0,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     2,
+     "groove"
+    ],
+    [
+     13.5,
+     "lift"
+    ],
+    [
+     16.5,
+     "break"
+    ],
+    [
+     18.2,
+     "groove"
+    ],
+    [
+     27.5,
+     "lift"
+    ],
+    [
+     30.5,
+     "outro"
+    ]
+   ],
+   "pegel": 0.35
+  },
+  "stimme": [
+   [
+    0.1,
+    2.05,
+    0.4
+   ],
+   [
+    2.35,
+    4.15,
+    4.6
+   ],
+   [
+    4.3,
+    7.4,
+    6.3,
+    1.05
+   ],
+   [
+    23.639,
+    25.239,
+    9.2
+   ],
+   [
+    9.45,
+    11.9,
+    11.2
+   ],
+   [
+    12.25,
+    13.25,
+    16.8
+   ],
+   [
+    25.589,
+    27.239,
+    19.0
+   ],
+   [
+    27.639,
+    29.989,
+    20.7
+   ],
+   [
+    30.239,
+    31.489,
+    23.25
+   ],
+   [
+    31.639,
+    33.339,
+    24.6
+   ],
+   [
+    19.8,
+    20.2,
+    26.65
+   ],
+   [
+    33.513,
+    35.942,
+    30.6
+   ]
+  ]
+ }
+}

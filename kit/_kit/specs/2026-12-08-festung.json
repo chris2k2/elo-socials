@@ -1,0 +1,611 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/festungsliste.js",
+    "name": "festungsliste",
+    "headline": "Jeder nennt seine Halle eine *Festung.*",
+    "sub": "Nur *2 von 54* haben recht.",
+    "foot": "54 Vereine aus 1. BL, 2. BL und Regionalliga · Heimspiele seit 01.09.2026",
+    "clubs": [
+     [
+      "BC PreussenPark",
+      "festung"
+     ],
+     [
+      "SG Rheinhessen",
+      "festung"
+     ],
+     [
+      "TuS Geretsried",
+      "burg"
+     ],
+     [
+      "BV RW Wesel",
+      "burg"
+     ],
+     [
+      "TuS Schwanheim",
+      "burg"
+     ],
+     [
+      "1. BC Beuel",
+      "burg"
+     ],
+     [
+      "TV Hofheim",
+      "burg"
+     ],
+     [
+      "SV Fun-Ball Dortelweil",
+      "burg"
+     ],
+     [
+      "TSV Neuhausen-Nymphenburg",
+      "burg"
+     ],
+     [
+      "1. CfB Köln",
+      "haus"
+     ],
+     [
+      "TSV Niederwürschnitz",
+      "haus"
+     ],
+     [
+      "PSV Saar",
+      "haus"
+     ],
+     [
+      "SC Union Lüdinghausen",
+      "haus"
+     ],
+     [
+      "TuS Metzingen",
+      "haus"
+     ],
+     [
+      "SV Berliner Brauereien",
+      "haus"
+     ],
+     [
+      "BV Gifhorn",
+      "haus"
+     ],
+     [
+      "1. BC Recklinghausen",
+      "haus"
+     ],
+     [
+      "TSV Freystadt",
+      "haus"
+     ],
+     [
+      "1. BC Saarbrücken-Bischmisheim",
+      "haus"
+     ],
+     [
+      "HSG DHfK Leipzig",
+      "haus"
+     ],
+     [
+      "TV Mainz-Zahlbach",
+      "haus"
+     ],
+     [
+      "TSV Haunstetten",
+      "haus"
+     ],
+     [
+      "Gladbecker FC",
+      "haus"
+     ],
+     [
+      "SG Schorndorf",
+      "haus"
+     ],
+     [
+      "SSV WBG Bochum",
+      "haus"
+     ],
+     [
+      "BC Hohenlimburg",
+      "haus"
+     ],
+     [
+      "VfB GW Mülheim",
+      "haus"
+     ],
+     [
+      "TV Dillingen",
+      "haus"
+     ],
+     [
+      "BC Offenburg",
+      "haus"
+     ],
+     [
+      "Horner TV",
+      "haus"
+     ],
+     [
+      "Spvgg Sterkrade-Nord",
+      "haus"
+     ],
+     [
+      "SV Fortuna Regensburg",
+      "haus"
+     ],
+     [
+      "Blau-Weiss Wittorf-NMS",
+      "haus"
+     ],
+     [
+      "TV Witzhelden",
+      "haus"
+     ],
+     [
+      "TSV Tempelhof-Mariendorf",
+      "haus"
+     ],
+     [
+      "TV Refrath",
+      "haus"
+     ],
+     [
+      "BSV Eggenstein-Leopoldshafen",
+      "haus"
+     ],
+     [
+      "SV GutsMuths Jena",
+      "haus"
+     ],
+     [
+      "TSV Trittau",
+      "haus"
+     ],
+     [
+      "OSC München",
+      "haus"
+     ],
+     [
+      "SV Lohhof",
+      "haus"
+     ],
+     [
+      "SG Hammer/Molfsee",
+      "haus"
+     ],
+     [
+      "SG VfB/SC Peine",
+      "haus"
+     ],
+     [
+      "1. BV Mülheim",
+      "haus"
+     ],
+     [
+      "TV Marktheidenfeld",
+      "haus"
+     ],
+     [
+      "STC Blau-Weiss Solingen",
+      "haus"
+     ],
+     [
+      "SpVgg Mössingen",
+      "hütte"
+     ],
+     [
+      "1. BV Maintal",
+      "hütte"
+     ],
+     [
+      "TSV Neubiberg-Ottobrunn",
+      "hütte"
+     ],
+     [
+      "ESV Flügelrad Nürnberg",
+      "hütte"
+     ],
+     [
+      "BC Remagen",
+      "hütte"
+     ],
+     [
+      "1. BC Wipperfeld",
+      "hütte"
+     ],
+     [
+      "TB Andernach",
+      "hütte"
+     ],
+     [
+      "TSV Diedorf",
+      "zelt"
+     ]
+    ],
+    "dur": 6.0,
+    "headSize": 88,
+    "subSize": 66,
+    "subAt": 3.6,
+    "pulseAt": 3.7,
+    "elimFrom": 1.0,
+    "elimStep": 0.65,
+    "spread": 0.4
+   },
+   {
+    "type": "custom",
+    "script": "custom/heimbalken.js",
+    "name": "heimbalken",
+    "kicker": "SG Rheinhessen, 101 Heimspiele",
+    "title": "Mehr als *erwartet?*",
+    "won": 79,
+    "exp": 66,
+    "doubt": "Stark? Oder nur *schwache Gegner*?",
+    "wonLabel": "Daheim gewonnen",
+    "expLabel": "Erwartet, mit Heimvorteil",
+    "badge": "eine *Festung*",
+    "fillAt": 0.3,
+    "doubtAt": 3.4,
+    "expAt": 5.9,
+    "gapAt": 10.55,
+    "badgeAt": 15.3,
+    "dur": 16.4
+   },
+   {
+    "type": "custom",
+    "script": "custom/stufen.js",
+    "name": "stufen",
+    "kicker": "Heimstärke aller Vereine",
+    "title": "Ist *+13* viel?",
+    "dur": 6.8,
+    "at": 0.5,
+    "step": 0.4,
+    "rows": [
+     {
+      "name": "Festung",
+      "range": "ab +12",
+      "share": 8,
+      "hl": true
+     },
+     {
+      "name": "Burg",
+      "range": "+6 bis +12",
+      "share": 17
+     },
+     {
+      "name": "Haus",
+      "range": "±6",
+      "share": 49
+     },
+     {
+      "name": "Hütte",
+      "range": "−12 bis −6",
+      "share": 15
+     },
+     {
+      "name": "Zelt",
+      "range": "unter −12",
+      "share": 10
+     }
+    ],
+    "cap": "Anteil der Vereine mit mind. 20 Heimspielen, aktuelle Saison."
+   },
+   {
+    "type": "image",
+    "kicker": "Eure Zahl steht auf der Vereinsseite",
+    "src": "screens/vs-festung-heim.png",
+    "dur": 2.2
+   },
+   {
+    "type": "outro",
+    "headline": "Wie stark seid ihr *daheim*?",
+    "path": "Vereinsseite → *Statistik*",
+    "pathAt": 0.3,
+    "dur": 3.5
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Jeder nennt seine Halle eine Festung."
+   ],
+   [
+    3.45,
+    "Nur zwei von vierundfünfzig haben recht."
+   ],
+   [
+    6.1,
+    "SG Rheinhessen gewinnt daheim neunundsiebzig Prozent. Stark? Oder waren die Gegner schwach?"
+   ],
+   [
+    11.95,
+    "Elo erwartet sechsundsechzig. Der normale Heimvorteil ist schon eingerechnet."
+   ],
+   [
+    16.55,
+    "Dreizehn Prozentpunkte besser als erwartet. Das ist die wahre Heimstärke. Eine Festung."
+   ],
+   [
+    22.5,
+    "Ist plus dreizehn viel? Über alle Vereine: Die Hälfte ist ein Haus. Nur acht Prozent sind eine Festung."
+   ],
+   [
+    29.3,
+    "Eure Zahl steht auf der Vereinsseite."
+   ],
+   [
+    31.5,
+    "Wie stark seid ihr daheim? Schaut nach. Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "tap",
+    1.0,
+    0
+   ],
+   [
+    "tap",
+    1.65,
+    1
+   ],
+   [
+    "tap",
+    2.3,
+    2
+   ],
+   [
+    "tap",
+    2.95,
+    3
+   ],
+   [
+    "tap_soft",
+    3.6,
+    2
+   ],
+   [
+    "pop",
+    3.7
+   ],
+   [
+    "whoosh",
+    5.87,
+    0.1
+   ],
+   [
+    "ticks",
+    6.3,
+    7.3
+   ],
+   [
+    "tap_soft",
+    9.4,
+    1
+   ],
+   [
+    "tap_soft",
+    11.9,
+    2
+   ],
+   [
+    "ticks",
+    12.0,
+    13.0
+   ],
+   [
+    "pop",
+    16.55
+   ],
+   [
+    "tap",
+    21.3,
+    2
+   ],
+   [
+    "whoosh",
+    22.27,
+    0.1
+   ],
+   [
+    "tap",
+    23.13,
+    0
+   ],
+   [
+    "tap",
+    23.53,
+    1
+   ],
+   [
+    "tap",
+    23.93,
+    2
+   ],
+   [
+    "tap",
+    24.33,
+    3
+   ],
+   [
+    "tap",
+    24.73,
+    0
+   ],
+   [
+    "tap_soft",
+    25.2,
+    1
+   ],
+   [
+    "whoosh",
+    29.07,
+    0.1
+   ],
+   [
+    "tap_soft",
+    29.35,
+    1
+   ],
+   [
+    "whoosh",
+    31.27,
+    0.1
+   ],
+   [
+    "end",
+    32.23,
+    69
+   ],
+   [
+    "cta",
+    32.53
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    2.04,
+    0.1
+   ],
+   [
+    2.44,
+    4.95,
+    3.45
+   ],
+   [
+    5.43,
+    11.41,
+    6.1,
+    1.06
+   ],
+   [
+    11.86,
+    16.52,
+    11.95,
+    1.06
+   ],
+   [
+    16.86,
+    22.76,
+    16.55,
+    1.06
+   ],
+   [
+    23.19,
+    30.06,
+    22.5,
+    1.06
+   ],
+   [
+    30.45,
+    32.29,
+    29.3
+   ],
+   [
+    32.72,
+    36.0,
+    31.5
+   ]
+  ]
+ },
+ "carousel": {
+  "deck": {
+   "thema": "Die Rangliste",
+   "schlagzeile": "Nur 2 von 54 Hallen sind Festungen",
+   "rot": "Festungen",
+   "teaser": "Heimstärke: Wie viel öfter ihr daheim gewinnt, als ELO erwartet."
+  },
+  "end": {
+   "frage": "Wie stark seid ihr daheim?",
+   "rot": "daheim",
+   "schick das": "deinem Mannschaftsführer"
+  },
+  "style": "panorama",
+  "source": "Stand 14.12.2026 · Heimspiele seit 01.09.2026",
+  "slides": [
+   {
+    "type": "versus",
+    "kicker": "SG Rheinhessen, 101 Heimspiele",
+    "a": "Daheim gewonnen",
+    "b": "Erwartet",
+    "va": "79 %",
+    "vb": "66 %",
+    "line": "*+13:* eine Festung",
+    "label": "Der normale Heimvorteil ist in der Erwartung schon eingerechnet. Heimstärke ist, was ihr darüber hinaus holt."
+   },
+   {
+    "type": "stat",
+    "kicker": "Die zweite Festung: BC PreussenPark",
+    "value": "27 von 28",
+    "unit": "Heimspielen *gewonnen*",
+    "label": "Erwartet waren 65 %. Das macht +31,7, aus bisher nur 28 Heimspielen."
+   },
+   {
+    "type": "list",
+    "kicker": "Heimstärke, 1. BL bis Regionalliga",
+    "title": "Die Festungen und die *besten Burgen*",
+    "boards": [
+     {
+      "label": "Festungen",
+      "rows": [
+       [
+        "BC PreussenPark",
+        "+31,7"
+       ],
+       [
+        "SG Rheinhessen",
+        "+13,0"
+       ]
+      ]
+     },
+     {
+      "label": "Die besten Burgen",
+      "rows": [
+       [
+        "TuS Geretsried",
+        "+10,6"
+       ],
+       [
+        "BV RW Wesel",
+        "+10,0"
+       ],
+       [
+        "TuS Schwanheim",
+        "+9,9"
+       ],
+       [
+        "1. BC Beuel",
+        "+9,2"
+       ],
+       [
+        "TV Hofheim",
+        "+7,9"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "type": "points",
+    "kicker": "Die 54 Vereine",
+    "title": "Alle 54 *Hallen*",
+    "points": [
+     "**Festung** ab +12: 2 Vereine. **Burg** +6 bis +12: 7 Vereine.",
+     "**Haus**, ±6: 37 Vereine. Die meisten Hallen sind also ganz normal.",
+     "**Hütte** −12 bis −6: 7 Vereine. **Zelt** unter −12: 1 Verein."
+    ]
+   }
+  ]
+ }
+}

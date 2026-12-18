@@ -1,0 +1,201 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Die Rangliste",
+      "schlagzeile": "Wie gut spielst du wirklich?",
+      "rot": "wirklich?",
+      "teaser": "Ab dieser ELO gehörst du zu den Top 10 % – in jeder Disziplin."
+    },
+    "end": {
+      "frage": "Zu welchen Top-% gehörst du?",
+      "rot": "du?",
+      "schick das": "deiner Mannschaft"
+    },
+    "style": "panorama",
+    "source": "Stand 24.11.2026",
+    "slides": [
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Einzel*",
+        "rows": [
+          [
+            "90 %",
+            "1060",
+            false
+          ],
+          [
+            "80 %",
+            "1190",
+            false
+          ],
+          [
+            "70 %",
+            "1290",
+            false
+          ],
+          [
+            "60 %",
+            "1380",
+            false
+          ],
+          [
+            "50 %",
+            "1480",
+            false
+          ],
+          [
+            "40 %",
+            "1570",
+            false
+          ],
+          [
+            "30 %",
+            "1680",
+            false
+          ],
+          [
+            "20 %",
+            "1820",
+            false
+          ],
+          [
+            "10 %",
+            "2030",
+            true
+          ],
+          [
+            "1 %",
+            "2580",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Einzel, Damen und Herren zusammen (39.068) · Werte auf 10 Punkte gerundet"
+      },
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Doppel*",
+        "rows": [
+          [
+            "90 %",
+            "1130",
+            false
+          ],
+          [
+            "80 %",
+            "1260",
+            false
+          ],
+          [
+            "70 %",
+            "1350",
+            false
+          ],
+          [
+            "60 %",
+            "1440",
+            false
+          ],
+          [
+            "50 %",
+            "1530",
+            false
+          ],
+          [
+            "40 %",
+            "1620",
+            false
+          ],
+          [
+            "30 %",
+            "1730",
+            false
+          ],
+          [
+            "20 %",
+            "1860",
+            false
+          ],
+          [
+            "10 %",
+            "2060",
+            true
+          ],
+          [
+            "1 %",
+            "2590",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Doppel, Damen und Herren zusammen (41.839) · Werte auf 10 Punkte gerundet"
+      },
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Mixed*",
+        "rows": [
+          [
+            "90 %",
+            "1200",
+            false
+          ],
+          [
+            "80 %",
+            "1320",
+            false
+          ],
+          [
+            "70 %",
+            "1410",
+            false
+          ],
+          [
+            "60 %",
+            "1490",
+            false
+          ],
+          [
+            "50 %",
+            "1570",
+            false
+          ],
+          [
+            "40 %",
+            "1660",
+            false
+          ],
+          [
+            "30 %",
+            "1740",
+            false
+          ],
+          [
+            "20 %",
+            "1860",
+            false
+          ],
+          [
+            "10 %",
+            "2020",
+            true
+          ],
+          [
+            "1 %",
+            "2480",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Mixed (25.058) · Werte auf 10 Punkte gerundet"
+      },
+      {
+        "type": "shot",
+        "kicker": "Im Profil auf „TOP … %“ klicken",
+        "title": "Wie weit bis zur nächsten *Stufe?*",
+        "src": "screens/klick-dialog-karussell-2411.png",
+        "maxH": 540,
+        "cap": "Ranking Tiers zeigen dir, wie viele Punkte bis zur **nächsten Stufe** fehlen."
+      }
+    ]
+  }
+}

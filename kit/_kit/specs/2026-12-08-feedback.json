@@ -1,0 +1,373 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "swap",
+    "pre": "Feedback liest",
+    "old": "eh keiner.",
+    "new": "…ach *wirklich?*",
+    "strikeAt": 1.0,
+    "dur": 3.4
+   },
+   {
+    "type": "custom",
+    "script": "custom/bildfolge.js",
+    "name": "bildfolge",
+    "dur": 8.6,
+    "title": "Ein Nutzer *schreibt uns*",
+    "imgW": 1290,
+    "imgH": 2346,
+    "W": 600,
+    "frames": [
+     {
+      "src": "screens/vs-fbu-0.png",
+      "at": 0
+     },
+     {
+      "src": "screens/vs-fbu-typen.png",
+      "at": 1.3
+     },
+     {
+      "src": "screens/vs-fbu-leer.png",
+      "at": 2.4
+     },
+     {
+      "src": "screens/vs-fbu-tipp-01.png",
+      "at": 2.9
+     },
+     {
+      "src": "screens/vs-fbu-tipp-02.png",
+      "at": 3.18
+     },
+     {
+      "src": "screens/vs-fbu-tipp-03.png",
+      "at": 3.46
+     },
+     {
+      "src": "screens/vs-fbu-tipp-04.png",
+      "at": 3.74
+     },
+     {
+      "src": "screens/vs-fbu-tipp-05.png",
+      "at": 4.02
+     },
+     {
+      "src": "screens/vs-fbu-tipp-06.png",
+      "at": 4.3
+     },
+     {
+      "src": "screens/vs-fbu-tipp-07.png",
+      "at": 4.58
+     },
+     {
+      "src": "screens/vs-fbu-tipp-08.png",
+      "at": 4.86
+     },
+     {
+      "src": "screens/vs-fbu-tipp-09.png",
+      "at": 5.14
+     },
+     {
+      "src": "screens/vs-fbu-tipp-10.png",
+      "at": 5.42
+     },
+     {
+      "src": "screens/vs-fbu-tipp-11.png",
+      "at": 5.7
+     },
+     {
+      "src": "screens/vs-fbu-tipp-12.png",
+      "at": 5.98
+     },
+     {
+      "src": "screens/vs-fbu-tipp-13.png",
+      "at": 6.26
+     },
+     {
+      "src": "screens/vs-fbu-tipp-14.png",
+      "at": 6.54
+     }
+    ],
+    "clicks": [
+     {
+      "x": 1179,
+      "y": 2235,
+      "at": 1.1
+     },
+     {
+      "x": 732,
+      "y": 1716,
+      "at": 2.2
+     }
+    ],
+    "cursorHide": 2.8
+   },
+   {
+    "type": "custom",
+    "script": "custom/bildfolge.js",
+    "name": "bildfolge",
+    "dur": 6.6,
+    "title": "Kurz darauf: *Statistik*",
+    "imgW": 1290,
+    "imgH": 1680,
+    "W": 760,
+    "frames": [
+     {
+      "src": "screens/vs-fbo-0.png",
+      "at": 0
+     },
+     {
+      "src": "screens/vs-fbo-mit.png",
+      "at": 0.9
+     },
+     {
+      "src": "screens/vs-fbo-stats.png",
+      "at": 2.7
+     }
+    ],
+    "marks": [
+     {
+      "r": [
+       288,
+       60,
+       153,
+       85
+      ],
+      "at": 1.0,
+      "bis": 2.5,
+      "puls": true
+     },
+     {
+      "r": [
+       72,
+       554,
+       1146,
+       147
+      ],
+      "at": 3.3
+     },
+     {
+      "r": [
+       72,
+       701,
+       1146,
+       147
+      ],
+      "at": 3.7
+     }
+    ],
+    "clicks": [
+     {
+      "x": 364,
+      "y": 102,
+      "at": 2.5
+     }
+    ],
+    "cap": "Jetzt auch für *Herren- und Dameneinzel.*",
+    "capAt": 4.2
+   },
+   {
+    "type": "custom",
+    "script": "custom/feedback-hinweis.js",
+    "name": "feedback-hinweis",
+    "text": "Wir hören *jedem* Feedback zu.",
+    "cap": "Feedback-Button: unten rechts, auf jeder Seite.",
+    "dur": 3.4
+   },
+   {
+    "type": "outro",
+    "headline": "Was willst *du* bei Badminton ELO sehen?",
+    "dur": 5.6,
+    "kommentar": "Schreib's in die *Kommentare*",
+    "kommentarAt": 1.9
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Feedback liest eh keiner."
+   ],
+   [
+    1.8,
+    "Ach wirklich?"
+   ],
+   [
+    3.6,
+    "Ein Nutzer schreibt uns: Die Siegquote gegen Erwartung gibt es nur fürs Doppel und Mixed. Wie sieht's im Einzel aus?"
+   ],
+   [
+    12.2,
+    "Kurz darauf: der neue Reiter Statistik. Jetzt auch für Herren- und Dameneinzel."
+   ],
+   [
+    18.8,
+    "Wir hören jedem Feedback zu."
+   ],
+   [
+    22.2,
+    "Was willst du bei Badminton Elo sehen? Schreib's in die Kommentare."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "tap",
+    1.0,
+    0
+   ],
+   [
+    "pop",
+    1.65
+   ],
+   [
+    "whoosh",
+    3.27
+   ],
+   [
+    "tap",
+    4.5,
+    1
+   ],
+   [
+    "tap",
+    5.6,
+    2
+   ],
+   [
+    "typing",
+    [
+     6.3,
+     6.435,
+     6.57,
+     6.705,
+     6.84,
+     6.975,
+     7.11,
+     7.245,
+     7.38,
+     7.515,
+     7.65,
+     7.785,
+     7.92,
+     8.055,
+     8.19,
+     8.325,
+     8.46,
+     8.595,
+     8.73,
+     8.865,
+     9.0,
+     9.135,
+     9.27,
+     9.405,
+     9.54,
+     9.675,
+     9.81,
+     9.945
+    ]
+   ],
+   [
+    "whoosh",
+    11.87
+   ],
+   [
+    "pop",
+    12.95
+   ],
+   [
+    "tap",
+    14.5,
+    1
+   ],
+   [
+    "tap",
+    15.3,
+    0
+   ],
+   [
+    "tap",
+    15.7,
+    1
+   ],
+   [
+    "tap_soft",
+    16.2,
+    2
+   ],
+   [
+    "whoosh",
+    18.47
+   ],
+   [
+    "tap_soft",
+    19.3,
+    1
+   ],
+   [
+    "pop",
+    19.8
+   ],
+   [
+    "whoosh",
+    21.87
+   ],
+   [
+    "end",
+    22.1,
+    69
+   ],
+   [
+    "end",
+    22.8,
+    76
+   ],
+   [
+    "cta",
+    23.1
+   ],
+   [
+    "tap_soft",
+    23.9,
+    2
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    1.5,
+    0.1
+   ],
+   [
+    2.0,
+    2.71,
+    1.8
+   ],
+   [
+    3.11,
+    9.41,
+    3.6
+   ],
+   [
+    9.91,
+    15.05,
+    12.2
+   ],
+   [
+    15.53,
+    17.22,
+    18.8
+   ],
+   [
+    21.267347,
+    25.067347,
+    22.2
+   ]
+  ]
+ }
+}

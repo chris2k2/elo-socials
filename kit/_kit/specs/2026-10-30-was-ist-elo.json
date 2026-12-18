@@ -1,0 +1,296 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Kurz erklärt",
+      "schlagzeile": "Was ist ELO?",
+      "rot": "ELO",
+      "teaser": "Deine Spielstärke als eine Zahl – kurz erklärt."
+    },
+    "end": {
+      "frage": "Was ist dein ELO?",
+      "rot": "dein",
+      "schick das": "einem ELO-Neuling"
+    },
+    "style": "panorama",
+    "source": "",
+    "slides": [
+      {
+        "type": "points",
+        "kicker": "Grundlagen",
+        "title": "So funktioniert *ELO*",
+        "points": [
+          "Dein ELO ist deine **Spielstärke.** Höher ist besser.",
+          "Gewinnst du, bekommst du **Punkte** – verlierst du, gibst du welche ab.",
+          "Wer das größere **±** hat, bewegt sich stärker."
+        ]
+      },
+      {
+        "type": "points",
+        "kicker": "Woher kommt dein ELO?",
+        "title": "Echtes *Badminton!*",
+        "points": [
+          "Dein ELO kommt aus deinen **echten Spielen**.",
+          "Aus deinen **Ligaspielen** und **Turnieren**.",
+          "Jedes Ergebnis zählt – egal ob **Bundesliga** oder **Bezirksklasse**."
+        ]
+      },
+      {
+        "type": "duel",
+        "kicker": "Je überraschender, desto mehr",
+        "title": "Überraschung *zahlt sich aus*",
+        "values": [
+          {
+            "value": "+84",
+            "label": "Du (1900) schlägst **2100** – Überraschung"
+          },
+          {
+            "value": "+28",
+            "label": "Du (2100) schlägst **1900** – erwartet"
+          }
+        ],
+        "note": "Beispiel: dein ± 150, Gegner ± 80."
+      },
+      {
+        "type": "points",
+        "kicker": "Einspielen",
+        "title": "Die ersten *5 Spiele*",
+        "points": [
+          "In den ersten **5 Spielen** spielst du dich ein – noch ohne Zahl.",
+          "Ab **Spiel 6** bekommst du deinen ersten Wert, zum Beispiel **1312 ±180**.",
+          "Am Anfang ist das ± groß – darum bewegt sich dein ELO jetzt **besonders stark**."
+        ]
+      }
+    ]
+  },
+  "reel": {
+    "html": "custom/was-ist-elo.html",
+    "stimme": [
+      [
+        0,
+        1.54,
+        0.1
+      ],
+      [
+        2.15,
+        5.41,
+        2.2
+      ],
+      [
+        5.86,
+        9.29,
+        5.87
+      ],
+      [
+        9.74,
+        11.74,
+        9.53
+      ],
+      [
+        12.17,
+        14.15,
+        13.2
+      ],
+      [
+        14.64,
+        18.47,
+        16.97
+      ],
+      [
+        18.95,
+        22.68,
+        21.6
+      ],
+      [
+        23.14,
+        28.12,
+        26.2
+      ],
+      [
+        28.59,
+        30.75,
+        31.7
+      ]
+    ],
+    "sfx": [
+      [
+        "hook",
+        0.0,
+        0.15
+      ],
+      [
+        "whoosh",
+        1.9
+      ],
+      [
+        "tap",
+        2.4,
+        0
+      ],
+      [
+        "tap_soft",
+        3.0,
+        2
+      ],
+      [
+        "ticks",
+        3.33,
+        4.27
+      ],
+      [
+        "tap",
+        4.3,
+        4
+      ],
+      [
+        "whoosh",
+        5.57
+      ],
+      [
+        "tap",
+        6.27,
+        0
+      ],
+      [
+        "tap",
+        7.0,
+        2
+      ],
+      [
+        "pop",
+        7.93
+      ],
+      [
+        "whoosh",
+        9.23
+      ],
+      [
+        "tap",
+        9.93,
+        0
+      ],
+      [
+        "tap_soft",
+        10.3,
+        2
+      ],
+      [
+        "ticks",
+        11.03,
+        11.87
+      ],
+      [
+        "whoosh",
+        12.9
+      ],
+      [
+        "tap",
+        13.43,
+        0
+      ],
+      [
+        "ticks",
+        14.5,
+        15.4
+      ],
+      [
+        "tap_soft",
+        15.6,
+        2
+      ],
+      [
+        "whoosh",
+        16.73
+      ],
+      [
+        "tap",
+        17.23,
+        0
+      ],
+      [
+        "tap",
+        18.4,
+        2
+      ],
+      [
+        "pop",
+        19.27
+      ],
+      [
+        "whoosh",
+        21.3
+      ],
+      [
+        "tap",
+        21.83,
+        0
+      ],
+      [
+        "tap",
+        23.97,
+        2
+      ],
+      [
+        "ticks",
+        24.2,
+        24.97
+      ],
+      [
+        "tap_soft",
+        25.0,
+        3
+      ],
+      [
+        "whoosh",
+        25.9
+      ],
+      [
+        "tap",
+        26.4,
+        0
+      ],
+      [
+        "tap",
+        26.97,
+        2
+      ],
+      [
+        "tap_soft",
+        27.43,
+        3
+      ],
+      [
+        "tap_soft",
+        28.07,
+        4
+      ],
+      [
+        "tap",
+        28.97,
+        5
+      ],
+      [
+        "tap_soft",
+        29.9,
+        3
+      ],
+      [
+        "whoosh",
+        31.4
+      ],
+      [
+        "end",
+        31.9,
+        69
+      ],
+      [
+        "end",
+        32.4,
+        76
+      ],
+      [
+        "cta",
+        32.6
+      ]
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+ "carousel": {
+  "deck": {
+   "thema": "Kurz erklärt",
+   "schlagzeile": "Wie gut bist du wirklich?",
+   "rot": "wirklich?",
+   "teaser": "Badminton ELO macht deine Spielstärke zu einer Zahl. Für ganz Deutschland."
+  },
+  "end": {
+   "frage": "Was ist dein ELO?",
+   "rot": "dein",
+   "schick das": "deinem Doppelpartner"
+  },
+  "style": "panorama",
+  "source": "Stand 01.12.2026 · Beispielprofil",
+  "slides": [
+   {
+    "type": "shot",
+    "kicker": "Beispielprofil",
+    "title": "Deine Zahl. Dein Rang. *Pro Disziplin.*",
+    "src": "screens/brag-profil.png",
+    "maxH": 640,
+    "cap": "Einzel, Doppel und Mixed, jeweils mit Rang in ganz Deutschland."
+   },
+   {
+    "type": "shot",
+    "kicker": "Direktvergleich",
+    "title": "Wer gewinnt? *Und was steht auf dem Spiel?*",
+    "src": "screens/brag-vergleich.png",
+    "maxH": 420,
+    "cap": "Siegchance und ELO-Einsatz, bevor du aufs Feld gehst."
+   },
+   {
+    "type": "duel",
+    "kicker": "Für ganz Deutschland",
+    "title": "Alle Verbände, *ein Ranking*",
+    "values": [
+     {
+      "value": "214.592",
+      "label": "Spieler:innen"
+     },
+     {
+      "value": "4,24 Mio.",
+      "label": "Spiele gegeneinander"
+     }
+    ],
+    "note": "Aus Liga- und Turnierspielen aller Landesverbände, seit 2007."
+   }
+  ]
+ },
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Badminton ELO",
+    "headline": "Wie gut bist du *wirklich?*",
+    "dur": 3.0
+   },
+   {
+    "type": "image",
+    "src": "screens/brag-logo.png",
+    "plain": true,
+    "dur": 3.2
+   },
+   {
+    "type": "search",
+    "headline": "Finde dich in *Sekunden*",
+    "name": "Lena Hoffmann",
+    "dur": 3.4
+   },
+   {
+    "type": "image",
+    "kicker": "Beispielprofil",
+    "title": "Deine Zahl. Dein Rang. *Pro Disziplin.*",
+    "src": "screens/brag-profil.png",
+    "dur": 4.8,
+    "maxH": 1120
+   },
+   {
+    "type": "compare",
+    "kicker": "Direktvergleich · Beispiel",
+    "a": {
+     "name": "Lena Hoffmann",
+     "club": "TV Musterstadt"
+    },
+    "b": {
+     "name": "Mara Keller",
+     "club": "SC Beispielhausen"
+    },
+    "metrics": [
+     {
+      "label": "Einzel-ELO",
+      "a": "1847",
+      "b": "1810",
+      "diff": "+37"
+     },
+     {
+      "label": "Siegwahrscheinlichkeit",
+      "a": "54 %",
+      "b": "46 %"
+     }
+    ],
+    "dur": 4.4
+   },
+   {
+    "type": "stat",
+    "kicker": "Für ganz Deutschland",
+    "value": "214.592",
+    "label": "Spieler:innen in *4,24 Mio. Spielen*",
+    "dur": 3.8
+   },
+   {
+    "type": "outro",
+    "dur": 4.6
+   }
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "whoosh",
+    2.67
+   ],
+   [
+    "pop",
+    3.7
+   ],
+   [
+    "whoosh",
+    5.87
+   ],
+   [
+    "typing",
+    [
+     7.2,
+     7.27,
+     7.34,
+     7.41,
+     7.48,
+     7.55,
+     7.62,
+     7.69,
+     7.76,
+     7.83,
+     7.9,
+     7.97,
+     8.04
+    ]
+   ],
+   [
+    "click",
+    8.6
+   ],
+   [
+    "whoosh",
+    9.27
+   ],
+   [
+    "tap_soft",
+    10.3,
+    1
+   ],
+   [
+    "whoosh",
+    14.07
+   ],
+   [
+    "ticks",
+    15.9,
+    17.2
+   ],
+   [
+    "whoosh",
+    18.47
+   ],
+   [
+    "ticks",
+    19.1,
+    20.6
+   ],
+   [
+    "whoosh",
+    22.27
+   ],
+   [
+    "end",
+    22.73,
+    69
+   ],
+   [
+    "end",
+    23.6,
+    76
+   ],
+   [
+    "cta",
+    24.2
+   ]
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Wie gut bist du wirklich?"
+   ],
+   [
+    3.2,
+    "Badminton Elo macht deine Spielstärke zu einer Zahl."
+   ],
+   [
+    6.4,
+    "Such deinen Namen."
+   ],
+   [
+    9.8,
+    "Du siehst deine Elo und deinen Rang, für Einzel, Doppel und Mixed."
+   ],
+   [
+    14.6,
+    "Und vor jedem Spiel: Wer gewinnt, und was steht auf dem Spiel?"
+   ],
+   [
+    19.0,
+    "Über zweihundertvierzehntausend Spieler in über vier Millionen Spielen."
+   ],
+   [
+    23.0,
+    "Was ist deine Elo? Link in Bio."
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    1.39,
+    0.1
+   ],
+   [
+    1.92,
+    4.82,
+    3.2
+   ],
+   [
+    5.27,
+    6.26,
+    6.4
+   ],
+   [
+    6.71,
+    10.8,
+    9.8
+   ],
+   [
+    11.17,
+    14.98,
+    14.6
+   ],
+   [
+    15.43,
+    19.67,
+    18.9,
+    1.08
+   ],
+   [
+    20.13,
+    22.25,
+    23.0
+   ]
+  ]
+ }
+}

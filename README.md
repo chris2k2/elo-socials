@@ -10,3 +10,7 @@ Metricool braucht öffentliche URLs, um Videos und Bilder einzuplanen. Deshalb l
 ```
 
 Eingeplant wird mit dem Claude-Skill `elo-schedule-insta`. Metricool kopiert die Dateien beim Einplanen zu sich; danach werden sie hier nicht mehr gebraucht.
+
+## Kit
+
+`kit/` enthält die Werkzeugkiste, mit der die Beiträge entstehen (Templates, Render- und Ton-Skripte, Specs, Fixtures, Screens). Anleitung: `kit/CLAUDE.md`, genutzt vom Claude-Skill `elo-create-insta`. Fixtures sind anonymisiert. Tonrohdaten (`kit/_kit/arbeit/`) und Ausgaben (`kit/output/`) werden nicht eingecheckt.

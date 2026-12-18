@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="elo.css">
+<style>
+html,body{width:1080px;height:1350px}
+#root{width:1080px;height:1350px;box-sizing:border-box;padding:88px 96px 80px;display:flex;flex-direction:column;position:relative;overflow:hidden;background:var(--bg);color:var(--fg)}
+#circle{position:absolute;right:-200px;top:-200px;width:640px;height:640px;border-radius:50%;background:var(--circle)}
+.head{display:flex;align-items:center;justify-content:space-between;position:relative}
+.brand{display:flex;align-items:center;gap:22px}
+.brand img{width:96px;height:96px;display:block}
+.brand .wm{font-size:42px}
+.badge{padding:14px 28px;border-radius:999px;background:var(--accent);color:#fff;font-family:var(--display);font-weight:700;font-size:28px;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+#kicker{margin-top:96px;position:relative}
+#headline{margin:24px 0 0;font-size:132px;line-height:.92;letter-spacing:.01em;position:relative}
+#lede{margin:40px 0 0;max-width:840px;font-size:34px;line-height:1.5;color:var(--muted)}
+.stat{margin-top:56px;display:flex;align-items:center;gap:44px;padding:40px 48px;border-radius:16px;background:var(--card)}
+.stat .v{font-family:var(--display);font-weight:700;font-size:112px;line-height:.9;color:var(--accent);flex-shrink:0}
+.stat .l{font-size:30px;line-height:1.4;font-weight:600}
+.shot{margin-top:48px;flex:1 1 auto;min-height:0;display:flex;align-items:flex-start;justify-content:center}
+.shot img{max-width:100%;max-height:100%;border-radius:20px;border:2px solid var(--line);box-shadow:0 30px 80px rgba(0,0,55,.10);display:block}
+.grow{flex-grow:1}
+.foot{display:flex;align-items:center;justify-content:space-between;padding-top:36px;border-top:2px solid var(--line)}
+.foot .url{font-family:var(--display);font-weight:700;font-size:38px;letter-spacing:.02em}
+.foot .cta{display:flex;align-items:center;gap:14px;font-family:var(--display);font-weight:700;font-size:34px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.big{position:relative;margin-top:72px}
+.big .v{font-family:var(--display);font-weight:700;font-size:300px;line-height:.82;color:var(--accent);letter-spacing:-.01em}
+.big .u{margin-top:22px;font-family:var(--display);font-weight:700;font-size:54px;line-height:1.05;text-transform:uppercase}
+.duel{position:relative;margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.duel>div{padding:40px 40px 36px;border-radius:16px;background:var(--card)}
+.duel>div:first-child{background:var(--tint)}
+.duel .v{font-family:var(--display);font-weight:700;font-size:150px;line-height:.85}
+.duel>div:first-child .v{color:var(--accent)}
+.duel .l{margin-top:18px;font-size:30px;line-height:1.35;font-weight:600}
+.src{margin:20px 0 28px;font-size:24px;color:var(--muted-light)}
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="circle"></div>
+  <div class="head">
+    <div class="brand"><img src="assets/logo.png" alt=""><div class="wm bc">Badminton <span class="acc">ELO</span></div></div>
+    <div class="badge" id="badge"></div>
+  </div>
+  <div class="kicker" id="kicker"></div>
+  <h1 class="bc" id="headline"></h1>
+  <p id="lede"></p>
+  <div id="extra" style="display:contents"></div>
+  <div class="grow" id="grow"></div>
+  <div class="foot">
+    <div class="url">badminton-elo.de</div>
+    <div class="cta"><span id="cta">Link in Bio</span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></div>
+  </div>
+</div>
+<script src="elo.js"></script>
+<script>
+(async function(){
+  const P = (window.SPEC && window.SPEC.post) || {};
+  ELO.theme(P.theme);
+  const $ = id => document.getElementById(id);
+  $('badge').textContent = P.badge || 'News';
+  if (P.badge === '') $('badge').remove();
+  $('kicker').textContent = P.kicker || '';
+  $('headline').innerHTML = ELO.md(P.headline || '');
+  if (P.lede) $('lede').innerHTML = ELO.md(P.lede); else $('lede').remove();
+  if (P.cta) $('cta').textContent = P.cta;
+  const extra = $('extra');
+  if (P.image) {
+    const d = document.createElement('div'); d.className = 'shot';
+    d.innerHTML = `<img src="${P.image}" alt="">`;
+    extra.appendChild(d); $('grow').style.flexGrow = 0;
+    $('kicker').style.marginTop = '72px';
+  }
+  if (P.layout === 'zahl' && P.stat) {
+    // Kennzahl als Held: Zahl gross oben, Schlagzeile kleiner darunter
+    const d = document.createElement('div'); d.className = 'big';
+    d.innerHTML = `<div class="v">${ELO.esc(P.stat.value)}</div><div class="u">${ELO.md(P.stat.unit||'')}</div>`;
+    $('kicker').after(d); $('kicker').style.marginTop = '80px'; $('headline').style.marginTop = '48px';
+    if (P.stat.source) { const q = document.createElement('div'); q.className = 'src'; q.textContent = P.stat.source; $('lede').after(q); }
+    P.stat = null;
+  }
+  if (P.layout === 'duell' && P.duel) {
+    const d = document.createElement('div'); d.className = 'duel';
+    d.innerHTML = P.duel.map(x => `<div><div class="v">${ELO.esc(x.value)}</div><div class="l">${ELO.md(x.label)}</div></div>`).join('');
+    extra.appendChild(d);
+    if (P.source) { const q = document.createElement('div'); q.className = 'src'; q.textContent = P.source; extra.appendChild(q); }
+  }
+  if (P.stat) {
+    const d = document.createElement('div'); d.className = 'stat';
+    d.innerHTML = `<div class="v">${ELO.esc(P.stat.value)}</div><div class="l">${ELO.md(P.stat.label||'')}</div>`;
+    extra.appendChild(d);
+  }
+  await ELO.ready();
+  // Headline so gross wie moeglich, aber ohne Ueberlauf
+  ELO.fit($('headline'), P.layout === 'zahl' ? 96 : P.image ? 104 : 132, 72, () => $('root').scrollHeight <= 1350);
+  window.READY = true;
+})();
+</script>
+</body>
+</html>

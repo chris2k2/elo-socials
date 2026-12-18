@@ -1,0 +1,352 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Neu: Duplikate zusammenführen",
+      "schlagzeile": "Wer bin ich, wenn ja wie viele?",
+      "rot": "viele",
+      "teaser": "Schon mal gesehen, dass du bei ELO zweimal vorkommst?"
+    },
+    "end": {
+      "frage": "Kommst du auch doppelt vor?",
+      "rot": "doppelt",
+      "schick das": "jemandem, der doppelt vorkommt"
+    },
+    "style": "panorama",
+    "source": "Beispiel mit erfundenen Namen und IDs",
+    "slides": [
+      {
+        "type": "shot",
+        "kicker": "Ein Zahlendreher",
+        "title": "Wie kommt es *dazu?*",
+        "src": "screens/duplikat-tippen.png",
+        "maxH": 600,
+        "cap": "Der Turnierveranstalter tippt die Meldungen ab – aus **01-004596** wird **01-040596**."
+      },
+      {
+        "type": "shot",
+        "kicker": "Suche „Max Mustermann“",
+        "title": "Plötzlich gibt es dich *zweimal*",
+        "src": "screens/duplikat-suche.png",
+        "maxH": 640
+      },
+      {
+        "type": "points",
+        "kicker": "Neu",
+        "title": "Erkennung von *Zahlendrehern*",
+        "points": [
+          "Badminton ELO erkennt jetzt **Zahlendreher** in der Spieler-ID.",
+          "Beide Einträge werden **automatisch zusammengeführt**.",
+          "Alle Spiele zählen wieder für **ein** Profil."
+        ]
+      },
+      {
+        "type": "shot",
+        "kicker": "Klappt es mal nicht?",
+        "title": "„Hier fehlen *Daten*“",
+        "src": "screens/feedback-fehlende-daten-unten.png",
+        "maxH": 540,
+        "cap": "Feedback-Button unten rechts auf jeder Seite → **Hier fehlen Daten**."
+      }
+    ]
+  },
+  "reel": {
+    "theme": "hell",
+    "scenes": [
+      {
+        "type": "lines",
+        "lines": [
+          {
+            "text": "„Wer bin ich, wenn ja wie *viele?*“",
+            "at": 0.2
+          },
+          {
+            "text": "Schon mal gesehen, dass du bei ELO **zweimal** vorkommst?",
+            "small": true,
+            "gap": 1.4
+          }
+        ],
+        "dur": 4.2
+      },
+      {
+        "type": "custom",
+        "script": "custom/duplikat.js",
+        "name": "duplikat-tippen",
+        "dur": 6.8
+      },
+      {
+        "type": "custom",
+        "script": "custom/duplikat.js",
+        "name": "duplikat-transfer",
+        "dur": 4.2
+      },
+      {
+        "type": "custom",
+        "script": "custom/duplikat.js",
+        "name": "duplikat-suche",
+        "dur": 5.2
+      },
+      {
+        "type": "custom",
+        "script": "custom/duplikat.js",
+        "name": "duplikat-merge",
+        "dur": 5.4
+      },
+      {
+        "type": "image",
+        "kicker": "Und falls es mal nicht klappt?",
+        "title": "„Hier fehlen *Daten*“",
+        "src": "screens/feedback-button-unten.png",
+        "steps": [
+          {
+            "src": "screens/feedback-auswahl-unten.png",
+            "at": 1.6
+          },
+          {
+            "src": "screens/feedback-fehlende-daten-unten.png",
+            "at": 3.0
+          }
+        ],
+        "dur": 5.4
+      },
+      {
+        "type": "outro",
+        "headline": "Kommst du auch *doppelt* vor?",
+        "cta": "Findet es heraus – Link in Bio"
+      }
+    ],
+    "musik": {
+      "grid": 3.87,
+      "abschnitte": [
+        [
+          0,
+          "intro"
+        ],
+        [
+          3.87,
+          "groove"
+        ],
+        [
+          20.07,
+          "lift"
+        ],
+        [
+          25.47,
+          "break"
+        ],
+        [
+          29.5,
+          "outro"
+        ]
+      ],
+      "pegel": 0.35
+    },
+    "stimme": [
+      [
+        0.0,
+        2.62,
+        0.1
+      ],
+      [
+        3.24,
+        8.28,
+        4.1
+      ],
+      [
+        8.7,
+        12.24,
+        10.75
+      ],
+      [
+        12.63,
+        16.87,
+        15.05
+      ],
+      [
+        17.32,
+        22.33,
+        20.2
+      ],
+      [
+        22.71,
+        26.64,
+        25.55
+      ],
+      [
+        27.06,
+        29.4,
+        29.7
+      ]
+    ],
+    "stimme_eigen": [
+      [
+        0.64,
+        2.73,
+        0.35
+      ],
+      [
+        3.51,
+        6.76,
+        4.1
+      ],
+      [
+        7.61,
+        11.9,
+        10.75
+      ],
+      [
+        12.42,
+        17.27,
+        15.1
+      ],
+      [
+        18.03,
+        22.68,
+        20.3
+      ],
+      [
+        23.29,
+        24.41,
+        25.55
+      ],
+      [
+        25.07,
+        28.84,
+        26.85,
+        1.08
+      ],
+      [
+        29.74,
+        31.45,
+        30.55
+      ]
+    ],
+    "sfx": [
+      [
+        "hook",
+        0.0,
+        0.15
+      ],
+      [
+        "tap_soft",
+        1.55,
+        2
+      ],
+      [
+        "whoosh",
+        3.87
+      ],
+      [
+        "typing",
+        [
+          5.34,
+          5.48,
+          5.62,
+          5.76,
+          5.9,
+          6.03,
+          6.17,
+          6.31,
+          6.45,
+          6.59,
+          6.73,
+          6.87,
+          7.01,
+          7.15,
+          7.43,
+          7.57,
+          7.7,
+          7.84,
+          7.98,
+          8.12,
+          8.26,
+          8.4
+        ]
+      ],
+      [
+        "pop",
+        8.6
+      ],
+      [
+        "tap",
+        9.25,
+        3
+      ],
+      [
+        "whoosh",
+        10.67
+      ],
+      [
+        "tap_soft",
+        11.65,
+        1
+      ],
+      [
+        "tap",
+        14.2,
+        3
+      ],
+      [
+        "whoosh",
+        14.87
+      ],
+      [
+        "tap_soft",
+        15.7,
+        1
+      ],
+      [
+        "tap",
+        16.6,
+        2
+      ],
+      [
+        "tap",
+        17.8,
+        4
+      ],
+      [
+        "whoosh",
+        20.07
+      ],
+      [
+        "tap_soft",
+        21.8,
+        3
+      ],
+      [
+        "pop",
+        23.4
+      ],
+      [
+        "tap",
+        23.85,
+        5
+      ],
+      [
+        "whoosh",
+        25.47
+      ],
+      [
+        "click",
+        27.4
+      ],
+      [
+        "click",
+        28.8
+      ],
+      [
+        "whoosh",
+        30.87
+      ],
+      [
+        "end",
+        31.7,
+        69
+      ],
+      [
+        "cta",
+        32.0
+      ]
+    ]
+  }
+}

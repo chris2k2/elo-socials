@@ -1,0 +1,396 @@
+{
+ "carousel": {
+  "deck": {
+   "thema": "Neu berechnet",
+   "schlagzeile": "Bis 15 gewinnt öfter der Außenseiter?",
+   "rot": "Außenseiter?",
+   "teaser": "71.276 Turnierspiele seit August 2025, mit ELO nachgerechnet."
+  },
+  "end": {
+   "frage": "Wie ändert sich unser Sport?",
+   "rot": "Sport",
+   "schick das": "dem, der immer bis 21 will"
+  },
+  "style": "panorama",
+  "source": "Stand 01.12.2026",
+  "slides": [
+   {
+    "type": "stat",
+    "kicker": "Turnierspiele seit August 2025",
+    "value": "71.276",
+    "unit": "davon *12.090* bis 15",
+    "label": "Für jedes Spiel: ELO-Vorhersage vorher, Ergebnis nachher. Verglichen wird immer bei gleichem ELO-Abstand."
+   },
+   {
+    "type": "paare",
+    "kicker": "Siegquote des Außenseiters",
+    "title": "Je größer der Abstand, *desto mehr hilft bis 15*",
+    "rows": [
+     [
+      "bis 150",
+      "ELO-Punkte zurück",
+      "39,8 %",
+      "39,0 %"
+     ],
+     [
+      "150–350",
+      "ELO-Punkte zurück",
+      "20,2 %",
+      "21,7 %"
+     ],
+     [
+      "350–600",
+      "ELO-Punkte zurück",
+      "6,9 %",
+      "8,4 %"
+     ],
+     [
+      "über 600",
+      "ELO-Punkte zurück",
+      "1,8 %",
+      "2,2 %"
+     ]
+    ],
+    "cap": "Knappe Spiele: *kein Unterschied.*"
+   },
+   {
+    "type": "duel",
+    "kicker": "Rund 500 ELO-Punkte schlechter",
+    "title": "Die Überraschung klappt *öfter*",
+    "values": [
+     {
+      "value": "6,7 %",
+      "label": "Siege **bis 15**: jedes 15. Spiel"
+     },
+     {
+      "value": "4,7 %",
+      "label": "Siege **bis 21**: jedes 21. Spiel"
+     }
+    ],
+    "note": "450 bis 550 Punkte Rückstand: 749 Spiele bis 15, 3.725 Spiele bis 21."
+   },
+   {
+    "type": "duel",
+    "kicker": "300 bis 500 ELO-Punkte schlechter",
+    "title": "Ein Satz ist *öfter drin*",
+    "values": [
+     {
+      "value": "26,8 %",
+      "label": "holen **bis 15** mindestens einen Satz"
+     },
+     {
+      "value": "23,1 %",
+      "label": "holen **bis 21** mindestens einen Satz"
+     }
+    ],
+    "note": "Über 600 Punkte Rückstand hilft auch bis 15 kaum: 2,2 statt 1,8 % Siege."
+   },
+   {
+    "type": "points",
+    "kicker": "Ab Januar",
+    "title": "Wer spielt *bis 15?*",
+    "points": [
+     "**Turniere:** ab 4. Januar 2027 bis 15 (DBV-Beschluss).",
+     "**Liga:** Saison 2026/27 laut DBV-Empfehlung noch bis 21, Wechsel zu 2027/28.",
+     "**Bundesliga:** bleibt bei 5 × 11."
+    ]
+   }
+  ]
+ },
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Neue Zählweise ab Januar",
+    "headline": "Bis 15 gewinnt öfter der *Außenseiter?*",
+    "dur": 3.2
+   },
+   {
+    "type": "stat",
+    "kicker": "Turnierspiele seit August 2025",
+    "value": "71.276",
+    "label": "ELO-Vorhersage gegen *Ergebnis*",
+    "dur": 3.6
+   },
+   {
+    "type": "custom",
+    "script": "custom/paare.js",
+    "name": "paare",
+    "kicker": "Siegquote des Außenseiters",
+    "title": "Je größer der Abstand …",
+    "rows": [
+     [
+      "bis 150",
+      "Punkte zurück",
+      "39,8 %",
+      "39,0 %"
+     ],
+     [
+      "150–350",
+      "Punkte zurück",
+      "20,2 %",
+      "21,7 %"
+     ],
+     [
+      "350–600",
+      "Punkte zurück",
+      "6,9 %",
+      "8,4 %",
+      true
+     ],
+     [
+      "über 600",
+      "Punkte zurück",
+      "1,8 %",
+      "2,2 %"
+     ]
+    ],
+    "start": 0.9,
+    "step": 0.9,
+    "cap": "… desto mehr *hilft bis 15.*",
+    "capAt": 5.4,
+    "dur": 7.5
+   },
+   {
+    "type": "versus",
+    "kicker": "Rund 500 ELO-Punkte schlechter",
+    "a": "Bis 15",
+    "b": "Bis 21",
+    "va": "6,7 %",
+    "vb": "4,7 %",
+    "line": "Jedes *15.* statt jedes 21. Spiel",
+    "lineAt": 2.6,
+    "dur": 5.0,
+    "size": 150
+   },
+   {
+    "type": "versus",
+    "kicker": "300–500 Punkte schlechter",
+    "a": "Bis 15",
+    "b": "Bis 21",
+    "va": "26,8 %",
+    "vb": "23,1 %",
+    "line": "Mindestens *einen Satz* geholt",
+    "lineAt": 2.0,
+    "dur": 4.3,
+    "size": 150
+   },
+   {
+    "type": "versus",
+    "kicker": "Fazit · Favorit gewinnt (bereinigt)",
+    "a": "Bis 15",
+    "b": "Bis 21",
+    "va": "75,0 %",
+    "vb": "75,4 %",
+    "size": 150,
+    "line": "Mehr Chancen für den Außenseiter, aber *knapp am Rauschen.*",
+    "lineAt": 2.6,
+    "cap": "Bereinigt: bei gleicher Verteilung der ELO-Abstände.",
+    "dur": 6.8
+   },
+   {
+    "type": "outro",
+    "headline": "Was denkst du?",
+    "tail": "Team 15 oder\nTeam 21?",
+    "tailAt": 1.2,
+    "dur": 4.6
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Gewinnt bis fünfzehn öfter der Außenseiter?"
+   ],
+   [
+    3.3,
+    "Wir haben einundsiebzigtausend Turnierspiele nachgerechnet."
+   ],
+   [
+    7.1,
+    "Bei knappen Spielen: kein Unterschied."
+   ],
+   [
+    9.9,
+    "Aber je größer der Abstand, desto mehr hilft bis fünfzehn."
+   ],
+   [
+    14.2,
+    "Fünfhundert Punkte schlechter? Dann gewinnst du jedes fünfzehnte Spiel statt jedes einundzwanzigste."
+   ],
+   [
+    19.8,
+    "Und einen Satz holst du deutlich öfter."
+   ],
+   [
+    23.8,
+    "Fazit: Bereinigt gewinnt der Favorit fast genauso oft. Mehr Chancen für den Außenseiter, aber knapp am Rauschen."
+   ],
+   [
+    30.6,
+    "Was denkst du? Team fünfzehn oder Team einundzwanzig? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "whoosh",
+    2.87
+   ],
+   [
+    "ticks",
+    3.5,
+    5.0
+   ],
+   [
+    "whoosh",
+    6.47
+   ],
+   [
+    "tap",
+    7.7,
+    0
+   ],
+   [
+    "tap",
+    8.6,
+    1
+   ],
+   [
+    "tap",
+    9.5,
+    2
+   ],
+   [
+    "pop",
+    10.3
+   ],
+   [
+    "tap",
+    10.4,
+    3
+   ],
+   [
+    "tap_soft",
+    12.2,
+    2
+   ],
+   [
+    "whoosh",
+    13.97
+   ],
+   [
+    "ticks",
+    15.0,
+    16.6
+   ],
+   [
+    "tap_soft",
+    16.9,
+    2
+   ],
+   [
+    "whoosh",
+    18.97
+   ],
+   [
+    "ticks",
+    20.0,
+    21.6
+   ],
+   [
+    "tap_soft",
+    21.3,
+    3
+   ],
+   [
+    "whoosh",
+    23.27
+   ],
+   [
+    "ticks",
+    24.3,
+    25.9
+   ],
+   [
+    "pop",
+    26.2
+   ],
+   [
+    "tap_soft",
+    26.7,
+    2
+   ],
+   [
+    "whoosh",
+    30.07
+   ],
+   [
+    "end",
+    30.53,
+    69
+   ],
+   [
+    "pop",
+    31.6
+   ],
+   [
+    "end",
+    32.75,
+    76
+   ],
+   [
+    "cta",
+    33.2
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    2.5,
+    0.1
+   ],
+   [
+    2.95,
+    5.95,
+    3.3
+   ],
+   [
+    6.35,
+    8.43,
+    7.1
+   ],
+   [
+    8.79,
+    12.37,
+    9.9
+   ],
+   [
+    12.9,
+    18.2,
+    14.2
+   ],
+   [
+    18.55,
+    20.86,
+    19.8
+   ],
+   [
+    21.41,
+    28.65,
+    23.7,
+    1.1
+   ],
+   [
+    29.15,
+    33.4,
+    30.5
+   ]
+  ]
+ }
+}

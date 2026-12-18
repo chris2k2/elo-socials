@@ -1,0 +1,311 @@
+{
+ "carousel": {
+  "source": "Stand 03.11.2026",
+  "slides": [
+   {
+    "type": "stat",
+    "kicker": "Alle Verbände · seit 2007",
+    "value": "4,20 Mio",
+    "unit": "Spiele aus *ganz Deutschland*",
+    "label": "Aus allen Verbänden, seit 2007."
+   },
+   {
+    "type": "shot",
+    "kicker": "Echtes Spielerprofil",
+    "title": "Dein ELO, dein *Rang*",
+    "src": "screens/profil-weyermann-raenge.png",
+    "maxH": 660
+   }
+  ],
+  "style": "panorama",
+  "deck": {
+   "thema": "Jetzt für ganz Deutschland!",
+   "schlagzeile": "Welcher Rang in Deutschland bist du?",
+   "rot": "du",
+   "teaser": "Badminton ELO unterstützt jetzt alle Verbände."
+  },
+  "end": {
+   "frage": "Welcher Rang bist DU?",
+   "rot": "DU",
+   "schick das": "deinem Doppelpartner"
+  }
+ },
+ "reel": {
+  "theme": "hell",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "Jetzt für ganz Deutschland",
+    "headline": "Bist du Top *{n}* in Deutschland?",
+    "dur": 4.7,
+    "steps": [
+     [
+      0,
+      "10"
+     ],
+     [
+      1.2,
+      "50"
+     ],
+     [
+      1.55,
+      "100"
+     ],
+     [
+      2.05,
+      "500"
+     ],
+     [
+      2.35,
+      "1.000"
+     ],
+     [
+      3.2,
+      "5.000"
+     ],
+     [
+      3.65,
+      "10.000"
+     ]
+    ]
+   },
+   {
+    "type": "stat",
+    "kicker": "Seit 2007",
+    "value": "4,20 Mio",
+    "label": "Spiele aus *allen* Verbänden",
+    "dur": 5.4
+   },
+   {
+    "type": "search",
+    "name": "Christian Weyermann",
+    "dur": 4.4
+   },
+   {
+    "type": "image",
+    "kicker": "Echtes Spielerprofil",
+    "title": "Dein ELO, dein *Rang.*",
+    "src": "screens/profil-weyermann-ohne-raenge.png",
+    "then": {
+     "src": "screens/profil-weyermann-raenge.png",
+     "at": 3.0
+    },
+    "dur": 7.2
+   },
+   {
+    "type": "outro",
+    "headline": "Auf welchem Platz bist",
+    "tail": "DU?",
+    "tailAt": 1.4,
+    "dur": 5.6
+   }
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "tap",
+    1.2,
+    0
+   ],
+   [
+    "pop",
+    1.55
+   ],
+   [
+    "tap",
+    2.05,
+    0
+   ],
+   [
+    "pop",
+    2.35
+   ],
+   [
+    "tap",
+    3.2,
+    0
+   ],
+   [
+    "pop",
+    3.65
+   ],
+   [
+    "whoosh",
+    4.37
+   ],
+   [
+    "tap",
+    4.8,
+    0
+   ],
+   [
+    "ticks",
+    5.03,
+    5.5
+   ],
+   [
+    "tap",
+    5.75,
+    2
+   ],
+   [
+    "whoosh",
+    9.77
+   ],
+   [
+    "tap",
+    10.35,
+    0
+   ],
+   [
+    "typing",
+    [
+     10.8,
+     10.9,
+     11.0,
+     11.1,
+     11.2,
+     11.3,
+     11.4,
+     11.5,
+     11.6,
+     11.7,
+     11.8,
+     11.9,
+     12.0,
+     12.1,
+     12.2,
+     12.3,
+     12.4,
+     12.5,
+     12.6
+    ]
+   ],
+   [
+    "click",
+    13.3
+   ],
+   [
+    "whoosh",
+    14.17
+   ],
+   [
+    "tap",
+    14.7,
+    0
+   ],
+   [
+    "tap_soft",
+    15.2,
+    2
+   ],
+   [
+    "tap_soft",
+    17.5,
+    3
+   ],
+   [
+    "whoosh",
+    21.37
+   ],
+   [
+    "end",
+    21.83,
+    69
+   ],
+   [
+    "pop",
+    23.13
+   ],
+   [
+    "end",
+    24.05,
+    76
+   ],
+   [
+    "cta",
+    24.5
+   ]
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Bist du Top zehn?"
+   ],
+   [
+    1.05,
+    "Top hundert?"
+   ],
+   [
+    1.85,
+    "Top tausend?"
+   ],
+   [
+    2.7,
+    "Oder Top zehntausend?"
+   ],
+   [
+    4.4,
+    "Elo rechnet jetzt alle Verbände: vier Komma zwei Millionen Spiele seit zweitausendsieben."
+   ],
+   [
+    9.7,
+    "Such einfach deinen Namen."
+   ],
+   [
+    14.2,
+    "Im Profil siehst du deine Elo und deinen Platz in ganz Deutschland."
+   ],
+   [
+    21.5,
+    "Auf welchem Platz bist du? Link in Bio."
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    1.27,
+    0.1
+   ],
+   [
+    1.6,
+    2.33,
+    1.45
+   ],
+   [
+    2.62,
+    3.43,
+    2.2
+   ],
+   [
+    3.7,
+    5.19,
+    3.05
+   ],
+   [
+    5.72,
+    11.05,
+    4.9
+   ],
+   [
+    11.45,
+    12.64,
+    10.35
+   ],
+   [
+    12.97,
+    16.63,
+    14.7
+   ],
+   [
+    16.98,
+    19.56,
+    22.0
+   ]
+  ]
+ }
+}

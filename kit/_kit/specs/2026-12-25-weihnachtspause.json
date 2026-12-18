@@ -1,0 +1,450 @@
+{
+ "carousel": {
+  "deck": {
+   "stil": "reel",
+   "zahl": "-39 ELO",
+   "schlagzeile": "So viel kostet\ndich die\nWeihnachtspause.",
+   "rot": "Weihnachtspause"
+  },
+  "end": {
+   "gruss": "Frohe *Weihnachten!*",
+   "sig": "Chris von Badminton ELO"
+  },
+  "style": "panorama",
+  "deko": "schnee",
+  "source": "Stand 16.12.2026",
+  "slides": [
+   {
+    "type": "points",
+    "kicker": "So haben wir gemessen",
+    "title": "Pause gegen *Rhythmus*",
+    "points": [
+     "Nur **Einzel** seit 2015, 115.239 Spiele.",
+     "Einer kam aus **3 bis 6 Wochen Pause**, der Gegner hatte vor höchstens **10 Tagen** gespielt.",
+     "Verglichen: **Weihnachtspause** gegen **andere Pausen gleicher Länge**."
+    ]
+   },
+   {
+    "type": "versus",
+    "kicker": "Erstes Spiel nach der Pause",
+    "a": "Weihnachten",
+    "b": "Andere Pausen",
+    "va": "−39",
+    "vb": "−24",
+    "line": "Nach Weihnachten *gut anderthalbmal so viel.*",
+    "label": "ELO-Punkte: So viel schwächer spielst du, als dein ELO sagt. 12.151 Spiele nach Weihnachten, 103.088 nach anderen Pausen."
+   },
+   {
+    "type": "shot",
+    "kicker": "Und danach?",
+    "title": "Der Rost ist *schnell weg*",
+    "src": "screens/weihnacht-rostkurve.png",
+    "plain": true,
+    "maxH": 430,
+    "cap": "Ab Spiel 2 bist du sogar *etwas besser.*",
+    "capBig": 56
+   },
+   {
+    "type": "stat",
+    "kicker": "So lange dauert der Weihnachtsrost",
+    "value": "1",
+    "unit": "Spiel. *Mehr nicht.*",
+    "label": "Also: Plätzchen essen, Couch genießen und im Januar stärker zurückkommen."
+   }
+  ],
+  "ausnahmen": [],
+  "schneeDichte": 24
+ },
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "deko": "schnee",
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/elo-delta.js",
+    "name": "elo-delta",
+    "zahlZuerst": true,
+    "delta": "-39",
+    "numSize": 190,
+    "top": "So viel kostet\ndich die\n*Weihnachtspause.*",
+    "haenger": [
+     "gans",
+     "plaetzchen",
+     "couch"
+    ],
+    "dur": 4.0,
+    "size": 104
+   },
+   {
+    "type": "stat",
+    "kicker": "Einzel seit 2015",
+    "value": "115.239",
+    "label": "Spiele: *Du mit Pause* gegen Gegner *ohne Pause*",
+    "dur": 6.4,
+    "cap": "Weihnachtspause *vs.*\nandere Pausen gleicher Länge",
+    "capAt": 2.8,
+    "capBig": 58,
+    "kalender": {
+     "laenge": 22,
+     "fill": 1.4,
+     "karten": [
+      {
+       "titel": "Weihnachtspause",
+       "tage": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "von": 6,
+       "icons": {
+        "24": "baum",
+        "31": "feuerwerk"
+       }
+      },
+      {
+       "titel": "Andere Pause",
+       "tage": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "von": 10
+      }
+     ]
+    }
+   },
+   {
+    "type": "versus",
+    "kicker": "Erstes Spiel nach der Pause",
+    "a": "Weihnachten",
+    "b": "Andere Pausen",
+    "va": "−39",
+    "vb": "−24",
+    "size": 200,
+    "line": "Nach Weihnachten *gut anderthalbmal so viel.*",
+    "cap": "So viel schwächer spielst du, als dein ELO sagt.",
+    "lineAt": 3.3,
+    "dur": 7.1,
+    "delay": 0.8,
+    "capAt": 0.9,
+    "capSize": 56
+   },
+   {
+    "type": "custom",
+    "script": "custom/rostkurve.js",
+    "name": "rostkurve",
+    "kicker": "Und danach?",
+    "title": "Der Rost ist *schnell weg*",
+    "points": [
+     [
+      "1. Spiel",
+      -39
+     ],
+     [
+      "2. Spiel",
+      19
+     ],
+     [
+      "3. Spiel",
+      21
+     ]
+    ],
+    "cap": "Ab Spiel 2 bist du sogar *etwas besser.*",
+    "start": 0.6,
+    "step": 0.7,
+    "capAt": 2.3,
+    "dur": 5.5,
+    "lo": -50
+   },
+   {
+    "type": "custom",
+    "script": "custom/weihnacht.js",
+    "name": "weihnacht",
+    "lines": [
+     "Plätzchen essen,",
+     "Couch genießen",
+     "und im Januar",
+     "*stärker zurückkommen.*"
+    ],
+    "gruss": "Frohe *Weihnachten!*",
+    "sig": "Chris von Badminton ELO",
+    "step": 1.1,
+    "grussAt": 6.0,
+    "sigAt": 6.5,
+    "dur": 7.6,
+    "baumAt": 3.8,
+    "baumW": 450,
+    "ctaAt": 6.8,
+    "cta": "Dein ELO – Link in Bio",
+    "lineAt": [
+     1.0,
+     2.25,
+     3.45,
+     4.3
+    ],
+    "lineSize": 52,
+    "grussSize": 124,
+    "lineCenter": true,
+    "baumGap": 8,
+    "grussGap": 0
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Minus neununddreißig Elo. So viel kostet dich die Weihnachtspause.",
+    1.1
+   ],
+   [
+    4.15,
+    "Wir haben rund hundertfünfzehntausend Einzel analysiert und die Weihnachtspause mit anderen Pausen gleicher Länge verglichen.",
+    1.16
+   ],
+   [
+    10.55,
+    "Das Ergebnis: Nach Weihnachten spielst du neununddreißig Punkte unter deinem Elo, nach anderen Pausen nur vierundzwanzig.",
+    1.11
+   ],
+   [
+    17.65,
+    "Aber schon ab dem zweiten Spiel bist du sogar etwas besser, als dein Elo sagt."
+   ],
+   [
+    23.15,
+    "Also: Plätzchen essen, Couch genießen und im Januar stärker zurückkommen. Frohe Weihnachten!"
+   ]
+  ],
+  "musik": {
+   "stil": "weihnachten",
+   "start": 1.5,
+   "pegel": 0.4,
+   "takte": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "whoosh",
+    3.87,
+    0.1
+   ],
+   [
+    "ticks",
+    4.3,
+    5.8
+   ],
+   [
+    "tap_soft",
+    6.85,
+    1
+   ],
+   [
+    "ticks",
+    7.05,
+    8.45
+   ],
+   [
+    "whoosh",
+    10.27,
+    0.1
+   ],
+   [
+    "tap_soft",
+    11.4,
+    1
+   ],
+   [
+    "ticks",
+    11.9,
+    13.5
+   ],
+   [
+    "tap_soft",
+    14.5,
+    2
+   ],
+   [
+    "whoosh",
+    17.37,
+    0.1
+   ],
+   [
+    "tap",
+    18.1,
+    0
+   ],
+   [
+    "tap",
+    18.8,
+    2
+   ],
+   [
+    "tap",
+    19.5,
+    4
+   ],
+   [
+    "pop",
+    19.8
+   ],
+   [
+    "whoosh",
+    22.87,
+    0.1
+   ],
+   [
+    "tap",
+    24.0,
+    1
+   ],
+   [
+    "tap",
+    25.25,
+    1
+   ],
+   [
+    "tap",
+    26.45,
+    1
+   ],
+   [
+    "tap_soft",
+    26.9,
+    1
+   ],
+   [
+    "tap",
+    27.3,
+    1
+   ],
+   [
+    "ticks",
+    27.5,
+    28.7
+   ],
+   [
+    "pop",
+    28.7
+   ],
+   [
+    "end",
+    29.0,
+    76
+   ],
+   [
+    "cta",
+    29.8
+   ]
+  ],
+  "stimme": [
+   [
+    0.0,
+    4.15,
+    0.1,
+    1.08
+   ],
+   [
+    4.7,
+    11.4,
+    4.15,
+    1.08
+   ],
+   [
+    11.75,
+    19.2,
+    10.55,
+    1.08
+   ],
+   [
+    19.45,
+    23.7,
+    17.65
+   ],
+   [
+    23.75,
+    30.75,
+    23.15
+   ]
+  ]
+ }
+}

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="elo.css">
+<style>
+/* Karussell: alle Slides nebeneinander auf einem Streifen (n x 1080 x 1350), danach in Einzelbilder geschnitten.
+   style: "panorama" (Standard: hell, Kreise laufen ueber die Slide-Grenzen) | "hell" | "navy"
+   Slide-Typen: cover, stat, duel, shot, points, list, clubcard, cta – siehe CLAUDE.md */
+html,body{height:1350px}
+#strip{position:relative;height:1350px;display:flex;overflow:hidden;background:var(--bg);color:var(--fg)}
+.deco{position:absolute;inset:0;pointer-events:none}
+.slide{position:relative;overflow:hidden;flex:0 0 1080px;width:1080px;height:1350px;padding:88px 96px 80px;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:18px}
+.brand img{width:72px;height:72px;display:block}
+.brand .wm{font-size:34px}
+.pg{font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.12em;color:var(--muted-light)}
+.pg b{color:var(--accent)}
+.body{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.h{margin:20px 0 0;font-size:124px;line-height:.92}
+.h.m{font-size:92px}
+.lede{margin:36px 0 0;font-size:36px;line-height:1.45;color:var(--muted);max-width:860px}
+.swipe{position:absolute;right:96px;bottom:84px;z-index:2;display:flex;align-items:center;gap:16px;font-family:var(--display);font-weight:700;font-size:32px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.foot{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding-top:32px;border-top:2px solid var(--line);font-family:var(--display);font-weight:700;font-size:32px;letter-spacing:.04em}
+.foot .src{font-family:var(--body);font-weight:400;font-size:24px;letter-spacing:0;color:var(--muted-light)}
+.num{font-family:var(--display);font-weight:700;line-height:.85;color:var(--accent);font-size:330px;letter-spacing:-.01em}
+.unit{margin-top:24px;font-family:var(--display);font-weight:700;font-size:56px;text-transform:uppercase;line-height:1}
+.nlabel{margin-top:28px;font-size:36px;line-height:1.45;max-width:860px}
+.shot{margin-top:40px;display:flex;justify-content:center;min-height:0}
+.shot img{max-width:100%;max-height:660px;border-radius:20px;border:2px solid var(--line);box-shadow:0 30px 80px rgba(0,0,55,.10);display:block;background:#fff}
+.cap{margin-top:32px;font-size:34px;line-height:1.45}
+.pts{margin:40px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:30px}
+.pts li{display:flex;gap:32px;align-items:baseline;font-size:40px;line-height:1.35;font-weight:600}
+.pts li i{font-style:normal;font-family:var(--display);font-weight:700;font-size:64px;color:var(--accent);flex:0 0 64px;line-height:1}
+.pill{display:inline-flex;align-items:center;gap:16px;margin-top:48px;padding:24px 40px;border-radius:999px;background:var(--accent);color:#fff;font-family:var(--display);font-weight:700;font-size:36px;letter-spacing:.08em;text-transform:uppercase;align-self:flex-start}
+.send{margin-top:40px;padding:32px 40px;border-radius:16px;background:var(--card);font-size:34px;line-height:1.4;font-weight:600;display:flex;gap:28px;align-items:center}
+/* Navy: Cover und CTA dunkel, Inhalt hell */
+.slide.dark{background:#000037;color:#fff;--fg:#fff;--accent:#E0466F;--muted:#B9B9CC;--muted-light:#9A9AB0;--line:#2A2A5C;--card:#0E0E4C}
+.thema{align-self:flex-start;display:inline-block;padding:18px 34px;border-radius:999px;background:var(--accent);color:#fff;font-family:var(--display);font-weight:700;font-size:44px;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+.slide.dark .thema{background:#E0466F}
+.t-cover .h{margin-top:44px}
+.duel{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.duel>div{padding:44px 40px 40px;border-radius:16px;background:var(--card)}
+.duel>div:first-child{background:var(--tint)}
+.duel .v{font-family:var(--display);font-weight:700;font-size:150px;line-height:.85}
+.duel>div:first-child .v{color:var(--accent)}
+.duel .l{margin-top:20px;font-size:32px;line-height:1.35;font-weight:600}
+.dnote{margin-top:32px;font-size:32px;line-height:1.45}
+.boards{margin-top:28px;display:flex;flex-direction:column;gap:26px}
+.board .bl{font-family:var(--display);font-weight:700;font-size:38px;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin-bottom:10px}
+.board .r{display:flex;align-items:baseline;gap:24px;padding:9px 0;border-top:2px solid var(--line);font-size:32px}
+.board .r .p{font-family:var(--display);font-weight:700;font-size:34px;color:var(--muted-light);flex:0 0 40px}
+.board .r .n{flex:1;font-weight:600}
+.board .r .e{font-family:var(--display);font-weight:700;font-size:38px}
+.cc{margin-top:28px;display:flex;align-items:stretch}
+.cc .card{flex:0 0 470px;border:2px solid var(--line);border-radius:20px;background:#fff;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,55,.08)}
+.cc .row{padding:18px 30px;border-top:2px solid var(--line)}
+.cc .row:first-child{border-top:0}
+.cc .row .lb{font-family:var(--display);font-weight:600;font-size:30px}
+.cc .row .vl{margin-top:6px;font-family:var(--display);font-weight:700;font-size:46px;line-height:1;display:flex;align-items:center}
+.cc .row .rk{margin-top:6px;font-size:23px;color:var(--muted-light)}
+.cc .notes{flex:1;display:flex;flex-direction:column}
+.cc .note{flex:1;display:flex;align-items:center;gap:16px;padding-left:0}
+.cc .note .ln{flex:0 0 auto;display:flex;align-items:center}
+.cc .note .tx{font-size:27px;line-height:1.3;font-weight:600}
+.big2{margin-top:26px;font-family:var(--display);font-weight:700;font-size:62px;text-transform:uppercase;line-height:1}
+.lad{margin-top:26px;display:flex;flex-direction:column;gap:8px;position:relative;padding-left:4px}
+.lad .lr{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:22px;height:54px}
+.lad .lp{font-family:var(--display);font-weight:700;font-size:22px;line-height:.95;text-transform:uppercase;text-align:right;color:var(--muted)}
+.lad .lp b{display:block;font-size:30px;color:var(--fg)}
+.lad .lt{display:flex;align-items:center;gap:18px;height:100%}
+.lad .lb{height:100%;border-radius:0 10px 10px 0;background:var(--accent)}
+.lad .lv{font-family:var(--display);font-weight:700;font-size:40px;white-space:nowrap}
+.lad .lv small{font-family:var(--body);font-weight:600;font-size:24px;color:var(--muted-light);margin-right:8px;text-transform:none}
+.lad .lr.hl .lv{color:var(--accent)}
+.lad:before{content:"";position:absolute;left:144px;top:-14px;bottom:-14px;width:4px;background:var(--fg)}
+.lcap{margin-top:30px;font-size:28px;line-height:1.4;color:var(--muted)}
+/* kalib: Vorhersage (Strich) gegen Wirklichkeit (Balken), Achse 50-100 % */
+.kb-leg{display:flex;gap:36px;margin-top:22px;font-size:24px;font-weight:600;color:var(--muted)}
+.kb-leg span{display:inline-flex;align-items:center;gap:12px}
+.kb{margin-top:30px;display:flex;flex-direction:column;gap:18px}
+.kb .kr{display:grid;grid-template-columns:150px 1fr 170px;align-items:center;gap:24px;height:88px}
+.kb .kp{font-family:var(--display);font-weight:700;text-transform:uppercase;text-align:right;line-height:.9;font-size:20px;letter-spacing:.06em;color:var(--muted)}
+.kb .kp b{display:block;font-size:46px;letter-spacing:0;color:var(--fg)}
+.kb .kt{position:relative;height:56px;border-radius:10px;background:var(--card)}
+.kb .kf{position:absolute;left:0;top:0;bottom:0;border-radius:10px;background:var(--accent)}
+.kb .km{position:absolute;top:-14px;bottom:-14px;width:6px;margin-left:-3px;border-radius:3px;background:var(--fg)}
+.kb .ka{font-family:var(--display);font-weight:700;font-size:50px;color:var(--accent);white-space:nowrap}
+.kb-ax{display:grid;grid-template-columns:150px 1fr 170px;gap:24px;margin-top:6px;font-size:20px;font-weight:600;color:var(--muted-light)}
+.kb-ax div{display:flex;justify-content:space-between}
+/* summe: grosse Quote, dann Karte "Beim Rest?" mit Stempel */
+.sm-card{position:relative;margin-top:44px;margin-bottom:60px;padding:40px 44px;border-radius:24px;background:var(--card)}
+.sm-card .q{font-family:var(--display);font-weight:700;font-size:40px;text-transform:uppercase;color:var(--muted)}
+.sm-card .a{margin-top:10px;font-family:var(--display);font-weight:700;font-size:64px;text-transform:uppercase;line-height:1}
+.stamp{position:absolute;right:30px;bottom:-82px;padding:14px 26px;border:7px solid var(--accent);border-radius:14px;color:var(--accent);font-family:var(--display);font-weight:700;font-size:42px;letter-spacing:.06em;text-transform:uppercase;transform:rotate(-9deg);background:rgba(255,255,255,.85);white-space:nowrap}
+/* fork: eine Zahl, zwei Wege (Karte links getoent, rechts neutral, "oder" dazwischen) */
+.fk-num{margin-top:22px;display:flex;align-items:baseline;gap:28px}
+.fk-num .num{font-size:230px}
+.fk-num .q{font-family:var(--display);font-weight:700;font-size:56px;text-transform:uppercase;line-height:1}
+.fk{position:relative;margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:120px}
+.fk .c{padding:40px 32px 36px;border-radius:24px;background:var(--card);display:flex;flex-direction:column;gap:22px}
+.fk .c:first-child{background:var(--tint)}
+.fk .t{font-family:var(--display);font-weight:700;font-size:54px;line-height:.98;text-transform:uppercase}
+.fk .d{font-size:30px;line-height:1.4;font-weight:600;color:var(--muted)}
+.fk .or{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:96px;height:96px;border-radius:50%;background:var(--fg);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:30px;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 0 0 10px var(--bg)}
+</style>
+</head>
+<body>
+<div id="strip"><div class="deco" id="deco"></div></div>
+<script src="elo.js"></script>
+<script>
+(async function(){
+  const C = (window.SPEC && window.SPEC.carousel) || {};
+  const style = C.style || 'panorama', S = C.slides || [], n = S.length;
+  const strip = document.getElementById('strip'), deco = document.getElementById('deco');
+  strip.style.width = (n*1080)+'px'; document.body.style.width = (n*1080)+'px'; document.documentElement.style.width = (n*1080)+'px';
+  const ARROW = '<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>';
+  const md = s => ELO.md(s||''), esc = s => ELO.esc(s||'');
+  S.forEach((s,i) => {
+    const el = document.createElement('div'); el.className = 'slide t-' + s.type;
+    if (style === 'navy' && (s.type === 'cover' || s.type === 'cta' || s.dark)) el.classList.add('dark');
+    const brand = `<div class="brand"><img src="assets/logo.png" alt=""><div class="wm bc">Badminton <span class="acc">ELO</span></div></div>`;
+    const top = `<div class="top">${brand}<div class="pg"><b>${i+1}</b> / ${n}</div></div>`;
+    let body = '';
+    // Deckfolie: Thema-Label (worum geht es, z. B. "Neu auf der Vereinsseite!"), Hook als Schlagzeile, kurzer Teaser
+    if (s.type === 'cover' && s.reelhook) body = `<div style="text-align:center;padding-top:300px"><div style="font-family:var(--body);font-weight:700;font-size:170px;line-height:1;color:var(--accent);white-space:nowrap">${esc(s.delta)}</div><h1 class="bc" style="margin:36px 0 0;font-size:92px;line-height:1;text-transform:uppercase">${md(s.headline)}</h1></div>`;
+    else if (s.type === 'cover') body = `${s.thema?`<div class="thema">${esc(s.thema)}</div>`:''}${s.kicker?`<div class="kicker" style="margin-top:28px">${esc(s.kicker)}</div>`:''}<h1 class="bc h">${md(s.headline)}</h1>${s.teaser?`<p class="lede">${md(s.teaser)}</p>`:''}`;
+    if (s.type === 'versus') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:24px;margin-top:28px"><div class="bc" style="font-size:64px;line-height:.95">${md(s.a)}</div><div class="bc acc" style="font-size:48px;padding-bottom:4px">vs.</div><div class="bc" style="font-size:64px;line-height:.95;text-align:right">${md(s.b)}</div></div><div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;margin-top:28px"><div class="num" style="font-size:190px">${esc(s.va)}</div><div class="bc" style="font-size:120px;color:var(--muted-light)">:</div><div class="num" style="font-size:190px;color:var(--fg);text-align:right">${esc(s.vb)}</div></div>${s.line?`<div class="unit" style="margin-top:36px">${md(s.line)}</div>`:''}${s.label?`<div class="nlabel">${md(s.label)}</div>`:''}${s.disc?`<div style="display:grid;grid-template-columns:repeat(${s.disc.length},1fr);gap:10px;margin-top:32px">${s.disc.map(d=>`<div style="padding:18px 6px;border-radius:14px;background:var(--card);text-align:center"><div class="bc" style="font-size:24px;letter-spacing:.12em;color:var(--muted-light)">${esc(d[0])}</div><div class="bc" style="font-size:38px;margin-top:8px">${esc(d[1])}</div><div style="font-size:23px;margin-top:4px;font-weight:600;color:${String(d[2]).trim().startsWith('+')?'var(--win)':'var(--accent)'}">${esc(d[2])}</div></div>`).join('')}</div>`:''}`;
+    if (s.type === 'duel') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m"${s.titleSize?` data-max="${s.titleSize}"`:''}>${md(s.title)}</h2>${s.sub?`<div class="bc" style="margin-top:34px;font-size:58px;line-height:1.05;text-transform:uppercase">${md(s.sub)}</div>`:''}<div class="duel">${(s.values||[]).map((x,i)=>`<div${s.hl!=null?` style="background:${i===s.hl?'var(--tint)':'var(--card)'}"`:''}><div class="v" style="font-size:${String(x.value).length>6?96:String(x.value).length>4?118:150}px${s.hl!=null?`;color:${i===s.hl?'var(--accent)':'var(--fg)'}`:''}">${esc(x.value)}</div><div class="l">${md(x.label)}</div></div>`).join('')}</div>${s.note?`<div class="dnote">${md(s.note)}</div>`:''}${s.big?`<div class="bc" style="margin-top:40px;padding-top:28px;border-top:3px solid var(--line);font-size:${s.bigSize||64}px;text-transform:uppercase;line-height:1">${md(s.big)}</div>`:''}`;
+    if (s.type === 'list') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div class="boards">${(s.boards||[]).map(b=>`<div class="board"><div class="bl">${esc(b.label)}</div>${b.rows.map((r,k)=>`<div class="r"><span class="p">${k+1}</span><span class="n">${esc(r[0])}</span><span class="e">${esc(r[1])}</span></div>`).join('')}</div>`).join('')}</div>${s.cap?`<div class="cap">${md(s.cap)}</div>`:''}`;
+    if (s.type === 'clubcard') { const info = `<svg width="24" height="24" viewBox="0 0 16 16" style="margin-left:10px;color:#80808F"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="8" cy="4.9" r="0.9" fill="currentColor"/><rect x="7.3" y="6.8" width="1.4" height="4.6" rx="0.7" fill="currentColor"/></svg>`;
+      body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div class="cc"><div class="card">${s.rows.map(r=>`<div class="row" style="color:#000037"><div class="lb">${esc(r.label)}</div><div class="vl">${esc(r.value)}${info}</div><div class="rk">${esc(r.rank)}</div></div>`).join('')}</div><div class="notes">${s.rows.map(r=>`<div class="note">${r.note?`<span class="ln"><i style="display:block;width:12px;height:12px;border-radius:50%;background:var(--accent)"></i><i style="display:block;width:26px;height:4px;background:var(--accent)"></i></span><span class="tx">${md(r.note)}</span>`:''}</div>`).join('')}</div></div>${s.big?`<div class="big2">${md(s.big)}</div>`:''}`; }
+    // Leiter wie "Ab wann gehoerst du zu den Top x %": rows [[Prozent, Wert, hervorheben]], Balken proportional zum Wert (ab 0)
+    if (s.type === 'ladder') { const mx = Math.max(...s.rows.map(r=>+String(r[1]).replace(/\D/g,''))); const nr = s.rows.length;
+      body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div class="lad">${s.rows.map((r,k)=>`<div class="lr${r[2]?' hl':''}"><div class="lp">Top<b>${esc(r[0])}</b></div><div class="lt"><div class="lb" style="width:${(560*(+String(r[1]).replace(/\D/g,''))/mx).toFixed(0)}px;opacity:${(0.22+0.78*(k+1)/nr).toFixed(2)}"></div><div class="lv"><small>ab</small>${esc(r[1])}</div></div></div>`).join('')}</div>${s.cap?`<div class="lcap">${md(s.cap)}</div>`:''}`; }
+    // Kalibrierung: rows [[vorhergesagt, tatsaechlich]] in Prozent, Achse 50-100 %
+    if (s.type === 'kalib') { const num = x => parseFloat(String(x).replace(',', '.')), pos = x => Math.max(0, Math.min(100, (num(x) - 50) * 2)).toFixed(1) + '%';
+      body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div class="kb-leg"><span><i style="display:block;width:30px;height:20px;border-radius:5px;background:var(--accent)"></i>${esc(s.legA||'So oft gewinnt der Favorit')}</span><span><i style="display:block;width:6px;height:30px;border-radius:3px;background:var(--fg)"></i>${esc(s.legP||'ELO-Vorhersage')}</span></div><div class="kb">${s.rows.map(r=>`<div class="kr"><div class="kp">${esc(s.pre||'ELO sagt')}<b>${esc(r[0])}</b></div><div class="kt"><div class="kf" style="width:${pos(r[1])}"></div><div class="km" style="left:${pos(r[0])}"></div></div><div class="ka">${esc(r[1])}</div></div>`).join('')}</div><div class="kb-ax"><span></span><div><span>50 %</span><span>75 %</span><span>100 %</span></div><span></span></div>${s.cap?`<div class="lcap" style="font-size:30px;color:var(--fg)">${md(s.cap)}</div>`:''}`; }
+    if (s.type === 'summe') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<div class="num" style="margin-top:20px;font-size:250px">${esc(s.value)}</div><div class="unit">${md(s.unit)}</div>${s.label?`<div class="nlabel" style="font-size:32px">${md(s.label)}</div>`:''}<div class="sm-card"><div class="q">${md(s.rest||'Beim Rest?')}</div><div class="a">${md(s.restT)}</div>${s.stamp?`<div class="stamp">${esc(s.stamp)}</div>`:''}</div>`;
+    // Kalibrierung als XY-Diagramm: points [[vorhergesagt, tatsaechlich]] in Prozent, Achsen lo..hi, Diagonale = perfekte Vorhersage
+    if (s.type === 'kalibxy') { const lo = s.lo ?? 50, hi = s.hi ?? 100, W = s.size ?? 600, X = v => (v - lo) / (hi - lo) * W, Y = v => W - X(v), num = x => parseFloat(String(x).replace(',', '.'));
+      let g = ''; for (let v = lo; v <= hi; v += 10) g += `<line x1="${X(v)}" y1="0" x2="${X(v)}" y2="${W}" stroke="var(--line)" stroke-width="2"/><line x1="0" y1="${Y(v)}" x2="${W}" y2="${Y(v)}" stroke="var(--line)" stroke-width="2"/><text x="${X(v)}" y="${W + 34}" text-anchor="middle" font-size="22" font-weight="600" fill="var(--muted-light)">${v} %</text><text x="-16" y="${Y(v) + 8}" text-anchor="end" font-size="22" font-weight="600" fill="var(--muted-light)">${v} %</text>`;
+      const pts = s.points.map(p => { const x = X(num(p[0])), y = Y(num(p[1])), yd = Y(num(p[0])); return `<g opacity="${s.hl ? .45 : 1}"><line x1="${x}" y1="${yd}" x2="${x}" y2="${y}" stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="13" fill="var(--accent)" stroke="#fff" stroke-width="4"/></g>`; }).join('');
+      body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div style="display:flex;gap:30px;margin-top:6px;font-size:24px;font-weight:600;color:var(--muted)"><span style="display:inline-flex;align-items:center;gap:10px"><i style="display:block;width:22px;height:22px;border-radius:50%;background:var(--accent)"></i>${esc(s.legA||'So oft gewinnt der Favorit wirklich')}</span><span style="display:inline-flex;align-items:center;gap:10px"><i style="display:block;width:36px;border-top:4px dashed var(--fg)"></i>${esc(s.legP||'Perfekte Vorhersage')}</span></div><svg viewBox="-110 -20 ${W + 140} ${W + 110}" style="width:${W + 140}px;margin-top:26px;overflow:visible;font-family:var(--body)"><line x1="0" y1="${W}" x2="${W}" y2="0" stroke="var(--fg)" stroke-width="4" stroke-dasharray="14 10"/>${g}<line x1="0" y1="${W}" x2="${W}" y2="${W}" stroke="var(--fg)" stroke-width="4"/><line x1="0" y1="0" x2="0" y2="${W}" stroke="var(--fg)" stroke-width="4"/>${pts}${s.hl ? (() => { const hx = X(num(s.hl.x)), hy = Y(num(s.hl.y)); return `<line x1="${hx}" y1="${W}" x2="${hx}" y2="${hy}" stroke="var(--accent)" stroke-width="4" stroke-dasharray="9 7"/><line x1="0" y1="${hy}" x2="${hx}" y2="${hy}" stroke="var(--accent)" stroke-width="4" stroke-dasharray="9 7"/><circle cx="${hx}" cy="${hy}" r="17" fill="var(--accent)" stroke="#fff" stroke-width="5"/><circle cx="${hx}" cy="${hy}" r="27" fill="none" stroke="var(--accent)" stroke-width="3" opacity=".5"/><text x="${hx + 12}" y="${W - 14}" font-size="27" font-weight="700" fill="var(--accent)" style="paint-order:stroke;stroke:#fff;stroke-width:8px">${esc(s.hl.lx||'')}</text><text x="12" y="${hy - 12}" font-size="27" font-weight="700" fill="var(--accent)" style="paint-order:stroke;stroke:#fff;stroke-width:8px">${esc(s.hl.ly||'')}</text>${s.hl.note?`<text x="${hx - 12}" y="${W - 14}" text-anchor="end" font-size="27" font-weight="700" fill="var(--fg)" style="paint-order:stroke;stroke:#fff;stroke-width:8px">${esc(s.hl.note)}</text>`:''}`; })() : ''}<text x="${W/2}" y="${W + 78}" text-anchor="middle" font-size="24" font-weight="700" fill="var(--fg)">${esc(s.xlab||'ELO sagt: Favorit gewinnt zu …')}</text><text transform="translate(-92 ${W/2}) rotate(-90)" text-anchor="middle" font-size="24" font-weight="700" fill="var(--fg)">${esc(s.ylab||'Tatsächlich gewonnen')}</text></svg>${s.cap?`<div class="lcap" style="font-size:30px;color:var(--fg);margin-top:18px">${md(s.cap)}</div>`:''}`; }
+    // Vergleich: rows [[Label, Wert ("74,1 %" oder "63–71 %"), hervorheben, Zusatz]], Balken auf Achse lo..hi
+    if (s.type === 'vergleich') { const lo = s.lo ?? 50, hi = s.hi ?? 80, W = s.w ?? 420, nums = v => String(v).replace(/[^\d,–-]/g,'').split(/[–-]/).map(x=>parseFloat(x.replace(',','.'))), px = v => ((v - lo) / (hi - lo) * W).toFixed(1);
+      body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div style="margin-top:30px;display:flex;flex-direction:column;gap:20px">${s.rows.map(r=>{ const [a,b] = nums(r[1]); const hl = !!r[2];
+        return `<div style="display:grid;grid-template-columns:300px ${W}px 1fr;align-items:center;gap:22px"><div style="text-align:right;line-height:1.15"><div class="bc" style="font-size:32px;text-transform:uppercase;color:${hl?'var(--accent)':'var(--fg)'}">${esc(r[0])}</div>${r[3]?`<div style="font-size:21px;color:var(--muted)">${esc(r[3])}</div>`:''}</div><div style="position:relative;height:46px;border-radius:8px;background:var(--card)"><div style="position:absolute;top:0;bottom:0;left:0;width:${px(a)}px;border-radius:8px;background:${hl?'var(--accent)':'var(--fg)'};opacity:${hl?1:.8}"></div>${b?`<div style="position:absolute;top:0;bottom:0;left:${px(a)}px;width:${px(b)-px(a)}px;border-radius:0 8px 8px 0;background:var(--fg);opacity:.28"></div>`:''}</div><div class="bc" style="font-size:40px;white-space:nowrap;color:${hl?'var(--accent)':'var(--fg)'}">${esc(r[1])}</div></div>`; }).join('')}</div>${s.cap?`<div class="bc" style="margin-top:44px;padding-top:28px;border-top:3px solid var(--line);font-size:40px;text-transform:uppercase;line-height:1.05">${md(s.cap)}</div>`:''}${s.link?`<div style="margin-top:26px;display:flex;align-items:center;gap:20px;padding:20px 28px;border:5px solid var(--accent);border-radius:18px;background:#fff"><div style="flex:1"><div class="bc" style="font-size:30px;text-transform:uppercase;color:var(--muted)">${md(s.link.label)}</div><div class="bc" style="font-size:42px;line-height:1.05;color:var(--accent);text-transform:none;white-space:nowrap">${esc(s.link.url)}</div></div><div class="bc" style="font-size:64px;color:var(--accent)">→</div></div>`:''}${s.fn?`<div style="margin-top:22px;font-size:19px;line-height:1.4;color:var(--muted-light)">${md(s.fn)}</div>`:''}`; }
+    // Paare: rows [[Label, Zusatz, Wert A (grau), Wert B (rot)]], je Zeile zwei Balken auf Achse 0..hi; legA/legB = Legende
+    if (s.type === 'paare') { const hi = s.hi ?? 45, W = s.w ?? 560, num = v => parseFloat(String(v).replace(/[^\d,]/g,'').replace(',','.')), px = v => (num(v) / hi * W).toFixed(1);
+      const bar = (v, red) => `<div style="display:flex;align-items:center;gap:18px"><div style="height:${s.barH??40}px;width:${px(v)}px;border-radius:0 8px 8px 0;background:${red?'var(--accent)':'var(--fg)'};opacity:${red?1:.75}"></div><div class="bc" style="font-size:36px;white-space:nowrap;color:${red?'var(--accent)':'var(--fg)'}">${esc(v)}</div></div>`;
+      body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div style="display:flex;gap:34px;margin-top:10px;font-size:26px;font-weight:600;color:var(--muted)"><span style="display:inline-flex;align-items:center;gap:10px"><i style="display:block;width:30px;height:22px;border-radius:4px;background:var(--fg);opacity:.75"></i>${esc(s.legA||'bis 21')}</span><span style="display:inline-flex;align-items:center;gap:10px"><i style="display:block;width:30px;height:22px;border-radius:4px;background:var(--accent)"></i>${esc(s.legB||'bis 15')}</span></div><div style="margin-top:34px;display:flex;flex-direction:column;gap:${s.gap??26}px">${s.rows.map(r=>`<div style="display:grid;grid-template-columns:250px 1fr;align-items:center;gap:22px"><div style="text-align:right;line-height:1.1"><div class="bc" style="font-size:34px;text-transform:uppercase">${esc(r[0])}</div>${r[1]?`<div style="font-size:21px;color:var(--muted)">${esc(r[1])}</div>`:''}</div><div style="display:flex;flex-direction:column;gap:8px;border-left:4px solid var(--fg)">${bar(r[2],false)}${bar(r[3],true)}</div></div>`).join('')}</div>${s.cap?`<div class="bc" style="margin-top:40px;padding-top:26px;border-top:3px solid var(--line);font-size:38px;text-transform:uppercase;line-height:1.05">${md(s.cap)}</div>`:''}${s.fn?`<div style="margin-top:18px;font-size:19px;line-height:1.4;color:var(--muted-light)">${md(s.fn)}</div>`:''}`; }
+    if (s.type === 'fork') { const ic = k => k==='sad'
+        ? '<svg width="96" height="96" viewBox="0 0 48 48" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><circle cx="17" cy="19" r="1.6" fill="var(--accent)"/><circle cx="31" cy="19" r="1.6" fill="var(--accent)"/><path d="M15 34c4-5 14-5 18 0"/></svg>'
+        : '<svg width="96" height="96" viewBox="0 0 48 48" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="20"/><path d="M24 34V14"/><path d="M16 22l8-8 8 8"/></svg>';
+      body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<div class="fk-num"><div class="num">${esc(s.value)}</div><div class="q">${md(s.unit)}</div></div><div class="fk">${(s.ways||[]).map(w=>`<div class="c">${ic(w.icon)}<div class="t">${md(w.t)}</div>${w.d?`<div class="d">${md(w.d)}</div>`:''}</div>`).join('')}<div class="or">${esc(s.or||'oder')}</div></div>`; }
+    if (s.type === 'stat') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<div class="num" style="margin-top:28px">${esc(s.value)}</div><div class="unit">${md(s.unit)}</div><div class="nlabel">${md(s.label)}</div>`;
+    if (s.type === 'shot') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div class="shot"><img src="${s.src}" style="${s.maxH?`max-height:${s.maxH}px;`:''}${s.plain?'border:0;box-shadow:none;border-radius:0;':''}"></div>${s.cap?(s.capBig?`<div class="bc" style="margin-top:32px;font-size:${s.capBig}px;text-transform:uppercase;line-height:1.02">${md(s.cap)}</div>`:`<div class="cap">${md(s.cap)}</div>`):''}`;
+    if (s.type === 'points') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><ul class="pts">${(s.points||[]).map((p,k)=>`<li><i>${k+1}</i><span>${md(p)}</span></li>`).join('')}</ul>${s.cap?`<div class="bc" style="margin-top:56px;padding-top:32px;border-top:3px solid var(--line);font-size:48px;text-transform:uppercase;line-height:1">${md(s.cap)}</div>`:''}`;
+    if (s.type === 'gruss') body = `<div style="display:flex;flex-direction:column;align-items:center;text-align:center;width:100%"><div class="gruss-baum"></div><h2 class="bc h" style="margin-top:36px;font-size:150px;line-height:.92;text-transform:uppercase">${md(s.gruss)}</h2>${s.sig?`<div style="margin-top:28px;font-size:44px;font-weight:600;color:var(--muted)">${md(s.sig)}</div>`:''}</div>`;
+    if (s.type === 'cta') body = `<h2 class="bc h">${md(s.headline)}</h2>${s.send?`<div class="send"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" style="flex:0 0 auto;color:var(--accent)"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg><span>${md(s.send)}</span></div>`:''}<span class="pill">${esc(s.cta||'Link in Bio')} ${ARROW}</span>`;
+    const HICON = {
+      gans: '<path d="M3 15.5C3 11.6 6.8 9 11.5 9S20 11.6 20 15.5"/><path d="M1.8 15.5h19.4"/><path d="M4.5 18.5h14"/><path d="M15.2 10.4l2.9-3.5"/><circle cx="18.9" cy="6" r="1.1"/><path d="M11.8 9.1l1.2-3.8"/><circle cx="13.4" cy="4.2" r="1.1"/>',
+      plaetzchen: '<path d="M20.9 12.4A8.9 8.9 0 1 1 11.6 3.1a3 3 0 0 0 3.4 3.5 3 3 0 0 0 3.3 3.4 2.6 2.6 0 0 0 2.6 2.4z"/><circle cx="8.3" cy="9.2" r="1.1" fill="currentColor"/><circle cx="13.6" cy="12.6" r="1.1" fill="currentColor"/><circle cx="8.6" cy="15.6" r="1.1" fill="currentColor"/><circle cx="15.4" cy="17" r=".9" fill="currentColor"/><circle cx="11.2" cy="7.4" r=".7" fill="currentColor"/>',
+      couch: '<path d="M5 11V8.2A2.2 2.2 0 0 1 7.2 6h9.6A2.2 2.2 0 0 1 19 8.2V11"/><path d="M3.6 10.8A1.6 1.6 0 0 1 5.2 12.4V14.8h13.6v-2.4a1.6 1.6 0 1 1 3.2 0V17.6H2v-5.2a1.6 1.6 0 0 1 1.6-1.6z"/><path d="M4.5 17.6v1.8M19.5 17.6v1.8"/>'};
+    const haenger = () => [['gans',480,250],['plaetzchen',670,350],['couch',860,200]].map(([k,x,len]) => { const r = 100;
+      return `<div style="position:absolute;left:${x-r}px;top:0;width:${2*r}px;z-index:3">
+        <div style="position:absolute;left:${r-1.5}px;top:0;width:3px;height:${len}px;background:var(--fg)"></div>
+        <div style="position:absolute;left:${r-20}px;top:${len-4}px;width:40px;height:28px;border-radius:6px;background:var(--fg)"></div>
+        <div style="position:absolute;left:0;top:${len+20}px;width:${2*r}px;height:${2*r}px;border-radius:50%;background:#FBE3E9;border:7px solid var(--accent);box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:var(--fg)">
+          <svg width="${r*1.15}" height="${r*1.15}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${HICON[k]}</svg></div></div>`; }).join('');
+    const foot = s.type === 'cover' ? '' : `<div class="foot"><span>badminton-elo.de</span><span class="src">${esc(s.src_note||C.source||'')}</span></div>`;
+    el.innerHTML = (C.titelbild && s.type === 'cover' ? top.replace(/<div class="pg">.*?<\/div>/, '') : top) + (s.reelhook ? haenger() : '') + `<div class="body">${body}</div>` + foot + (s.type === 'cover' && !C.titelbild ? `<div class="swipe">${esc(s.swipe||'Wischen')} ${ARROW}</div>` : '');
+    strip.appendChild(el);
+  });
+  // Deko
+  if (style === 'hell' || style === 'navy') {
+    // je Slide der Kreis oben rechts wie im Post (nur auf hellen Slides)
+    [...strip.querySelectorAll('.slide')].forEach((el,i)=>{ if (!el.classList.contains('dark') || style==='hell') { const c=document.createElement('div'); c.style.cssText=`position:absolute;right:-200px;top:-200px;width:560px;height:560px;border-radius:50%;background:${el.classList.contains('dark')?'#0C0C4A':'var(--circle)'};z-index:1`; el.prepend(c);} else { const c=document.createElement('div'); c.style.cssText='position:absolute;right:-200px;top:-200px;width:560px;height:560px;border-radius:50%;background:#0C0C4A;z-index:1'; el.prepend(c);} });
+  }
+  if (style === 'panorama') {
+    // durchgehende Elemente ueber die Slide-Grenzen: Kreise auf den Schnittkanten + eine rote Linie, die von Slide zu Slide weiterlaeuft
+    let h = '';
+    for (let k=1;k<n;k++) { const big = k%2; h += `<div style="position:absolute;left:${k*1080 - (big?330:240)}px;top:${big?-260:1090}px;width:${big?660:480}px;height:${big?660:480}px;border-radius:50%;background:var(--circle)"></div>`; }
+    h += `<div style="position:absolute;left:96px;right:96px;top:1214px;height:6px;background:var(--line)"></div>`;
+    for (let k=0;k<n;k++) h += `<div style="position:absolute;left:${k*1080+96}px;top:1214px;width:${k===n-1?888:1080}px;height:6px;background:var(--accent);opacity:${0.25+0.75*(k+1)/n}"></div><div style="position:absolute;left:${k*1080+96-9}px;top:1208px;width:18px;height:18px;border-radius:50%;background:var(--accent)"></div>`;
+    deco.innerHTML = h;
+    strip.querySelectorAll('.foot').forEach(f=>{ f.style.borderTop='0'; f.style.paddingTop='56px'; });
+  }
+  if (C.deko === 'schnee') {
+    const FL = '<svg viewBox="-12 -12 24 24" width="100%" height="100%"><g stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none">' + [0,60,120,180,240,300].map(a => `<g transform="rotate(${a})"><line x1="0" y1="0" x2="0" y2="-10.5"/><line x1="0" y1="-6" x2="-3.2" y2="-8.8"/><line x1="0" y1="-6" x2="3.2" y2="-8.8"/></g>`).join('') + '</g></svg>';
+    let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647, lay = document.createElement('div');
+    lay.style.cssText = 'position:absolute;inset:0;pointer-events:none;z-index:1';
+    let h = ''; for (let i = 0; i < n * (C.schneeDichte || 9); i++) { const sz = 18 + rnd() * 50, red = rnd() < 0.55; h += `<div style="position:absolute;left:${(rnd() * n * 1080).toFixed(0)}px;top:${(rnd() * 1350).toFixed(0)}px;width:${sz}px;height:${sz}px;color:${red ? 'var(--accent)' : 'var(--fg)'};opacity:${(red ? (C.schneeDichte ? 0.18 : 0.14) + rnd() * 0.16 : (C.schneeDichte ? 0.08 : 0.06) + rnd() * 0.09).toFixed(2)};transform:rotate(${(rnd() * 60).toFixed(0)}deg)">${FL}</div>`; }
+    lay.innerHTML = h; strip.appendChild(lay);
+    // Weihnachtsbaum (wie im Reel-Schluss) unten rechts auf der Endfolie
+    window.ELO_BAUM = function (w) {
+      // Weihnachtsbaum in einer 300x390-Box (Ausnahme vom ELO-Farbschema auf Chris' Wunsch: gruen, Stamm braun, Stern gold).
+      // Kugeln = Federbaelle (weisse Federn, rote Korken). Klassen: b-st Stamm, b-l Ebenen, b-k Federbaelle, b-s Stern.
+      const lay = [[150, 64, 95, 150, '#2F8F46'], [150, 130, 120, 235, '#2A8340'], [150, 200, 145, 330, '#25763A']];
+      const fb = [[112,138],[186,128],[150,172],[95,212],[205,204],[130,250],[192,262],[80,298],[150,300],[220,292],[116,318]];
+      const shuttle = (x, y, k, i) => `<g class="b-k" data-x="${x}" data-y="${y}"><g transform="translate(${x} ${y}) scale(${k})">
+          <path d="M-24 -54 L24 -54 L10 -12 L-10 -12 Z" fill="#fff" stroke="var(--accent)" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M-12 -54 L-5 -12 M0 -56 L0 -12 M12 -54 L5 -12 M-21 -36 L21 -36" stroke="var(--accent)" stroke-width="3"/>
+          <circle cx="0" cy="0" r="13" fill="var(--accent)"/></g></g>`;
+      const star = (cx, cy, r) => { let d = ''; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.45 : r; d += (i ? 'L' : 'M') + (cx + rr * Math.cos(a)).toFixed(1) + ' ' + (cy + rr * Math.sin(a)).toFixed(1) + ' '; } return d + 'Z'; };
+      return `<svg viewBox="0 0 300 390" width="${w}" height="${w*1.3}" style="overflow:visible">
+        <rect class="b-st" x="134" y="328" width="32" height="44" rx="4" fill="#7A4A2A"/>
+        ${lay.map(([x,y,h,u,c],i)=>`<path class="b-l" data-i="${i}" d="M${x} ${y} L${x+h} ${u} Q${x} ${u+14} ${x-h} ${u} Z" fill="${c}" style="transform-origin:150px ${u}px"/>`).join('')}
+        ${fb.map(([x,y],i)=>shuttle(x, y, i%3 ? 0.42 : 0.5, i)).join('')}
+        <g class="b-s" style="transform-origin:150px 48px"><path d="${star(150, 48, 30)}" fill="#F2B705" stroke="#D99A00" stroke-width="2.5" stroke-linejoin="round"/></g>
+      </svg>`;
+    };
+    const endS = [...strip.children].filter(x => x.classList && x.classList.contains('slide')).pop();
+    const gb = endS && endS.querySelector('.gruss-baum'); if (gb) gb.innerHTML = window.ELO_BAUM(C.baumW || 430);
+    else if (endS) { const t = document.createElement('div'); t.style.cssText = 'position:absolute;right:70px;bottom:150px;z-index:3'; t.innerHTML = window.ELO_BAUM(250); endS.appendChild(t); }
+  }
+  await ELO.ready();
+  strip.querySelectorAll('.h').forEach(h => { const s = h.closest('.slide'); ELO.fit(h, +h.dataset.max || (h.classList.contains('m')?92:124), 60, () => s.scrollHeight <= 1350 && h.scrollWidth <= 888); });
+  strip.querySelectorAll('.t-stat .num').forEach(v => { v.style.whiteSpace='nowrap'; ELO.fit(v, 330, 160, () => v.scrollWidth <= 888); });
+  window.OVER = [...strip.querySelectorAll('.slide')].map((sl,i)=>{ const b = sl.querySelector('.body'); return (b.scrollHeight > b.clientHeight + 1 || sl.querySelector('.top').getBoundingClientRect().top > 89) ? i+1 : 0; }).filter(Boolean);
+  window.READY = true; window.SLIDES = n;
+})();
+</script>
+</body>
+</html>

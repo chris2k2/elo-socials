@@ -1,0 +1,246 @@
+{
+ "reel": {
+  "html": "custom/gegen-wen.html",
+  "sprechtext": [
+   [
+    0.1,
+    "Du hast gewonnen. Aber gegen wen?"
+   ],
+   [
+    2.35,
+    "Ein Sieg: achtundzwanzig Punkte. Oder vierundachtzig."
+   ],
+   [
+    5.85,
+    "Du bist Favorit und gewinnst: plus achtundzwanzig."
+   ],
+   [
+    9.45,
+    "Jetzt andersrum. Überraschung: plus vierundachtzig."
+   ],
+   [
+    13.05,
+    "Warum so viel? Gegen Stärkere gibt es mehr. Und je unsicherer dein Elo, desto mehr steht auf dem Spiel."
+   ],
+   [
+    18.65,
+    "Gegen wen hast du zuletzt gewonnen? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "whoosh",
+    2.27,
+    0.1
+   ],
+   [
+    "pop",
+    2.9
+   ],
+   [
+    "tap_soft",
+    3.5,
+    1
+   ],
+   [
+    "pop",
+    3.9
+   ],
+   [
+    "tap_soft",
+    4.5,
+    2
+   ],
+   [
+    "whoosh",
+    5.67,
+    0.1
+   ],
+   [
+    "tap_soft",
+    6.2,
+    1
+   ],
+   [
+    "ticks",
+    6.4,
+    7.1
+   ],
+   [
+    "pop",
+    7.1
+   ],
+   [
+    "whoosh",
+    9.27,
+    0.1
+   ],
+   [
+    "tap_soft",
+    9.9,
+    1
+   ],
+   [
+    "ticks",
+    10.1,
+    10.8
+   ],
+   [
+    "pop",
+    10.8
+   ],
+   [
+    "whoosh",
+    12.87,
+    0.1
+   ],
+   [
+    "tap_soft",
+    13.1,
+    1
+   ],
+   [
+    "ticks",
+    14.0,
+    14.8
+   ],
+   [
+    "tap",
+    14.8,
+    1
+   ],
+   [
+    "ticks",
+    15.7,
+    16.7
+   ],
+   [
+    "pop",
+    16.7
+   ],
+   [
+    "tap_soft",
+    17.2,
+    2
+   ],
+   [
+    "whoosh",
+    18.47,
+    0.1
+   ],
+   [
+    "end",
+    18.6,
+    69
+   ],
+   [
+    "end",
+    19.0,
+    76
+   ],
+   [
+    "cta",
+    19.4
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    2.53,
+    0.1,
+    1.1
+   ],
+   [
+    2.95,
+    6.88,
+    2.45,
+    1.18
+   ],
+   [
+    7.29,
+    10.77,
+    5.85
+   ],
+   [
+    11.2,
+    14.87,
+    9.45,
+    1.05
+   ],
+   [
+    15.29,
+    21.6,
+    13.05,
+    1.14
+   ],
+   [
+    22.03,
+    24.72,
+    18.65
+   ]
+  ]
+ },
+ "carousel": {
+  "deck": {
+   "thema": "Kurz erklärt",
+   "schlagzeile": "Gewonnen. Aber gegen wen?",
+   "rot": "wen?",
+   "teaser": "Ein Sieg bringt dir +28 oder +84 Punkte. Woran das liegt, in drei Folien."
+  },
+  "end": {
+   "frage": "Gegen wen hast du zuletzt gewonnen?",
+   "rot": "wen",
+   "schick das": "deinem Doppelpartner"
+  },
+  "style": "panorama",
+  "source": "Stand 13.12.2026",
+  "slides": [
+   {
+    "type": "duel",
+    "kicker": "Ein Sieg, zwei Fälle",
+    "title": "*+28* oder *+84*",
+    "values": [
+     {
+      "value": "+28",
+      "label": "Du (2100) schlägst eine **1900**: der erwartete Sieg"
+     },
+     {
+      "value": "+84",
+      "label": "Du (1900) schlägst eine **2100**: die Überraschung"
+     }
+    ],
+    "note": "Beispiel: du ±150, Gegner ±80."
+   },
+   {
+    "type": "points",
+    "kicker": "Warum so viel?",
+    "title": "Zwei *Gründe*",
+    "points": [
+     "**Gegen Stärkere gibt es mehr.** Je unwahrscheinlicher dein Sieg, desto mehr Punkte.",
+     "**Je unsicherer dein ELO, desto mehr steht auf dem Spiel.** Das ± zeigt, wie sicher sich das System bei dir ist."
+    ]
+   },
+   {
+    "type": "duel",
+    "kicker": "Je unsicherer, desto mehr",
+    "title": "Dein *±* entscheidet mit",
+    "values": [
+     {
+      "value": "+84",
+      "label": "Überraschungssieg mit **±150**"
+     },
+     {
+      "value": "+11",
+      "label": "derselbe Sieg mit **±50**"
+     }
+    ],
+    "note": "**Warum?** Ein großes ± heißt: Das System kennt dich noch nicht gut. Jedes Ergebnis verrät dann viel über deine echte Stärke, also bewegt sich dein ELO stärker. Beispiel: du 1900, Gegner 2100 ±80."
+   }
+  ]
+ }
+}

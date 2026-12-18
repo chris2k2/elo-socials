@@ -1,0 +1,456 @@
+{
+ "carousel": {
+  "deck": {
+   "thema": "Neu berechnet",
+   "schlagzeile": "Bis 15 ist ~~Lotterie~~ keine Ausrede.",
+   "rot": "Ausrede.",
+   "teaser": "64.409 Turnierspiele: Der Favorit gewinnt bis 15 fast genauso oft."
+  },
+  "end": {
+   "frage": "Wie ändert 3×15 unseren Sport?",
+   "rot": "3×15",
+   "schick das": "dem, der immer bis 21 will"
+  },
+  "style": "panorama",
+  "source": "Stand 15.12.2026",
+  "slides": [
+   {
+    "type": "points",
+    "kicker": "Kurz erklärt",
+    "title": "Ab 4. Januar spielen wir *bis 15*",
+    "points": [
+     "**Alle DBV-Turniere** spielen 3×15 statt 3×21, U19 und O19.",
+     "**Liga:** Der DBV empfiehlt den Landesverbänden den Umstieg zur Saison 2027/28."
+    ],
+    "cap": "Was heißt das für den *klaren Favoriten?*"
+   },
+   {
+    "type": "duel",
+    "title": "„Der klare Favorit\nverliert jetzt *öfter.*“",
+    "sub": "Klare Favoriten gewinnen:",
+    "hl": 1,
+    "values": [
+     {
+      "value": "89,2 %",
+      "label": "**bis 21**"
+     },
+     {
+      "value": "88,5 %",
+      "label": "**bis 15** (−0,7 %)"
+     }
+    ],
+    "big": "Stimmt. Aber *kaum.*",
+    "note": "Klarer Favorit = 80–90 % Siegchance laut ELO. 10.946 Turnierspiele bis 15, Erwachsene seit August 2025, ohne Erstspiele und Aufgaben.",
+    "bigSize": 56,
+    "titleSize": 84
+   },
+   {
+    "type": "shot",
+    "kicker": "In Summe heißt das",
+    "title": "Über alle Spiele:\nnur *0,2 %* Unterschied.",
+    "src": "screens/b15-tausend2.png",
+    "maxH": 430,
+    "plain": true,
+    "cap": "*2* von 1.000. Kaum *messbar.*",
+    "capBig": 60
+   },
+   {
+    "type": "duel",
+    "title": "Warum fühlt es sich trotzdem wie *Lotterie* an?",
+    "sub": "Sätze mit nur *2 Punkten* Abstand:",
+    "hl": 1,
+    "values": [
+     {
+      "value": "17 %",
+      "label": "**bis 21**"
+     },
+     {
+      "value": "22 %",
+      "label": "**bis 15** (+5 %)"
+     }
+    ],
+    "note": "Alle Sätze, Erwachsene seit August 2025, ohne Erstspiele und Aufgaben."
+   },
+   {
+    "type": "shot",
+    "kicker": "Unser Schluss daraus",
+    "title": "Mehr *Herzklopfen.*",
+    "src": "screens/b15-ekg.png",
+    "plain": true,
+    "maxH": 220,
+    "cap": "Gleicher *Sieger.*",
+    "capBig": 92
+   }
+  ]
+ },
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "swap",
+    "kicker": "Neue Zählweise",
+    "pre": "Bis 15 ist",
+    "old": "Lotterie.",
+    "new": "keine *Ausrede.*",
+    "strikeAt": 0.9,
+    "gap": 0.6,
+    "dur": 3.4
+   },
+   {
+    "type": "versus",
+    "kicker": "Klare Favoriten: 80–90 % Siegchance laut ELO",
+    "title": "„Der klare Favorit\nverliert jetzt *öfter.*“",
+    "titleSize": 84,
+    "a": "Bis 21",
+    "b": "Bis 15",
+    "va": "89,2 %",
+    "vb": "88,5 %",
+    "delay": 1.2,
+    "bDelay": 4.7,
+    "line": "Stimmt. Aber *kaum.*",
+    "lineAt": 7.8,
+    "cap": "10.946 Turnierspiele bis 15, Erwachsene seit August 2025, ohne Erstspiele und Aufgaben",
+    "size": 130,
+    "dur": 11.1,
+    "aDelay": 1.3,
+    "diff": "(−0,7 %)",
+    "diffAt": 7.2,
+    "diffSize": 56,
+    "diffColor": "var(--accent)",
+    "capAt": 2.0
+   },
+   {
+    "type": "custom",
+    "script": "custom/tausend.js",
+    "name": "tausend",
+    "title": "Über alle Spiele:\nnur *0,2 %* Unterschied.",
+    "line": "*2* von 1.000.\nKaum *messbare* Unterschiede.",
+    "fill": [
+     0.2,
+     0.9
+    ],
+    "redAt": 1.0,
+    "lineAt": 1.2,
+    "capAt": 99,
+    "dur": 3.9,
+    "red": [
+     413,
+     731
+    ],
+    "titleSize": 80,
+    "lineSize": 64,
+    "redScale": 1.0
+   },
+   {
+    "type": "versus",
+    "a": "Bis 21",
+    "b": "Bis 15",
+    "va": "17 %",
+    "vb": "22 %",
+    "size": 150,
+    "dur": 8.3,
+    "title": "Warum fühlt es sich *trotzdem* so an?",
+    "delay": 2.0,
+    "titleSize": 84,
+    "aDelay": 0,
+    "diff": "(+5 %)",
+    "diffColor": "var(--accent)",
+    "diffAt": 4.9,
+    "bDelay": 2.6
+   },
+   {
+    "type": "custom",
+    "script": "custom/herzklopfen.js",
+    "name": "herzklopfen",
+    "top": "Mehr *Herzklopfen.*",
+    "bottom": "Gleicher *Sieger.*",
+    "drawTo": 1.3,
+    "podAt": 2.2,
+    "botAt": 2.3,
+    "dur": 4.2,
+    "topAt": 1.35
+   },
+   {
+    "type": "outro",
+    "headline": "Wie ändert *3×15* unseren Sport?",
+    "dur": 4.1,
+    "path": "DBV-Turniere ab 4. Januar · Liga empfohlen ab 2027/28",
+    "pathAt": 0.3,
+    "pathSize": 36
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Bis fünfzehn ist Lotterie? Nein, keine Ausrede."
+   ],
+   [
+    3.5,
+    "Oft gelesen: Der klare Favorit verliert jetzt öfter."
+   ],
+   [
+    6.6,
+    "Bis einundzwanzig gewinnt der klare Favorit neunundachtzig Komma zwei.",
+    1.1
+   ],
+   [
+    10.0,
+    "Bis fünfzehn null Komma sieben Prozentpunkte weniger."
+   ],
+   [
+    12.45,
+    "Stimmt, aber kaum."
+   ],
+   [
+    14.6,
+    "In Summe: zwei von tausend. Kaum messbare Unterschiede.",
+    1.1
+   ],
+   [
+    18.45,
+    "Warum fühlt es sich trotzdem so an? Bei einundzwanzig waren siebzehn Prozent knapp, bei fünfzehn sind es hingegen zweiundzwanzig Prozent. Also fünf Prozent mehr.",
+    1.06
+   ],
+   [
+    26.75,
+    "Keine Ausrede. Mehr Herzklopfen, gleicher Sieger."
+   ],
+   [
+    30.95,
+    "Bleibt die Frage: Wie ändert drei mal fünfzehn unseren Sport? Link in Bio.",
+    1.16
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "tap",
+    0.93,
+    2
+   ],
+   [
+    "pop",
+    1.53
+   ],
+   [
+    "whoosh",
+    3.27,
+    0.1
+   ],
+   [
+    "tap_soft",
+    3.53,
+    1
+   ],
+   [
+    "tap_soft",
+    4.9,
+    2
+   ],
+   [
+    "ticks",
+    6.6,
+    8.2
+   ],
+   [
+    "ticks",
+    10.0,
+    11.6
+   ],
+   [
+    "pop",
+    11.8
+   ],
+   [
+    "tap",
+    12.4,
+    3
+   ],
+   [
+    "whoosh",
+    14.37,
+    0.1
+   ],
+   [
+    "ticks",
+    14.7,
+    15.4
+   ],
+   [
+    "pop",
+    15.5
+   ],
+   [
+    "tap_soft",
+    15.7,
+    2
+   ],
+   [
+    "whoosh",
+    18.27,
+    0.1
+   ],
+   [
+    "tap_soft",
+    18.53,
+    1
+   ],
+   [
+    "tap_soft",
+    20.7,
+    2
+   ],
+   [
+    "ticks",
+    21.1,
+    22.7
+   ],
+   [
+    "ticks",
+    23.7,
+    25.3
+   ],
+   [
+    "pop",
+    25.3
+   ],
+   [
+    "whoosh",
+    26.57,
+    0.1
+   ],
+   [
+    "tap_soft",
+    26.85,
+    1
+   ],
+   [
+    "tap",
+    26.95,
+    1
+   ],
+   [
+    "tap",
+    27.25,
+    2
+   ],
+   [
+    "tap",
+    27.5,
+    3
+   ],
+   [
+    "tap_soft",
+    28.05,
+    1
+   ],
+   [
+    "pop",
+    28.9
+   ],
+   [
+    "tap_soft",
+    29.0,
+    2
+   ],
+   [
+    "whoosh",
+    30.77,
+    0.1
+   ],
+   [
+    "tap_soft",
+    31.03,
+    1
+   ],
+   [
+    "end",
+    31.73,
+    69
+   ],
+   [
+    "cta",
+    32.03
+   ]
+  ],
+  "stimme": [
+   [
+    0.0,
+    3.95,
+    0.0,
+    1.15
+   ],
+   [
+    4.1,
+    7.8,
+    3.35,
+    1.1
+   ],
+   [
+    7.9,
+    12.3,
+    6.5,
+    1.1
+   ],
+   [
+    12.3,
+    15.95,
+    10.05,
+    1.12
+   ],
+   [
+    15.95,
+    17.8,
+    13.0,
+    1.12
+   ],
+   [
+    17.8,
+    22.15,
+    14.55,
+    1.15
+   ],
+   [
+    42.266,
+    44.316,
+    18.45,
+    1.2
+   ],
+   [
+    44.716,
+    47.536,
+    20.25,
+    1.2
+   ],
+   [
+    47.866,
+    50.886,
+    22.7,
+    1.2
+   ],
+   [
+    51.186,
+    52.816,
+    25.3,
+    1.2
+   ],
+   [
+    33.0,
+    36.8,
+    26.75,
+    1.05
+   ],
+   [
+    36.8,
+    42.27,
+    30.9,
+    1.25
+   ]
+  ]
+ }
+}

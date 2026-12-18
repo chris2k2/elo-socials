@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Barlow SC';font-weight:600;src:url(../assets/barlow-semi-condensed-600-latin.woff2) format('woff2');}
+@font-face{font-family:'Barlow SC';font-weight:700;src:url(../assets/barlow-semi-condensed-700-latin.woff2) format('woff2');}
+@font-face{font-family:'Open Sans';font-weight:400 700;src:url(../assets/open-sans-latin.woff2) format('woff2');}
+:root{--navy:#000037;--red:#BD2650;--muted:#6A6A78;--ml:#80808F;--line:#E4E4EC;--chip:#DDDDDD;--blush:#FCE8E8;--win:#3C8C96}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#fff}
+body{font-family:'Open Sans',sans-serif;color:var(--navy);position:relative}
+.bc{font-family:'Barlow SC',sans-serif;font-weight:700;text-transform:uppercase}
+.red{color:var(--red)}
+.kick{font-family:'Barlow SC';font-weight:600;font-size:32px;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+#circle{position:absolute;right:-220px;top:-40px;width:720px;height:720px;border-radius:50%;background:var(--blush)}
+#header{position:absolute;left:96px;right:96px;top:220px;display:flex;align-items:center;gap:22px}
+#header img{width:96px;height:96px}
+#header .wm{font-size:42px;letter-spacing:.02em;line-height:1}
+#prog{position:absolute;left:96px;right:96px;top:360px;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+#prog div{height:100%;width:0;background:var(--red)}
+.scene{position:absolute;left:96px;right:96px;top:440px}
+[data-in]{opacity:0}
+.big{font-size:104px;line-height:.92;letter-spacing:.01em}
+.mid{font-size:84px;line-height:.92;letter-spacing:.01em}
+.cap{font-size:38px;line-height:1.45;color:var(--muted);margin-top:36px}
+.cap b{color:var(--navy)}
+.card{border:2px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 30px 80px rgba(0,0,55,.08)}
+.foot{margin-top:20px;font-size:26px;color:var(--ml)}
+/* s0 */
+#s0{top:640px}
+#s0 h1{margin:28px 0 0;font-size:230px;line-height:.88}
+/* s1 scale */
+.scale{margin-top:120px;position:relative;height:200px}
+.scale .axis{position:absolute;left:0;right:0;top:90px;height:10px;border-radius:5px;background:var(--line)}
+.scale .fill{position:absolute;left:0;top:90px;height:10px;border-radius:5px;background:var(--red);width:0}
+.scale .tick{position:absolute;top:120px;transform:translateX(-50%);font-family:'Barlow SC';font-weight:700;font-size:36px;color:var(--ml)}
+.scale .dot{position:absolute;top:70px;width:50px;height:50px;margin-left:-25px;border-radius:50%;background:var(--red);box-shadow:0 0 0 10px #fff,0 6px 20px rgba(0,0,55,.2)}
+.scale .lo,.scale .hi{position:absolute;top:0;font-family:'Barlow SC';font-weight:700;font-size:34px;text-transform:uppercase;letter-spacing:.06em}
+.scale .lo{left:0;color:var(--ml)}.scale .hi{right:0;color:var(--red)}
+/* s2 */
+.lines{height:400px}
+.ln .big{font-size:88px}
+.ln{position:absolute;left:0;right:0}
+.duel{margin-top:40px;padding:44px 48px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.duel .who{font-family:'Barlow SC';font-weight:700;font-size:38px;text-transform:uppercase;color:var(--ml)}
+.duel .who.me{color:var(--red)}
+.duel .n{margin-top:6px;font-family:'Barlow SC';font-weight:700;font-size:130px;line-height:1}
+.duel .d{margin-top:10px;font-family:'Barlow SC';font-weight:700;font-size:64px;height:70px}
+.duel .r{text-align:right}
+.up{color:var(--win)}.dn{color:var(--red)}
+/* s3 */
+.sur{margin-top:48px;padding:36px 48px;display:flex;align-items:center;justify-content:space-between}
+.sur .t{font-family:'Barlow SC';font-weight:700;font-size:34px;text-transform:uppercase;color:var(--ml)}
+.sur .s{margin-top:8px;font-size:38px;font-weight:600}
+.sur .v{font-family:'Barlow SC';font-weight:700;font-size:110px;line-height:1;color:var(--win)}
+.sur.hot{border:3px solid var(--navy);margin-top:24px}
+.sur.hot .v{font-size:160px}
+/* s4 */
+.chips{margin-top:64px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.chip{height:190px;border:2px solid var(--chip);border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.chip .n{font-size:26px;color:var(--ml);font-weight:600}
+.chip .r{font-size:58px;font-weight:700;color:var(--ml);line-height:1}
+.chip .r.won{color:var(--win)}
+.chip .h{font-size:34px;color:var(--ml)}
+.down{display:flex;justify-content:center;margin-top:24px;color:var(--red)}
+.result{margin-top:24px;padding:36px 48px;display:flex;align-items:baseline;justify-content:space-between;border:3px solid var(--red)}
+.result .lab{font-family:'Barlow SC';font-weight:700;font-size:40px;text-transform:uppercase}
+.result .val{font-family:'Barlow SC';font-weight:700;font-size:120px;line-height:1;color:var(--red)}
+.result .rd{font-size:40px;color:var(--ml);margin-left:12px}
+/* s5 spread */
+.num{margin-top:48px;font-family:'Barlow SC';font-weight:700;font-size:150px;line-height:1}
+.num span{font-size:70px;color:var(--ml);margin-left:12px}
+.spread{position:relative;margin-top:56px;height:220px}
+.spread .outer,.spread .inner{position:absolute;top:30px;height:110px;border-radius:14px;left:50%}
+.spread .outer{background:#F7DDE4}
+.spread .inner{background:#E7A0B4;top:45px;height:80px}
+.spread .ctr{position:absolute;left:50%;top:10px;width:6px;margin-left:-3px;height:150px;background:var(--red);border-radius:3px}
+.spread .ax{position:absolute;left:0;right:0;top:170px;height:3px;background:var(--line)}
+.spread .tk{position:absolute;top:186px;transform:translateX(-50%);font-family:'Barlow SC';font-weight:700;font-size:32px;color:var(--ml)}
+.tag{display:inline-block;margin-top:18px;padding:12px 26px;border-radius:999px;font-family:'Barlow SC';font-weight:700;font-size:34px;letter-spacing:.06em;text-transform:uppercase}
+.tag.a{background:#E8F3F4;color:var(--win)}
+.tag.b{background:var(--blush);color:var(--red)}
+.tags{position:relative;height:80px}
+.tags .tag{position:absolute;left:0;top:0}
+/* s6 */
+#s6{top:640px}
+#s6 h2{margin:0;font-size:190px;line-height:.9}
+#s6 .url{margin-top:56px;font-size:64px;letter-spacing:.02em}
+#s6 .pill{margin-top:48px;display:inline-flex;align-items:center;gap:16px;padding:30px 48px;border-radius:999px;background:var(--red);color:#fff;font-size:46px;letter-spacing:.08em}
+</style>
+</head>
+<body>
+<div id="circle"></div>
+<div id="header"><img src="../assets/logo.png" alt=""><div class="wm bc">Badminton <span class="red">ELO</span></div></div>
+<div id="prog"><div></div></div>
+
+<!-- 0 Hook -->
+<div class="scene" id="s0" data-e="2.4">
+  <div class="kick" data-in="-1">Kurz erklärt</div>
+  <h1 class="bc" data-in="-1">Was ist <span class="red">ELO?</span></h1>
+</div>
+
+<!-- 1 Spielstärke -->
+<div class="scene" id="s1" data-e="6.4">
+  <div class="big bc" data-in="2.6">Dein ELO ist deine <span class="red">Spielstärke.</span></div>
+  <div class="scale" data-in="3.2">
+    <div class="lo">schwächer</div><div class="hi">stärker</div>
+    <div class="axis"></div><div class="fill" id="sfill"></div>
+    <div class="tick" style="left:8%">1000</div><div class="tick" style="left:50%">1500</div><div class="tick" style="left:92%">2000</div>
+    <div class="dot" id="sdot"></div>
+  </div>
+  <div class="mid bc" data-in="4.6" style="margin-top:60px">Höher ist <span class="red">besser.</span></div>
+</div>
+
+<!-- 2 Gewinnen / Verlieren -->
+<div class="scene" id="s1b" style="display:block">
+  <div class="kick" data-x="6.6">Woher kommt dein ELO?</div>
+  <div class="big bc" data-x="6.8" style="margin-top:24px">Aus deinen <span class="red">echten Spielen.</span></div>
+  <div data-x="7.6" style="display:flex;gap:24px;margin-top:56px">
+    <div class="card" style="flex:1;padding:40px 32px;text-align:center"><div class="mid bc" style="font-size:68px;white-space:nowrap">Ligaspiele</div></div>
+    <div class="card" style="flex:1;padding:40px 32px;text-align:center"><div class="mid bc" style="font-size:68px;white-space:nowrap">Turniere</div></div>
+  </div>
+  <div class="mid bc" data-x="8.6" style="margin-top:64px">Echtes <span class="red">Badminton!</span></div>
+</div>
+
+<div class="scene" id="s2" data-e="14.6">
+  <div class="lines" style="position:relative">
+    <div class="ln" id="la">
+      <div class="big bc" id="a1">Gewinnst du ein Spiel&nbsp;…</div>
+      <div class="big bc red" id="a2" style="margin-top:10px">…&nbsp;bekommst du Punkte.</div>
+    </div>
+    <div class="ln" id="lb">
+      <div class="big bc" id="b1">Verlierst du&nbsp;…</div>
+      <div class="big bc red" id="b2" style="margin-top:10px">…&nbsp;bekommt dein Gegner Punkte.</div>
+    </div>
+  </div>
+  <div class="card duel" data-in="7.2">
+    <div><div class="who me">Du <span style="font-family:'Open Sans';font-weight:600;font-size:30px;color:var(--ml);text-transform:none">±150</span></div><div class="n" id="dme">2100</div><div class="d" id="ddme"></div></div>
+    <div class="r"><div class="who"><span style="font-family:'Open Sans';font-weight:600;font-size:30px;text-transform:none">±80</span> Gegner</div><div class="n" id="dop">1900</div><div class="d" id="ddop"></div></div>
+  </div>
+  <div class="cap" data-in="13.0" style="font-size:34px">Nicht immer gleich viel: Wer das größere <b>±</b> hat, bewegt sich stärker.</div>
+</div>
+
+<!-- 3 Ueberraschung -->
+<div class="scene" id="s3" data-e="19.6">
+  <div class="big bc" data-in="14.8">Je <span class="red">überraschender</span> dein Sieg, desto mehr Punkte.</div>
+  <div class="card sur" data-in="16.0">
+    <div><div class="t">Erwartet</div><div class="s">Du (2100) schlägst 1900</div></div>
+    <div class="v">+28</div>
+  </div>
+  <div class="card sur hot" data-in="17.0">
+    <div><div class="t" style="color:var(--red)">Überraschung</div><div class="s">Du (1900) schlägst 2100</div></div>
+    <div class="v">+84</div>
+  </div>
+  <div class="foot" data-in="17.4">Beispiel: du ±150, Gegner ±80.</div>
+</div>
+
+<!-- 4 Einspielen -->
+<div class="scene" id="s4" data-e="24.6">
+  <div class="big bc" data-in="19.8">Die ersten 5 Spiele: <span class="red">Einspielen.</span></div>
+  <div class="chips">
+    <div class="chip" data-in="20.5"><span class="n">1</span><span class="r won">✓</span><span class="h">–</span></div>
+    <div class="chip" data-in="20.7"><span class="n">2</span><span class="r">✗</span><span class="h">–</span></div>
+    <div class="chip" data-in="20.9"><span class="n">3</span><span class="r won">✓</span><span class="h">–</span></div>
+    <div class="chip" data-in="21.1"><span class="n">4</span><span class="r won">✓</span><span class="h">–</span></div>
+    <div class="chip" data-in="21.3"><span class="n">5</span><span class="r">✗</span><span class="h">–</span></div>
+  </div>
+  <div class="down" data-in="21.9"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg></div>
+  <div class="card result" data-in="22.2"><span class="lab">Ab Spiel 6</span><span><span class="val" id="calib">1312</span><span class="rd">±180</span></span></div>
+  <div class="cap" data-in="22.9">Danach siehst du dein ELO – <b>passend zu deiner Liga und deiner Leistung.</b></div>
+</div>
+
+<!-- 5 Unsicherheit -->
+<div class="scene" id="s5" data-e="30.6">
+  <div class="big bc" data-in="24.8">Das <span class="red">±</span> ist die Unsicherheit.</div>
+  <div class="num" data-in="25.4">1500<span id="rdv">±60</span></div>
+  <div class="spread" data-in="25.8">
+    <div class="outer" id="so"></div><div class="inner" id="si"></div><div class="ctr"></div>
+    <div class="ax"></div>
+    <div class="tk" style="left:10%">1300</div><div class="tk" style="left:30%">1400</div><div class="tk" style="left:50%">1500</div><div class="tk" style="left:70%">1600</div><div class="tk" style="left:90%">1700</div>
+  </div>
+  <div class="tags" data-in="26.6"><div class="tag a" id="ta">Viele Spiele: schmal</div><div class="tag b" id="tb">Lange Pause: breit</div></div>
+  <div class="cap" data-in="28.6" style="margin-top:20px">Sie sagt, wie sicher sich das System ist – <b>nicht, wie gut du bist.</b></div>
+</div>
+
+<!-- 6 Outro -->
+<div class="scene" id="s6" data-e="99">
+  <h2 class="bc" data-in="30.8">Was ist <span class="red">dein</span> ELO?</h2>
+  <div class="url bc" data-in="31.3">badminton-elo.de</div>
+  <div class="pill bc" data-in="31.6">Findet es heraus – Link in Bio <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const clamp = (x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p = (t,a,b)=>clamp((t-a)/(b-a));
+const out = x=>1-Math.pow(1-x,3);
+const back = x=>{const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const items = [...document.querySelectorAll('[data-in]')].map(el=>({el,t0:+el.dataset.in,e:+el.closest('.scene').dataset.e}));
+function fade(el,t,t0,t1){ // in at t0, out at t1
+  const a=out(p(t,t0,t0+0.45)), o=out(p(t,t1-0.35,t1));
+  el.style.opacity=clamp(p(t,t0,t0+0.3))*(1-o); el.style.transform=`translateY(${(1-a)*60-60*o}px)`;
+}
+function delta(el,v,show){ el.textContent = show? (v>0?'+':'−')+Math.abs(v):''; el.className='d '+(v>0?'up':'dn'); }
+window.render0 = function(t){
+  items.forEach(({el,t0,e})=>fade(el,t,t0,e));
+  // s1 scale: dot travels 1000 -> 2000
+  const s = out(p(t,3.6,5.2)); const pos = 8+84*s;
+  $('sdot').style.left = pos+'%'; $('sfill').style.width = pos+'%';
+  // s2 text beats
+  fade($('a1'),t,6.8,10.4); fade($('a2'),t,8.0,10.4);
+  fade($('b1'),t,10.6,14.6); fade($('b2'),t,11.8,14.6);
+  let me=2100, op=1900;
+  const w = out(p(t,8.3,9.1)), l = out(p(t,12.1,12.9));
+  if (t<10.5){ me=2100+28*w; op=1900-9*w; delta($('ddme'),28,w>0); delta($('ddop'),-9,w>0); }
+  else { me=2100-84*l; op=1900+24*l; delta($('ddme'),-84,l>0); delta($('ddop'),24,l>0); }
+  $('dme').textContent=Math.round(me); $('dop').textContent=Math.round(op);
+  const pop1 = back(p(t,8.3,8.7)), pop2 = back(p(t,12.1,12.5));
+  const ps = t<10.5 ? pop1 : pop2;
+  $('ddme').style.transform=$('ddop').style.transform=`scale(${0.4+0.6*ps})`;
+  // s4 count
+  $('calib').textContent = Math.round(1000+312*out(p(t,22.3,23.2)));
+  // s5 spread: px per point: 888 * 0.8 / 400
+  const ppp = 0.8/400*100; // percent per point
+  const widen = out(p(t,27.6,28.6));
+  const rd = 60*(1+0.6*widen);
+  $('si').style.width = (2*rd*ppp)+'%'; $('si').style.marginLeft = (-rd*ppp)+'%';
+  $('so').style.width = (4*rd*ppp)+'%'; $('so').style.marginLeft = (-2*rd*ppp)+'%';
+  $('rdv').style.opacity = 1-widen*0.85;
+  $('ta').style.opacity = 1-widen; $('tb').style.opacity = widen;
+  $('prog').firstElementChild.style.width = (100*clamp(t/30.8))+'%';
+  $('prog').style.opacity = 1-out(p(t,30.4,30.8));
+  $('circle').style.transform = `scale(${1+0.05*Math.sin(t*0.9)})`;
+};
+// Szene "echte Spiele" (6,4–10,4 s) eingeschoben: alles danach laeuft 4 s spaeter
+const XS = 6.4, XL = 4.0, XE = XS + XL;
+const xs = [...document.querySelectorAll('[data-x]')].map(el=>({el,t0:+el.dataset.x}));
+const renderX = function(T){
+  render0(T < XS ? T : (T < XE ? XS - 0.001 : T - XL));
+  xs.forEach(({el,t0})=>fade(el,T,t0,XE));
+  if (T >= XS && T < XE) { $('prog').style.opacity = 1; }
+  $('prog').firstElementChild.style.width = (100*clamp(T/(30.8+XL)))+'%';
+  $('prog').style.opacity = 1-out(p(T,30.4+XL,30.8+XL));
+};
+// 27.11.2026: auf 34,8 s gestrafft (Regel max. 35 s), Ablauf gleichmaessig 9 % schneller
+const SPEED = (34 + XL) / 34.8;
+window.render = T => renderX(T * SPEED);
+// Fuer _kit/render.py: Gesamtlaenge und Fertig-Signal
+window.DURATION = 34.8;
+document.fonts.ready.then(() => { render(0); window.READY = true; });
+render(0);
+</script>
+</body>
+</html>

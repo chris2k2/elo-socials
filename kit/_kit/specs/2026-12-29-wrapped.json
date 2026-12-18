@@ -1,0 +1,622 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": false,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "hook",
+    "i": 0,
+    "n": 8,
+    "dur": 3.8,
+    "kicker": "Das Badminton-Jahr 2026",
+    "headline": "20 *Millionen* Ballwechsel.",
+    "count": 20037533,
+    "countAt": 1.9,
+    "countDur": 0.4,
+    "countLabel": "um genau zu sein.",
+    "headCount": {
+     "to": 20,
+     "at": 0.0,
+     "dur": 1.6
+    },
+    "countStatic": true
+   },
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "zahlen",
+    "i": 1,
+    "n": 8,
+    "dur": 4.4,
+    "title": "Das Badminton-Jahr in Zahlen",
+    "step": 0.6,
+    "rows": [
+     [
+      274449,
+      "Matches"
+     ],
+     [
+      48574,
+      "Spieler:innen"
+     ],
+     [
+      932,
+      "Turniere"
+     ]
+    ]
+   },
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "paare",
+    "look": "spitze",
+    "i": 2,
+    "n": 8,
+    "dur": 5.0,
+    "top": 380,
+    "blocks": [
+     {
+      "pre": "Die Hälfte von euch spielte",
+      "big": "10",
+      "size": 210,
+      "post": "Matches oder weniger.",
+      "at": 0.15
+     },
+     {
+      "pre": "Der Fleißigste spielte",
+      "big": "229",
+      "size": 260,
+      "countTo": 229,
+      "post": "Matches an 47 Spieltagen.\nBis zu *12* an einem Tag.",
+      "at": 2.2
+     }
+    ]
+   },
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "drei",
+    "i": 3,
+    "n": 8,
+    "dur": 4.6,
+    "l1": "Jedes *vierte* Match (24,6 %) ging in den dritten Satz.",
+    "l2": "Fast jedes zweite davon (49,1 %):",
+    "l2At": 2.1,
+    "big": "ein Comeback."
+   },
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "match",
+    "i": 4,
+    "n": 8,
+    "dur": 5.0,
+    "title": "Match des Jahres",
+    "event": "Badminton Weihnachtsturnier 2026 · HD B · Gruppe A",
+    "a": "Spieler:in A / Spieler:in B",
+    "b": "Spieler:in C / Spieler:in D",
+    "sets": [
+     [
+      "26",
+      "28"
+     ],
+     [
+      "30",
+      "28"
+     ],
+     [
+      "30",
+      "29"
+     ]
+    ],
+    "setAt": 1.0,
+    "setStep": 0.8,
+    "sub": "Nur *181* Sätze endeten 2026 mit 30:29.",
+    "subAt": 3.4
+   },
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "paare",
+    "look": "elo",
+    "dur": 3.6,
+    "top": 560,
+    "blocks": [
+     {
+      "pre": "ELO hat 2026",
+      "big": "74,7 %",
+      "size": 240,
+      "post": "richtig vorhergesagt.",
+      "postSize": 60,
+      "at": 0.15
+     }
+    ],
+    "i": 5,
+    "n": 8,
+    "after": "Und dann kommt das:",
+    "afterAt": 1.8
+   },
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "match",
+    "look": "satz",
+    "dur": 8.0,
+    "top": 300,
+    "title": "Überraschung des Jahres",
+    "titleSize": 70,
+    "cardAt": 3.9,
+    "event": "Ergebnis",
+    "a": "SV Butteramt",
+    "b": "SV Harkenbleck",
+    "winner": "b",
+    "sets": [
+     [
+      "16",
+      "21"
+     ],
+     [
+      "24",
+      "22"
+     ],
+     [
+      "7",
+      "21"
+     ]
+    ],
+    "setAt": 4.4,
+    "setStep": 0.6,
+    "sub": "Gewonnen und Punkt gerettet\nmit *1,5 %* Siegchance.",
+    "subAt": 6.3,
+    "i": 6,
+    "n": 8,
+    "items": [
+     "Damendoppel, 10.03.2026.",
+     "Spielstand *4:3* für SV Butteramt.",
+     "SV Butteramt: ELO *1929*.",
+     "SV Harkenbleck: ELO *1126*.",
+     "Siegchance Butteramt: *98,5 %*."
+    ],
+    "itemsAt": 0.6,
+    "itemStep": 0.65
+   },
+   {
+    "type": "custom",
+    "script": "custom/wrapped.js",
+    "name": "wrapped",
+    "kind": "outro",
+    "i": 7,
+    "n": 8,
+    "dur": 3.2,
+    "headline": "Auf ein *starkes* 2027!",
+    "kicker": "Danke für 2026.",
+    "sub": "Wir sehen uns auf dem Feld.",
+    "subAt": 0.8,
+    "size": 140,
+    "btnAt": 1.7,
+    "url": "badminton-elo.de",
+    "urlAt": 1.3
+   }
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "ticks",
+    0.05,
+    1.6
+   ],
+   [
+    "pop",
+    1.6
+   ],
+   [
+    "pop",
+    1.9
+   ],
+   [
+    "tap_soft",
+    2.3,
+    1
+   ],
+   [
+    "whoosh",
+    3.67,
+    0.12
+   ],
+   [
+    "tap_soft",
+    4.2,
+    0
+   ],
+   [
+    "ticks",
+    4.2,
+    6.2
+   ],
+   [
+    "tap_soft",
+    4.8,
+    1
+   ],
+   [
+    "tap_soft",
+    5.4,
+    2
+   ],
+   [
+    "pop",
+    6.2
+   ],
+   [
+    "whoosh",
+    8.07,
+    0.12
+   ],
+   [
+    "tap_soft",
+    8.35,
+    1
+   ],
+   [
+    "pop",
+    8.8
+   ],
+   [
+    "tap_soft",
+    10.4,
+    1
+   ],
+   [
+    "ticks",
+    10.85,
+    11.75
+   ],
+   [
+    "pop",
+    11.75
+   ],
+   [
+    "tap_soft",
+    12.2,
+    2
+   ],
+   [
+    "whoosh",
+    13.07,
+    0.12
+   ],
+   [
+    "tap",
+    13.7,
+    0
+   ],
+   [
+    "tap",
+    13.88,
+    1
+   ],
+   [
+    "tap",
+    14.06,
+    1
+   ],
+   [
+    "pop",
+    14.24
+   ],
+   [
+    "tap_soft",
+    15.3,
+    1
+   ],
+   [
+    "pop",
+    15.8
+   ],
+   [
+    "whoosh",
+    17.67,
+    0.12
+   ],
+   [
+    "tap",
+    18.8,
+    0
+   ],
+   [
+    "tap",
+    19.6,
+    1
+   ],
+   [
+    "pop",
+    20.4
+   ],
+   [
+    "tap_soft",
+    21.2,
+    2
+   ],
+   [
+    "whoosh",
+    22.67,
+    0.12
+   ],
+   [
+    "tap_soft",
+    22.95,
+    1
+   ],
+   [
+    "pop",
+    23.4
+   ],
+   [
+    "tap_soft",
+    23.75,
+    2
+   ],
+   [
+    "tap_soft",
+    24.6,
+    0
+   ],
+   [
+    "whoosh",
+    26.27,
+    0.12
+   ],
+   [
+    "tap_soft",
+    26.55,
+    1
+   ],
+   [
+    "tap_soft",
+    27.0,
+    0
+   ],
+   [
+    "tap_soft",
+    27.65,
+    1
+   ],
+   [
+    "tap_soft",
+    28.3,
+    2
+   ],
+   [
+    "tap_soft",
+    28.95,
+    0
+   ],
+   [
+    "tap_soft",
+    29.6,
+    1
+   ],
+   [
+    "tap_soft",
+    30.3,
+    0
+   ],
+   [
+    "tap",
+    30.8,
+    0
+   ],
+   [
+    "tap",
+    31.4,
+    1
+   ],
+   [
+    "pop",
+    32.0
+   ],
+   [
+    "tap_soft",
+    32.7,
+    2
+   ],
+   [
+    "whoosh",
+    34.27,
+    0.12
+   ],
+   [
+    "end",
+    34.8,
+    69
+   ],
+   [
+    "tap_soft",
+    35.7,
+    1
+   ],
+   [
+    "cta",
+    36.1
+   ],
+   [
+    "end",
+    36.4,
+    76
+   ]
+  ],
+  "musik": {
+   "grid": 0.0,
+   "abschnitte": [
+    [
+     0,
+     "drive"
+    ],
+    [
+     13.2,
+     "break"
+    ],
+    [
+     17.8,
+     "drive"
+    ],
+    [
+     34.4,
+     "outro"
+    ]
+   ],
+   "pegel": 0.6
+  }
+ },
+ "carousel": {
+  "wrapped": {
+   "source": "Datenstand 29.11.2026 · Namen anonymisiert",
+   "slides": [
+    {
+     "kind": "deck",
+     "look": "deck",
+     "top": 260,
+     "thema": "Jahresrückblick 2026",
+     "schlagzeile": "Das war dein *Badminton-Jahr.*",
+     "teaser": "20 Millionen Ballwechsel, ein Viertel davon im dritten Satz, eine riesige Überraschung.",
+     "size": 128
+    },
+    {
+     "kind": "zahlen",
+     "look": "zahlen",
+     "top": 210,
+     "title": "Das Badminton-Jahr in Zahlen",
+     "rows": [
+      [
+       "20.037.533",
+       "Ballwechsel",
+       120
+      ],
+      [
+       "274.449",
+       "Matches"
+      ],
+      [
+       "48.574",
+       "Spieler:innen"
+      ],
+      [
+       "932",
+       "Turniere"
+      ]
+     ]
+    },
+    {
+     "kind": "paare",
+     "look": "spitze",
+     "top": 250,
+     "blocks": [
+      {
+       "pre": "Die Hälfte von euch spielte",
+       "big": "10",
+       "size": 200,
+       "post": "Matches oder weniger."
+      },
+      {
+       "pre": "Der Fleißigste spielte",
+       "big": "229",
+       "size": 250,
+       "post": "Matches an 47 Spieltagen.\nBis zu *12* an einem Tag."
+      }
+     ]
+    },
+    {
+     "kind": "drei",
+     "look": "drei",
+     "top": 280,
+     "l1": "Jedes *vierte* Match (24,6 %) ging in den dritten Satz.",
+     "l2": "Fast jedes zweite davon (49,1 %):",
+     "big": "ein Comeback."
+    },
+    {
+     "kind": "match",
+     "look": "match",
+     "top": 270,
+     "title": "Match des Jahres",
+     "event": "Badminton Weihnachtsturnier 2026 · HD B · Gruppe A",
+     "a": "Spieler:in A / Spieler:in B",
+     "b": "Spieler:in C / Spieler:in D",
+     "sets": [
+      [
+       "26",
+       "28"
+      ],
+      [
+       "30",
+       "28"
+      ],
+      [
+       "30",
+       "29"
+      ]
+     ],
+     "sub": "Nur *181* Sätze endeten 2026 mit 30:29."
+    },
+    {
+     "kind": "match",
+     "look": "satz",
+     "top": 150,
+     "pre": "ELO hat 2026 *74,7 %* richtig vorhergesagt.\nUnd dann kommt das:",
+     "title": "Überraschung des Jahres",
+     "items": [
+      "Damendoppel, 10.03.2026.",
+      "Spielstand *4:3* für SV Butteramt.",
+      "SV Butteramt: ELO *1929*.",
+      "SV Harkenbleck: ELO *1126*.",
+      "Siegchance Butteramt: *98,5 %*."
+     ],
+     "event": "Ergebnis",
+     "a": "SV Butteramt",
+     "b": "SV Harkenbleck",
+     "winner": "b",
+     "sets": [
+      [
+       "16",
+       "21"
+      ],
+      [
+       "24",
+       "22"
+      ],
+      [
+       "7",
+       "21"
+      ]
+     ],
+     "sub": "Gewonnen und Punkt gerettet\nmit *1,5 %* Siegchance.",
+     "preSize": 40,
+     "titleSize": 54,
+     "itemSize": 40,
+     "setSize": 60
+    },
+    {
+     "kind": "ende",
+     "look": "ende",
+     "top": 280,
+     "kicker": "Danke für 2026.",
+     "headline": "Auf ein *starkes* 2027!",
+     "sub": "Wir sehen uns auf dem Feld.",
+     "url": "badminton-elo.de"
+    }
+   ]
+  }
+ }
+}

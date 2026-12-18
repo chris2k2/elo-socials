@@ -1,0 +1,23 @@
+/* Badminton ELO Design-Tokens – Quelle: elo-frontend/src/styles/_tokens.scss */
+@font-face{font-family:'Barlow Semi Condensed';font-weight:600;src:url(assets/barlow-semi-condensed-600-latin.woff2) format('woff2');}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:600;src:url(assets/barlow-semi-condensed-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:700;src:url(assets/barlow-semi-condensed-700-latin.woff2) format('woff2');}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:700;src:url(assets/barlow-semi-condensed-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF;}
+@font-face{font-family:'Open Sans';font-weight:300 800;src:url(assets/open-sans-latin.woff2) format('woff2');}
+@font-face{font-family:'Open Sans';font-weight:300 800;src:url(assets/open-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+1E00-1EFF;}
+:root{
+  --navy:#000037;--red:#BD2650;--muted:#6A6A78;--muted-light:#80808F;
+  --border:#D9D9E2;--border-strong:#DDDDDD;--hair:#E3E3EA;--tint:#FCE8E8;--tint-2:#F4BABA;--win:#3C8C96;
+  --display:'Barlow Semi Condensed',sans-serif;--body:'Open Sans',system-ui,sans-serif;
+  /* Theme Hell (Standard) */
+  --bg:#FFFFFF;--fg:#000037;--accent:#BD2650;--line:#E4E4EC;--circle:#FCE8E8;--card:#F6F6F9;--surface:#FFFFFF;
+}
+:root.dark{--bg:#000037;--fg:#FFFFFF;--accent:#E0466F;--muted:#B9B9CC;--muted-light:#9A9AB0;--line:#2A2A5C;--circle:#0C0C4A;--card:#0E0E4C;--surface:#0E0E4C;--hair:#2A2A5C}
+*{box-sizing:border-box}
+html,body{margin:0;overflow:hidden;background:var(--bg)}
+body{font-family:var(--body);color:var(--fg)}
+.bc{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.acc{color:var(--accent)}
+.kicker{font-family:var(--display);font-weight:600;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.muted{color:var(--muted)}
+.wm{font-family:var(--display);font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1}

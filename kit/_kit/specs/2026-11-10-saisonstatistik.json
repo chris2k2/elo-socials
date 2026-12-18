@@ -1,0 +1,164 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Release",
+      "schlagzeile": "Wie war eigentlich deine Saison?",
+      "rot": "Saison?",
+      "teaser": "ELO-Verlauf, Heim/Auswärts, bestes Match und Partner der Saison – auf einen Blick."
+    },
+    "end": {
+      "frage": "Wer war dein Partner der Saison?",
+      "rot": "Partner",
+      "schick das": "deinem Partner der Saison"
+    },
+    "style": "panorama",
+    "source": "Stand 10.11.2026 · Saison 2025/26 · Namen anonymisiert",
+    "slides": [
+      {
+        "type": "duel",
+        "kicker": "Beispiel: Christian, Saison 2025/26",
+        "title": "Gefühlt *super*. Und laut ELO?",
+        "values": [
+          {
+            "value": "22",
+            "label": "Siege geholt"
+          },
+          {
+            "value": "25,7",
+            "label": "Siege erwartet"
+          }
+        ],
+        "note": "22 : 14 klingt gut – macht trotzdem **−231 ELO**."
+      },
+      {
+        "type": "shot",
+        "kicker": "Tabelle aufklappen",
+        "title": "Wo ist das ELO *hin?*",
+        "src": "screens/saison-tabelle-offen.png",
+        "maxH": 640,
+        "cap": "Doppel: **−127** in der Liga, **−65** bei Turnieren."
+      },
+      {
+        "type": "stat",
+        "kicker": "Bestes Match · 22.03.2026",
+        "value": "+77",
+        "unit": "ELO in *einem* Match",
+        "label": "Mixed-Sieg – erwartet waren nur 0,3 Siege."
+      },
+      {
+        "type": "shot",
+        "kicker": "Highlights",
+        "title": "Und dein *Partner der Saison?*",
+        "src": "screens/saison-highlights.png",
+        "maxH": 640,
+        "cap": "Mit wem hast du die meisten Punkte geholt?"
+      },
+      {
+        "type": "shot",
+        "kicker": "ELO-Verlauf",
+        "title": "Die ganze Saison als *Kurve*",
+        "src": "screens/saison-verlauf.png",
+        "maxH": 640,
+        "cap": "Einzel, Doppel, Mixed – jede Saison per Klick."
+      }
+    ]
+  },
+  "reel": {
+    "theme": "hell",
+    "progress": true,
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "Neu im Spielerprofil",
+        "headline": "Wie war eigentlich deine *Saison?*",
+        "dur": 3.6
+      },
+      {
+        "type": "swap",
+        "kicker": "Beispiel: Christian, Saison 2025/26",
+        "pre": "Gefühlt",
+        "old": "super.",
+        "new": "Laut ELO:|*−231.*",
+        "strikeAt": 1.5,
+        "gap": 0.9
+      },
+      {
+        "type": "versus",
+        "kicker": "Siege der Saison",
+        "a": "Geholt",
+        "b": "Erwartet",
+        "va": "22",
+        "vb": "25,7",
+        "line": "*3,7 Siege* unter Soll.",
+        "lineAt": 2.3,
+        "cap": "22 : 14 klingt gut – die ELO sieht das anders.",
+        "dur": 5.4
+      },
+      {
+        "type": "image",
+        "kicker": "Tabelle aufklappen",
+        "title": "Wo ist das ELO *hin?*",
+        "src": "screens/saison-tabelle-offen.png",
+        "cap": "Doppel: **−127** in der Liga, **−65** bei Turnieren.",
+        "dur": 5.2
+      },
+      {
+        "type": "stat",
+        "kicker": "Aber dann, 22.03.2026",
+        "value": "+77",
+        "label": "ELO in *einem* Match",
+        "cap": "Mixed-Sieg – erwartet waren nur **0,3** Siege.",
+        "dur": 4.4
+      },
+      {
+        "type": "image",
+        "kicker": "Highlights",
+        "title": "Dazu: dein *Partner der Saison*.",
+        "src": "screens/saison-highlights.png",
+        "dur": 4.4
+      },
+      {
+        "type": "outro",
+        "headline": "Und lief's bei dir auch *„super“?*",
+        "cta": "Findet es heraus – Link in Bio"
+      }
+    ],
+    "stimme": [
+      [
+        0,
+        1.52,
+        0.1
+      ],
+      [
+        1.99,
+        6.31,
+        3.8
+      ],
+      [
+        6.69,
+        10.52,
+        9.3
+      ],
+      [
+        10.92,
+        14.66,
+        14.7
+      ],
+      [
+        15.09,
+        18.77,
+        19.9
+      ],
+      [
+        19.06,
+        21.02,
+        24.3
+      ],
+      [
+        21.41,
+        24.24,
+        28.7
+      ]
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Das ist Badminton ELO",
+      "schlagzeile": "Wirst du eigentlich besser?",
+      "rot": "besser?",
+      "teaser": "Jedes Ligaspiel in Deutschland seit 2010 – als dein ELO-Verlauf."
+    },
+    "end": {
+      "frage": "Bist du besser als letzte Saison?",
+      "rot": "besser",
+      "schick das": "deinem Doppelpartner"
+    },
+    "style": "panorama",
+    "source": "Stand 24.11.2026",
+    "slides": [
+      {
+        "type": "stat",
+        "kicker": "Alle Verbände · seit 2010",
+        "value": "4,23 Mio",
+        "unit": "Spiele aus *ganz Deutschland*",
+        "label": "Von über 214.000 Spieler:innen."
+      },
+      {
+        "type": "points",
+        "kicker": "Woher kommen die Daten?",
+        "title": "Echtes *Badminton!*",
+        "points": [
+          "Jedes **Ligaspiel** und jedes **Turnier**.",
+          "Von der **Bundesliga** bis zur **Bezirksklasse**.",
+          "Jede Woche **neu berechnet**."
+        ]
+      },
+      {
+        "type": "points",
+        "kicker": "Grundlagen",
+        "title": "So funktioniert *ELO*",
+        "points": [
+          "Dein ELO ist deine **Spielstärke.** Höher ist besser.",
+          "Gewinnst du, bekommst du **Punkte** – verlierst du, gibst du welche ab.",
+          "Das **±** zeigt, wie sicher wir uns sind."
+        ]
+      },
+      {
+        "type": "shot",
+        "kicker": "Echtes Spielerprofil",
+        "title": "Dein ELO, dein *Rang*",
+        "src": "screens/profil-weyermann-2411.png",
+        "maxH": 660,
+        "cap": "Einzel, Doppel, Mixed – mit Rang in ganz Deutschland."
+      }
+    ]
+  }
+}

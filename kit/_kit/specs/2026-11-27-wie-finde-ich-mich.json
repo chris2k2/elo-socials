@@ -1,0 +1,53 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Kurz erklärt",
+      "schlagzeile": "In 10 Sekunden zu deinem ELO.",
+      "rot": "ELO.",
+      "teaser": "Name eintippen, Profil öffnen – ohne Anmeldung, ohne App."
+    },
+    "end": {
+      "frage": "Hast du dich gefunden?",
+      "rot": "dich",
+      "schick das": "deinem neuen Vereinskollegen"
+    },
+    "style": "panorama",
+    "source": "Stand 24.11.2026 · Namen anonymisiert",
+    "slides": [
+      {
+        "type": "shot",
+        "kicker": "Schritt 1 · Link in Bio",
+        "title": "Namen *eintippen*",
+        "src": "screens/finden-start.png",
+        "maxH": 660,
+        "cap": "badminton-elo.de öffnen, Namen eingeben, auf **Finden** tippen."
+      },
+      {
+        "type": "shot",
+        "kicker": "Schritt 2 · Dein Profil",
+        "title": "Das bist *du*",
+        "src": "screens/finden-profil.png",
+        "maxH": 660,
+        "cap": "Einzel, Doppel, Mixed – jeweils mit Rang in ganz Deutschland."
+      },
+      {
+        "type": "shot",
+        "kicker": "Schritt 3 · Deine Spiele",
+        "title": "Jedes Spiel *zählt*",
+        "src": "screens/finden-spiele.png",
+        "maxH": 660,
+        "cap": "Bei jedem Spiel siehst du, wie viele Punkte es gebracht hat."
+      },
+      {
+        "type": "points",
+        "kicker": "Kein Treffer?",
+        "title": "Nicht *gefunden?*",
+        "points": [
+          "Unter **5 Spielen** je Disziplin? Dann spielst du dich noch ein.",
+          "Anders geschrieben? Such nach deinem **Verein**.",
+          "Spiele fehlen? Über **Feedback** → „Hier fehlen Daten“ melden."
+        ]
+      }
+    ]
+  }
+}

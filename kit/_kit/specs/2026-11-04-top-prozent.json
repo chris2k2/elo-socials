@@ -1,0 +1,368 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Die Rangliste",
+      "schlagzeile": "Wie gut spielst du wirklich?",
+      "rot": "wirklich?",
+      "teaser": "Ab dieser ELO gehörst du zu den Top 10 % – in jeder Disziplin."
+    },
+    "end": {
+      "frage": "Zu welchen Top-% gehörst du?",
+      "rot": "du?",
+      "schick das": "deinem Doppelpartner"
+    },
+    "style": "panorama",
+    "source": "Stand 03.11.2026",
+    "slides": [
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Einzel*",
+        "rows": [
+          [
+            "90 %",
+            "1070",
+            false
+          ],
+          [
+            "80 %",
+            "1190",
+            false
+          ],
+          [
+            "70 %",
+            "1290",
+            false
+          ],
+          [
+            "60 %",
+            "1390",
+            false
+          ],
+          [
+            "50 %",
+            "1480",
+            false
+          ],
+          [
+            "40 %",
+            "1580",
+            false
+          ],
+          [
+            "30 %",
+            "1690",
+            false
+          ],
+          [
+            "20 %",
+            "1820",
+            false
+          ],
+          [
+            "10 %",
+            "2030",
+            true
+          ],
+          [
+            "1 %",
+            "2580",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Einzel, Damen und Herren zusammen (38.727) · Werte auf 10 Punkte gerundet"
+      },
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Doppel*",
+        "rows": [
+          [
+            "90 %",
+            "1130",
+            false
+          ],
+          [
+            "80 %",
+            "1260",
+            false
+          ],
+          [
+            "70 %",
+            "1360",
+            false
+          ],
+          [
+            "60 %",
+            "1440",
+            false
+          ],
+          [
+            "50 %",
+            "1530",
+            false
+          ],
+          [
+            "40 %",
+            "1620",
+            false
+          ],
+          [
+            "30 %",
+            "1730",
+            false
+          ],
+          [
+            "20 %",
+            "1860",
+            false
+          ],
+          [
+            "10 %",
+            "2060",
+            true
+          ],
+          [
+            "1 %",
+            "2590",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Doppel, Damen und Herren zusammen (41.533) · Werte auf 10 Punkte gerundet"
+      },
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Mixed*",
+        "rows": [
+          [
+            "90 %",
+            "1200",
+            false
+          ],
+          [
+            "80 %",
+            "1320",
+            false
+          ],
+          [
+            "70 %",
+            "1410",
+            false
+          ],
+          [
+            "60 %",
+            "1500",
+            false
+          ],
+          [
+            "50 %",
+            "1580",
+            false
+          ],
+          [
+            "40 %",
+            "1660",
+            false
+          ],
+          [
+            "30 %",
+            "1750",
+            false
+          ],
+          [
+            "20 %",
+            "1860",
+            false
+          ],
+          [
+            "10 %",
+            "2020",
+            true
+          ],
+          [
+            "1 %",
+            "2480",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Mixed (24.774) · Werte auf 10 Punkte gerundet"
+      },
+      {
+        "type": "shot",
+        "kicker": "Im Profil auf „TOP … %“ klicken",
+        "title": "Neu auf Badminton *ELO!*",
+        "src": "screens/klick-dialog-karussell.png",
+        "maxH": 540,
+        "cap": "Ranking Tiers zeigen dir, wie viele Punkte bis zur **nächsten Stufe** fehlen."
+      }
+    ]
+  },
+  "reel": {
+    "theme": "hell",
+    "progress": true,
+    "scenes": [
+      {
+        "type": "hook",
+        "kicker": "Die Rangliste",
+        "headline": "Ab diesem ELO gehörst du zu den …",
+        "dur": 3.6
+      },
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Einzel*",
+        "rows": [
+          [
+            "90 %",
+            "1070",
+            false
+          ],
+          [
+            "80 %",
+            "1190",
+            false
+          ],
+          [
+            "70 %",
+            "1290",
+            false
+          ],
+          [
+            "60 %",
+            "1390",
+            false
+          ],
+          [
+            "50 %",
+            "1480",
+            false
+          ],
+          [
+            "40 %",
+            "1580",
+            false
+          ],
+          [
+            "30 %",
+            "1690",
+            false
+          ],
+          [
+            "20 %",
+            "1820",
+            false
+          ],
+          [
+            "10 %",
+            "2030",
+            true
+          ],
+          [
+            "1 %",
+            "2580",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Einzel · Stand 03.11.2026 · auf 10 Punkte gerundet"
+      },
+      {
+        "type": "ladder",
+        "kicker": "Mit dieser ELO gehörst du zu den …",
+        "title": "*Doppel*",
+        "rows": [
+          [
+            "90 %",
+            "1130",
+            false
+          ],
+          [
+            "80 %",
+            "1260",
+            false
+          ],
+          [
+            "70 %",
+            "1360",
+            false
+          ],
+          [
+            "60 %",
+            "1440",
+            false
+          ],
+          [
+            "50 %",
+            "1530",
+            false
+          ],
+          [
+            "40 %",
+            "1620",
+            false
+          ],
+          [
+            "30 %",
+            "1730",
+            false
+          ],
+          [
+            "20 %",
+            "1860",
+            false
+          ],
+          [
+            "10 %",
+            "2060",
+            true
+          ],
+          [
+            "1 %",
+            "2590",
+            true
+          ]
+        ],
+        "cap": "Alle aktiven Spieler:innen im Doppel · Stand 03.11.2026 · auf 10 Punkte gerundet"
+      },
+      {
+        "type": "custom",
+        "script": "custom/klick-tiers.js",
+        "name": "klick-tiers",
+        "title": "Neu auf Badminton *ELO!*",
+        "dur": 6.0
+      },
+      {
+        "type": "outro",
+        "headline": "Zu welchen Top-% gehörst *du?*",
+        "cta": "Findet es heraus – Link in Bio"
+      }
+    ],
+    "stimme": [
+      [
+        0,
+        2.13,
+        0.1
+      ],
+      [
+        2.63,
+        10.39,
+        3.8
+      ],
+      [
+        10.84,
+        18.35,
+        12.3
+      ],
+      [
+        18.88,
+        23.72,
+        20.6
+      ],
+      [
+        24.07,
+        26.85,
+        26.6
+      ]
+    ]
+  }
+}

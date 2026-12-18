@@ -1,0 +1,264 @@
+{
+  "carousel": {
+    "deck": {
+      "thema": "Neu auf der Vereinsseite!",
+      "schlagzeile": "Das ewige Derby: Beuel vs. Refrath",
+      "rot": "Derby",
+      "teaser": "Rivale, Lieblingsgegner, Angstgegner uvm. – für jeden Verein."
+    },
+    "end": {
+      "frage": "Wer ist euer Rivale? Und schlagt ihr ihn?",
+      "rot": "Rivale",
+      "schick das": "eurem Rivalen"
+    },
+    "ausnahmen": [
+      "frage"
+    ],
+    "style": "panorama",
+    "source": "Stand 30.10.2026",
+    "slides": [
+      {
+        "type": "versus",
+        "kicker": "Das ewige Derby",
+        "a": "TV *Refrath*",
+        "b": "1.BC *Beuel*",
+        "va": "799",
+        "vb": "866",
+        "line": "1.670 Spiele",
+        "label": "Für TV Refrath: **48 % Siege** und **−722 ELO**.",
+        "disc": [
+          [
+            "MS",
+            "303:396",
+            "−528"
+          ],
+          [
+            "WS",
+            "110:86",
+            "+89"
+          ],
+          [
+            "MD",
+            "196:196",
+            "−913"
+          ],
+          [
+            "WD",
+            "89:82",
+            "−386"
+          ],
+          [
+            "MX",
+            "101:106",
+            "+1.016"
+          ]
+        ]
+      },
+      {
+        "type": "shot",
+        "kicker": "Neu auf der Vereinsseite",
+        "title": "Rivale, Liebling, *Angst* …",
+        "src": "screens/derby-beuel-karten.png",
+        "maxH": 560,
+        "cap": "… dazu **ELO-Lieferant** und **ELO-Räuber**. Beispiel: 1.BC Beuel."
+      },
+      {
+        "type": "shot",
+        "kicker": "Gegner-Tab 1.BC Beuel",
+        "title": "Gegen *jeden Verein*",
+        "src": "screens/derby-beuel-tabelle-top3.png",
+        "maxH": 560,
+        "cap": "Alle eure Vereinsspiele – mit Bilanz und ELO je Disziplin."
+      }
+    ]
+  },
+  "reel": {
+    "theme": "hell",
+    "scenes": [
+      {
+        "type": "versus",
+        "kicker": "Das ewige Derby",
+        "a": "TV *Refrath*",
+        "b": "1.BC *Beuel*",
+        "va": "799",
+        "vb": "866",
+        "line": "*1.670* Spiele",
+        "cap": "Für TV Refrath: **48 % Siege · −722 ELO**",
+        "disc": [
+          [
+            "MS",
+            "303:396",
+            "−528"
+          ],
+          [
+            "WS",
+            "110:86",
+            "+89"
+          ],
+          [
+            "MD",
+            "196:196",
+            "−913"
+          ],
+          [
+            "WD",
+            "89:82",
+            "−386"
+          ],
+          [
+            "MX",
+            "101:106",
+            "+1.016"
+          ]
+        ],
+        "dur": 8,
+        "instantCount": true
+      },
+      {
+        "type": "lines",
+        "kicker": "Neu auf der Vereinsseite",
+        "lines": [
+          {
+            "text": "Rivale.",
+            "at": 0.2
+          },
+          {
+            "text": "Lieblingsgegner.",
+            "gap": 0.6
+          },
+          {
+            "text": "Angstgegner.",
+            "gap": 0.6
+          },
+          {
+            "text": "*ELO-Lieferant.*",
+            "gap": 0.6
+          },
+          {
+            "text": "*ELO-Räuber.*",
+            "gap": 0.6
+          }
+        ],
+        "dur": 5.2
+      },
+      {
+        "type": "image",
+        "kicker": "Zum Beispiel",
+        "title": "1.BC *Beuel*",
+        "src": "screens/derby-beuel-karten.png",
+        "dur": 5.5
+      },
+      {
+        "type": "image",
+        "title": "Alle eure Vereinsspiele – gegen *jeden Verein*",
+        "src": "screens/derby-beuel-tabelle.png",
+        "scroll": true,
+        "maxH": 1050,
+        "scrollFrom": 1.2,
+        "dur": 7
+      },
+      {
+        "type": "outro",
+        "headline": "Wer ist euer Rivale?",
+        "tail": "Und schlagt ihr ihn?",
+        "tailAt": 1.2,
+        "cta": "Findet es heraus – Link in Bio"
+      }
+    ],
+    "stimme": [
+      [
+        0,
+        6.51,
+        0.1
+      ],
+      [
+        11.83,
+        18.43,
+        7.97,
+        1.1
+      ],
+      [
+        18.8,
+        20.75,
+        14.15
+      ],
+      [
+        21.32,
+        25.01,
+        19.23
+      ],
+      [
+        25.44,
+        29.17,
+        25.67
+      ]
+    ],
+    "sfx": [
+      [
+        "hook",
+        0.0,
+        0.15
+      ],
+      [
+        "tap_soft",
+        2.45,
+        1
+      ],
+      [
+        "whoosh",
+        7.67
+      ],
+      [
+        "tap_soft",
+        8.17,
+        0
+      ],
+      [
+        "tap_soft",
+        9.53,
+        1
+      ],
+      [
+        "tap_soft",
+        10.13,
+        2
+      ],
+      [
+        "tap_soft",
+        10.73,
+        3
+      ],
+      [
+        "tap_soft",
+        11.33,
+        4
+      ],
+      [
+        "whoosh",
+        12.87
+      ],
+      [
+        "tap_soft",
+        13.95,
+        2
+      ],
+      [
+        "whoosh",
+        18.93
+      ],
+      [
+        "whoosh",
+        25.37
+      ],
+      [
+        "end",
+        25.85,
+        69
+      ],
+      [
+        "cta",
+        28.03
+      ]
+    ]
+  }
+}
