@@ -59,6 +59,23 @@ window.ELO_CUSTOM = window.ELO_CUSTOM || {};
           <div style="height:180px;background:#fff url(${m.img}) top center/100% auto no-repeat"></div>
           <div style="padding:14px 18px"><div style="font-weight:700;font-size:28px">${esc(m.title)}</div><div style="font-size:24px;color:${WA.time};margin-top:2px">${esc(m.host || 'badminton-elo.de')}</div></div>
         </div><span style="color:#027EB5">${esc(m.url)}</span>`;
+    } else if (m.kind === 'video') {
+      // Katzen-Video (eigene Illustration): Katze mit Schlaeger und Federball, Play-Knopf, Laenge
+      inner = `<div style="position:relative;background:#CFE8E0;border-radius:14px;overflow:hidden;width:600px;height:340px;margin-bottom:10px">
+          <svg width="600" height="340" viewBox="0 0 600 340" fill="none" stroke="#2B2B3F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="0" y="262" width="600" height="78" fill="#B9D9CE" stroke="none"/><path d="M0 262H600" stroke="#fff" stroke-width="4"/>
+            <path d="M150 262c-14-60 8-110 70-110s84 50 70 110z" fill="#F1A24A"/>
+            <circle cx="222" cy="112" r="52" fill="#F1A24A"/><path d="M178 80l-6-46 38 26M266 80l6-46-38 26" fill="#F1A24A"/>
+            <circle cx="205" cy="108" r="6" fill="#2B2B3F" stroke="none"/><circle cx="240" cy="108" r="6" fill="#2B2B3F" stroke="none"/>
+            <path d="M216 124l6 6 6-6M222 130v8"/><path d="M190 128l-30 4M190 138l-28 10M254 128l30 4M254 138l28 10"/>
+            <path d="M150 250c-50 10-60-30-30-40" />
+            <path d="M270 190l70-70" stroke-width="7"/><ellipse cx="372" cy="90" rx="38" ry="52" transform="rotate(40 372 90)" fill="#fff" fill-opacity=".55"/>
+            <path d="M350 112l44-44M362 126l44-44M342 98l44-44" stroke-width="2.5"/>
+            <path d="M470 150l24-24" stroke-width="5"/><circle cx="500" cy="120" r="12" fill="#fff"/><path d="M470 150l-14 6 6-14z" fill="#fff"/>
+          </svg>
+          <div style="position:absolute;left:50%;top:50%;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center"><svg width="52" height="52" viewBox="0 0 24 24" fill="#fff"><path d="M8 5l12 7-12 7z"/></svg></div>
+          <div style="position:absolute;left:14px;bottom:12px;background:rgba(0,0,0,.5);color:#fff;font-family:var(--body);font-size:24px;padding:2px 12px;border-radius:8px">${esc(m.len || '0:08')}</div>
+        </div>${m.text ? `<span>${esc(m.text)}</span>` : ''}`;
     } else inner = `<span${m.big ? ' style="font-size:60px;line-height:1.1"' : ''}>${esc(m.text)}</span>`;
     const tail = me
       ? `<svg width="22" height="26" viewBox="0 0 8 13" style="position:absolute;right:-16px;top:0"><path d="M0 0h8L0 13z" fill="${WA.me}"/></svg>`
@@ -97,7 +114,7 @@ window.ELO_CUSTOM = window.ELO_CUSTOM || {};
       <div class="pv-chat" style="position:absolute;inset:0;background:${WA.bg} url('data:image/svg+xml;utf8,${DOOD}') 0 0/260px 260px">
         <div style="position:absolute;left:0;right:0;top:0;height:${HEAD}px;background:${WA.head};display:flex;align-items:center;gap:18px;padding:0 24px;z-index:3;color:#fff">
           ${svg('back', 42, '#fff', 2.4)}
-          <div style="width:72px;height:72px;border-radius:50%;background:#DFE5E7;color:${NAVY};display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:28px">BC</div>
+          <div style="width:72px;height:72px;border-radius:50%;background:#DFE5E7;color:${NAVY};display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:28px">${esc(s.kuerzel || 'BC')}</div>
           <div style="font-family:var(--body);flex:1"><div style="font-weight:600;font-size:33px">${esc(s.gruppe || 'BC Musterhausen')}</div><div style="font-size:23px;opacity:.85">${esc(s.mitglieder || 'Andi, Michi, Tim, du und 9 weitere')}</div></div>
           ${svg('video', 44, '#fff', 2)}${svg('phone', 40, '#fff', 2)}${svg('dots', 40, '#fff', 3)}
         </div>
@@ -139,7 +156,7 @@ window.ELO_CUSTOM = window.ELO_CUSTOM || {};
           <div style="font-size:25px;color:${MUTED};margin-top:4px">${esc(url)}/clubs/…</div>
           <div style="display:flex;gap:44px;margin-top:40px">
             ${(s.ziele || [s.gruppe || 'BC Musterhausen', 'Familie', 'Doppelpartner', 'Mama']).map((z, i) => `<div class="pv-z" style="display:flex;flex-direction:column;align-items:center;gap:12px;width:150px">
-              <div style="width:120px;height:120px;border-radius:50%;background:${i ? '#E9E9F1' : '#DFE5E7'};color:${NAVY};display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:40px">${i ? esc(z.slice(0, 1)) : 'BC'}</div>
+              <div style="width:120px;height:120px;border-radius:50%;background:${i ? '#E9E9F1' : '#DFE5E7'};color:${NAVY};display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:40px">${i ? esc(z.slice(0, 1)) : esc(s.kuerzel || 'BC')}</div>
               <div style="font-size:25px;text-align:center;line-height:1.15">${esc(z)}</div></div>`).join('')}
           </div>
         </div>

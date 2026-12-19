@@ -1,0 +1,922 @@
+{
+ "carousel": {
+  "deck": {
+   "thema": "Die Rangliste",
+   "schlagzeile": "POV: Sportwart vor der Rückrunde",
+   "rot": "Rückrunde",
+   "teaser": "Eine Excel-Liste, ein Gruppenchat und ganz viele Meinungen."
+  },
+  "end": {
+   "frage": "Seid ihr das?",
+   "rot": "das?",
+   "schick das": "deinem Mannschaftsführer"
+  },
+  "style": "panorama",
+  "source": "Beispieldaten · Namen erfunden",
+  "slides": [
+   {
+    "type": "shot",
+    "kicker": "Der Vorschlag",
+    "title": "Rangliste_final_*v3*.xlsx",
+    "src": "screens/pov-k-4.55.png",
+    "maxH": 560,
+    "cap": "Kaum verschickt, schon geht's los."
+   },
+   {
+    "type": "shot",
+    "kicker": "Zwei Minuten später",
+    "title": "Die *Diskussion*",
+    "src": "screens/pov-k-12.0.png",
+    "maxH": 560,
+    "cap": "Training, Urlaub, Stadtmeister. Jeder hat ein Argument."
+   },
+   {
+    "type": "shot",
+    "kicker": "Fünf Minuten später",
+    "title": "47 *ungelesene* Nachrichten",
+    "src": "screens/pov-k-17.4.png",
+    "maxH": 560,
+    "cap": "Bis der Sportwart schreibt: Leute..."
+   },
+   {
+    "type": "shot",
+    "kicker": "Plan B",
+    "title": "Wer spielt *wirklich* wie stark?",
+    "src": "screens/pov-k-23.9.png",
+    "maxH": 560,
+    "cap": "badminton-elo.de → Vereinsname → unten auf **Rangliste**"
+   },
+   {
+    "type": "shot",
+    "kicker": "Zurück in der Gruppe",
+    "title": "*So?*",
+    "src": "screens/pov-k-30.3.png",
+    "maxH": 560,
+    "cap": "Zehn Daumen. Tim als Letzter."
+   }
+  ]
+ },
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/pov-chat.js",
+    "name": "pov-handy",
+    "dur": 30.55,
+    "t0": 0.0,
+    "chat": [
+     {
+      "me": true,
+      "kind": "file",
+      "text": "Versuch 37: so würde ich für die Rückrunde melden. Ok?",
+      "file": "Rangliste_final_v3.xlsx",
+      "rows": [
+       "Chris",
+       "Andi",
+       "Michi",
+       "Tim",
+       "Jens",
+       "Olli"
+      ],
+      "at": 0.15
+     },
+     {
+      "who": "Tim",
+      "text": "Platz vier?! Ich schlag Andi!",
+      "at": 4.1
+     },
+     {
+      "who": "Andi",
+      "text": "Beim Einspielen. Da band ich noch meine Schuhe.",
+      "at": 6.25
+     },
+     {
+      "who": "Michi",
+      "text": "Wer ist nochmal Stadtmeister? 💪🏸",
+      "at": 8.6
+     },
+     {
+      "who": "Andi",
+      "text": "Das war 2016, Michi.",
+      "at": 9.9
+     },
+     {
+      "who": "Michi",
+      "kind": "video",
+      "text": "Muss ich euch zeigen 😹",
+      "at": 14.8,
+      "len": "0:37"
+     },
+     {
+      "who": "Andi",
+      "text": "Können wir uns bitte weiter um die Rangliste kümmern!!!",
+      "at": 15.6
+     },
+     {
+      "me": true,
+      "text": "Leute...",
+      "at": 18.1
+     },
+     {
+      "me": true,
+      "kind": "link",
+      "title": "TSV Mustertrupp 85 | Badminton ELO",
+      "url": "badminton-elo.de/clubs/tsv-mustertrupp-85",
+      "img": "screens/pov-verein-voll-mustertrupp.png",
+      "at": 27.2
+     },
+     {
+      "me": true,
+      "text": "So?",
+      "at": 27.65,
+      "reacts": [
+       [
+        28.347,
+        "👍"
+       ],
+       [
+        28.486,
+        "👍"
+       ],
+       [
+        28.59,
+        "👍"
+       ],
+       [
+        28.695,
+        "👍"
+       ],
+       [
+        28.779,
+        "👍"
+       ],
+       [
+        28.863,
+        "👍"
+       ],
+       [
+        28.946,
+        "👍"
+       ],
+       [
+        29.03,
+        "👍"
+       ],
+       [
+        29.287,
+        "💪"
+       ],
+       [
+        29.95,
+        "👍"
+       ]
+      ]
+     }
+    ],
+    "flut": {
+     "from": 11.9,
+     "to": 14.4,
+     "stop": 14.6,
+     "count": 47,
+     "g0": 0.4911,
+     "blurFrom": 12.9,
+     "texts": [
+      [
+       "Tim",
+       "Dann spiel ich nur Doppel!"
+      ],
+      [
+       "Andi",
+       "Aber NICHT mit Tim."
+      ],
+      [
+       "Uwe",
+       "Seit 85 dabei und nie Platz 1."
+      ],
+      [
+       "Jens",
+       "Ich hab Rücken und trotzdem Platz 1 verdient."
+      ],
+      [
+       "Sabine",
+       "Wer hat das denn gemacht?"
+      ],
+      [
+       "Kathi",
+       "Ich bin raus. Bis Mittwoch."
+      ],
+      [
+       "Basti",
+       "Excel. Im Ernst?"
+      ],
+      [
+       "Uwe",
+       "Früher war ich Platz 2."
+      ],
+      [
+       "Nina",
+       "Wieso bin ich hinter Jens? JENS?"
+      ],
+      [
+       "Steffi",
+       "Ich beantrage eine Neuauszählung."
+      ],
+      [
+       "Olli",
+       "Gegen den verlier ich nie. Außer immer."
+      ],
+      [
+       "Jens",
+       "Dann spiel ich halt gar nicht."
+      ],
+      [
+       "Julia",
+       "Gibt's die Liste auch mit Pokalen?"
+      ],
+      [
+       "Markus",
+       "Hab den Chat stummgeschaltet 🙈"
+      ],
+      [
+       "Sabine",
+       "Weihnachtsfeier am 20., wer ist dabei?"
+      ],
+      [
+       "Basti",
+       "Mein neuer Schläger zählt doppelt."
+      ],
+      [
+       "Kathi",
+       "Halle 2 ist heute zu!"
+      ],
+      [
+       "Lena",
+       "Wer bringt heute Bälle mit?"
+      ]
+     ],
+     "names": [
+      "Sabine",
+      "Jens",
+      "Lena",
+      "Olli",
+      "Kathi",
+      "Basti",
+      "Steffi",
+      "Uwe",
+      "Nina",
+      "Julia",
+      "Markus",
+      "Andi"
+     ]
+    },
+    "gruppe": "Chaostrupp 85 🏸",
+    "mitglieder": "Andi, Michi, Tim, du und 34 weitere",
+    "url": "badminton-elo.de",
+    "club": "TSV Mustertrupp 85",
+    "start": {
+     "src": "screens/pov-start.png",
+     "offset": 270,
+     "field": [
+      62,
+      592
+     ],
+     "fieldW": 330
+    },
+    "verein": {
+     "src": "screens/pov-verein-voll-mustertrupp.png",
+     "scrollTo": 905,
+     "row1": 1042
+    },
+    "swipe": [
+     19.05,
+     20.05
+    ],
+    "zurueck": [
+     26.75,
+     27.15
+    ],
+    "tabs": {
+     "url": [
+      20.1,
+      20.9
+     ],
+     "club": [
+      21.6,
+      22.2
+     ],
+     "go": 22.3,
+     "scroll": [
+      22.7,
+      24.05
+     ],
+     "hl": 24.25,
+     "sheet": 25.85,
+     "ziel": 26.5
+    },
+    "taps": [
+     [
+      22.3,
+      452,
+      919
+     ],
+     [
+      25.7,
+      444,
+      1148
+     ],
+     [
+      26.5,
+      115,
+      962
+     ]
+    ],
+    "pov": [
+     "POV:",
+     "Dein Verein vor der",
+     "*Rückrunde*"
+    ],
+    "povBis": 3.8,
+    "povSize": 86,
+    "povTop": 150,
+    "kuerzel": "CT",
+    "ziele": [
+     "Chaostrupp 85 🏸",
+     "Doppelpartner",
+     "Mama",
+     "Sportwart-Selbsthilfe"
+    ]
+   },
+   {
+    "type": "outro",
+    "headline": "Seid ihr *das?*",
+    "path": "Schick das deinem **Mannschaftsführer.**",
+    "pathSize": 46,
+    "dur": 4.3,
+    "cta": "Macht's einfacher – Link in Bio",
+    "ctaSize": 40
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Versuch siebenunddreißig: so würde ich für die Rückrunde melden. Okay?"
+   ],
+   [
+    4.1,
+    "Platz vier?! Ich schlag Andi!",
+    1.25
+   ],
+   [
+    6.25,
+    "Beim Einspielen. Da band ich noch meine Schuhe."
+   ],
+   [
+    8.6,
+    "Wer ist nochmal Stadtmeister?"
+   ],
+   [
+    9.9,
+    "Das war zweitausendsechzehn, Michi."
+   ],
+   [
+    15.6,
+    "Können wir uns bitte weiter um die Rangliste kümmern!",
+    1.4
+   ],
+   [
+    18.25,
+    "Leute ..."
+   ],
+   [
+    20.05,
+    "Okay. Dann halt so."
+   ],
+   [
+    21.8,
+    "Da steht, wie stark jeder wirklich spielt."
+   ],
+   [
+    24.3,
+    "Ach, Michi."
+   ],
+   [
+    25.65,
+    "Diskutiert das mit der Rangliste."
+   ],
+   [
+    27.7,
+    "So?"
+   ],
+   [
+    30.65,
+    "Seid ihr das? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.3
+   ],
+   [
+    "pop",
+    0.15
+   ],
+   [
+    "pop",
+    4.1
+   ],
+   [
+    "pop",
+    6.25
+   ],
+   [
+    "pop",
+    8.6
+   ],
+   [
+    "pop",
+    9.9
+   ],
+   [
+    "pop",
+    11.9
+   ],
+   [
+    "pop",
+    12.391
+   ],
+   [
+    "pop",
+    12.785
+   ],
+   [
+    "pop",
+    13.101
+   ],
+   [
+    "pop",
+    13.354
+   ],
+   [
+    "pop",
+    13.557
+   ],
+   [
+    "pop",
+    13.721
+   ],
+   [
+    "pop",
+    13.851
+   ],
+   [
+    "pop",
+    13.955
+   ],
+   [
+    "pop",
+    14.039
+   ],
+   [
+    "pop",
+    14.107
+   ],
+   [
+    "pop",
+    14.162
+   ],
+   [
+    "pop",
+    14.204
+   ],
+   [
+    "pop",
+    14.239
+   ],
+   [
+    "tap_soft",
+    14.267,
+    2
+   ],
+   [
+    "tap_soft",
+    14.289,
+    3
+   ],
+   [
+    "tap_soft",
+    14.307,
+    4
+   ],
+   [
+    "tap_soft",
+    14.322,
+    5
+   ],
+   [
+    "tap_soft",
+    14.333,
+    6
+   ],
+   [
+    "tap_soft",
+    14.343,
+    2
+   ],
+   [
+    "tap_soft",
+    14.35,
+    3
+   ],
+   [
+    "tap_soft",
+    14.356,
+    4
+   ],
+   [
+    "tap_soft",
+    14.361,
+    5
+   ],
+   [
+    "tap_soft",
+    14.364,
+    6
+   ],
+   [
+    "tap_soft",
+    14.368,
+    2
+   ],
+   [
+    "tap_soft",
+    14.371,
+    3
+   ],
+   [
+    "tap_soft",
+    14.372,
+    4
+   ],
+   [
+    "tap_soft",
+    14.374,
+    5
+   ],
+   [
+    "tap_soft",
+    14.375,
+    6
+   ],
+   [
+    "tap_soft",
+    14.376,
+    2
+   ],
+   [
+    "tap_soft",
+    14.377,
+    3
+   ],
+   [
+    "tap_soft",
+    14.378,
+    4
+   ],
+   [
+    "tap_soft",
+    14.378,
+    5
+   ],
+   [
+    "tap_soft",
+    14.379,
+    6
+   ],
+   [
+    "tap_soft",
+    14.379,
+    2
+   ],
+   [
+    "tap_soft",
+    14.379,
+    3
+   ],
+   [
+    "tap_soft",
+    14.379,
+    4
+   ],
+   [
+    "tap_soft",
+    14.379,
+    5
+   ],
+   [
+    "tap_soft",
+    14.379,
+    6
+   ],
+   [
+    "tap_soft",
+    14.379,
+    2
+   ],
+   [
+    "tap_soft",
+    14.379,
+    3
+   ],
+   [
+    "tap_soft",
+    14.379,
+    4
+   ],
+   [
+    "tap_soft",
+    14.38,
+    5
+   ],
+   [
+    "tap_soft",
+    14.38,
+    6
+   ],
+   [
+    "tap_soft",
+    14.38,
+    2
+   ],
+   [
+    "tap_soft",
+    14.38,
+    3
+   ],
+   [
+    "tap_soft",
+    14.38,
+    4
+   ],
+   [
+    "pop",
+    14.8
+   ],
+   [
+    "pop",
+    15.6
+   ],
+   [
+    "pop",
+    18.1
+   ],
+   [
+    "whoosh",
+    19.25,
+    0.25
+   ],
+   [
+    "typing",
+    [
+     20.1,
+     20.15,
+     20.2,
+     20.25,
+     20.3,
+     20.35,
+     20.4,
+     20.45,
+     20.5,
+     20.55,
+     20.6,
+     20.65,
+     20.7,
+     20.75,
+     20.8,
+     20.85
+    ]
+   ],
+   [
+    "typing",
+    [
+     21.6,
+     21.633,
+     21.667,
+     21.7,
+     21.733,
+     21.767,
+     21.8,
+     21.833,
+     21.867,
+     21.9,
+     21.933,
+     21.967,
+     22.0,
+     22.033,
+     22.067,
+     22.1,
+     22.133,
+     22.167
+    ]
+   ],
+   [
+    "click",
+    22.3
+   ],
+   [
+    "swell",
+    22.7,
+    1.3
+   ],
+   [
+    "pop",
+    24.25
+   ],
+   [
+    "click",
+    25.7
+   ],
+   [
+    "click",
+    26.5
+   ],
+   [
+    "whoosh",
+    26.8,
+    0.25
+   ],
+   [
+    "pop",
+    27.2
+   ],
+   [
+    "pop",
+    27.65
+   ],
+   [
+    "pop",
+    28.347
+   ],
+   [
+    "pop",
+    28.486
+   ],
+   [
+    "pop",
+    28.59
+   ],
+   [
+    "pop",
+    28.695
+   ],
+   [
+    "pop",
+    28.779
+   ],
+   [
+    "pop",
+    28.863
+   ],
+   [
+    "pop",
+    28.946
+   ],
+   [
+    "pop",
+    29.03
+   ],
+   [
+    "pop",
+    29.287
+   ],
+   [
+    "pop",
+    29.95
+   ],
+   [
+    "whoosh",
+    30.45
+   ],
+   [
+    "end",
+    30.650000000000002,
+    76
+   ],
+   [
+    "cta",
+    31.35
+   ]
+  ],
+  "musik": {
+   "grid": 0,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     2,
+     "groove"
+    ],
+    [
+     11.9,
+     "lift"
+    ],
+    [
+     14.6,
+     "break"
+    ],
+    [
+     19.25,
+     "groove"
+    ],
+    [
+     28.3,
+     "lift"
+    ],
+    [
+     30.55,
+     "outro"
+    ]
+   ],
+   "pegel": 0.35
+  },
+  "stimme": [
+   [
+    0.0,
+    4.55,
+    0.1,
+    1.15
+   ],
+   [
+    4.92,
+    7.5,
+    4.1,
+    1.25
+   ],
+   [
+    7.8,
+    10.62,
+    6.25,
+    1.25
+   ],
+   [
+    10.76,
+    12.22,
+    8.6,
+    1.2
+   ],
+   [
+    12.52,
+    14.7,
+    9.9,
+    1.2
+   ],
+   [
+    14.64,
+    17.42,
+    15.6,
+    1.2
+   ],
+   [
+    17.48,
+    18.26,
+    18.25
+   ],
+   [
+    18.68,
+    20.62,
+    20.05,
+    1.15
+   ],
+   [
+    20.76,
+    23.14,
+    21.8
+   ],
+   [
+    23.24,
+    24.38,
+    24.3
+   ],
+   [
+    24.44,
+    26.14,
+    25.65
+   ],
+   [
+    26.6,
+    27.22,
+    27.7
+   ],
+   [
+    27.32,
+    29.44,
+    30.65
+   ]
+  ]
+ }
+}

@@ -98,3 +98,5 @@
 2026-12-17 | 2026-12-17-pov-mannschaftsmeldung | Karussell geplant für 20.12.2026 10:00 (Metricool id 472775849, elo-socials@0d996ae) | Instagram POST, Facebook POST
 
 2026-12-18 | 2026-12-17-heimvorteil | Heimvorteil: Hook „Wie viel ELO bist du daheim besser?“, 27–39 ELO je Disziplin (gemessen, Ø 35), Punktwolke in ELO (1.196 aktive Vereine, TSG Grünstadt +190) | Reel geplant für 08.01.2027 16:00 (Instagram, Facebook, YouTube); Karussell 5 Folien geplant für 10.01.2027 16:00 (Instagram, Facebook)
+2026-12-19 | 2026-12-19-pov-verein-rueckrunde | POV-Reel neu: Hook „POV: Dein Verein vor der Rückrunde“, Verein TSV Mustertrupp 85, Gruppe „Chaostrupp 85 🏸“ (34 weitere), „Versuch 37“, Ausreden-Chat, Katzen-Video (0:37) vor „Leute...“, Easter Eggs Sportwart-Selbsthilfe und Uwe „Seit 85 dabei“ | nur Reel, 34,9 s, ElevenLabs (zeitlich neu gesetzt), Beispieldaten, Fixture pov-rangliste-mustertrupp, Screen pov-verein-voll-mustertrupp.png; pov-chat.js: Video-Bubble, kuerzel, len; stimme_entwurf.py: piper_tts
+2026-12-19 | 2026-12-19-pov-verein-rueckrunde | geplant für 25.12.2026 14:00 (auf Chris' Wunsch, außerhalb der Slots) | Instagram REEL, Facebook REEL, YouTube Short

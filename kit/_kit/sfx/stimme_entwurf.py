@@ -15,7 +15,10 @@ def setup():
         import piper  # noqa
     except ImportError:
         subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "piper-tts"], check=True)
-    import piper
+    try:
+        import piper_tts as piper   # seit piper-tts 1.9 heisst das Paket piper_tts (piper ist nur noch ein Alias)
+    except ImportError:
+        import piper
     f = os.path.join(os.path.dirname(piper.__file__), "phonemize_espeak.py")
     s = open(f).read()
     if '"NFD", phonemes_str' in s:   # alte Stimme erwartet zusammengesetzte Zeichen (ç fuer den ich-Laut)
