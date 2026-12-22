@@ -41,7 +41,7 @@ window.ELO_CUSTOM = window.ELO_CUSTOM || {};
     const box = (inner, top = 470) => `<div style="position:absolute;left:84px;right:84px;top:${top}px;z-index:2">${inner}</div>`;
     if (s.kind === 'hook') {
       body = box(`<div class="lab" style="font-size:46px;color:${acc}">${s.kicker || ''}</div>
-        <div class="blk" style="font-size:150px;margin-top:30px">${s.headCount ? md(s.headline).replace(String(s.headCount.to), '<span class="wr-hc">0</span>') : md(s.headline)}</div>
+        <div class="blk" style="font-size:${s.size || 150}px;margin-top:30px">${s.headCount ? md(s.headline).replace(String(s.headCount.to), '<span class="wr-hc">0</span>') : md(s.headline)}</div>
         <div class="blk wr-c" style="font-size:118px;margin-top:70px;color:${acc}">0</div>
         <div class="lab wr-cl" style="font-size:46px;margin-top:12px;opacity:0">${s.countLabel || ''}</div>`, 420);
     } else if (s.kind === 'zahlen') {

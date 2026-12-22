@@ -12,13 +12,14 @@
     "n": 8,
     "dur": 3.8,
     "kicker": "Das Badminton-Jahr 2026",
-    "headline": "20 *Millionen* Ballwechsel.",
-    "count": 20037533,
+    "headline": "21 *Millionen* Ballwechsel.",
+    "size": 136,
+    "count": 21444250,
     "countAt": 1.9,
     "countDur": 0.4,
     "countLabel": "um genau zu sein.",
     "headCount": {
-     "to": 20,
+     "to": 21,
      "at": 0.0,
      "dur": 1.6
     },
@@ -36,15 +37,15 @@
     "step": 0.6,
     "rows": [
      [
-      274449,
+      294170,
       "Matches"
      ],
      [
-      48574,
+      49833,
       "Spieler:innen"
      ],
      [
-      932,
+      977,
       "Turniere"
      ]
     ]
@@ -69,10 +70,10 @@
      },
      {
       "pre": "Der Fleißigste spielte",
-      "big": "229",
+      "big": "232",
       "size": 260,
-      "countTo": 229,
-      "post": "Matches an 47 Spieltagen.\nBis zu *12* an einem Tag.",
+      "countTo": 232,
+      "post": "Matches an 48 Spieltagen.\nBis zu *12* an einem Tag.",
       "at": 2.2
      }
     ]
@@ -86,7 +87,7 @@
     "n": 8,
     "dur": 4.6,
     "l1": "Jedes *vierte* Match (24,6 %) ging in den dritten Satz.",
-    "l2": "Fast jedes zweite davon (49,1 %):",
+    "l2": "Fast jedes zweite davon (48,9 %):",
     "l2At": 2.1,
     "big": "ein Comeback."
    },
@@ -118,7 +119,7 @@
     ],
     "setAt": 1.0,
     "setStep": 0.8,
-    "sub": "Nur *181* Sätze endeten 2026 mit 30:29.",
+    "sub": "Nur *191* Sätze endeten 2026 mit 30:29.",
     "subAt": 3.4
    },
    {
@@ -483,7 +484,7 @@
  },
  "carousel": {
   "wrapped": {
-   "source": "Datenstand 29.11.2026 · Namen anonymisiert",
+   "source": "Datenstand 21.12.2026 · Namen anonymisiert",
    "slides": [
     {
      "kind": "deck",
@@ -491,7 +492,7 @@
      "top": 260,
      "thema": "Jahresrückblick 2026",
      "schlagzeile": "Das war dein *Badminton-Jahr.*",
-     "teaser": "20 Millionen Ballwechsel, ein Viertel davon im dritten Satz, eine riesige Überraschung.",
+     "teaser": "21 Millionen Ballwechsel, jedes vierte Match im dritten Satz, eine riesige Überraschung.",
      "size": 128
     },
     {
@@ -501,20 +502,20 @@
      "title": "Das Badminton-Jahr in Zahlen",
      "rows": [
       [
-       "20.037.533",
+       "21.444.250",
        "Ballwechsel",
        120
       ],
       [
-       "274.449",
+       "294.170",
        "Matches"
       ],
       [
-       "48.574",
+       "49.833",
        "Spieler:innen"
       ],
       [
-       "932",
+       "977",
        "Turniere"
       ]
      ]
@@ -532,9 +533,9 @@
       },
       {
        "pre": "Der Fleißigste spielte",
-       "big": "229",
+       "big": "232",
        "size": 250,
-       "post": "Matches an 47 Spieltagen.\nBis zu *12* an einem Tag."
+       "post": "Matches an 48 Spieltagen.\nBis zu *12* an einem Tag."
       }
      ]
     },
@@ -543,7 +544,7 @@
      "look": "drei",
      "top": 280,
      "l1": "Jedes *vierte* Match (24,6 %) ging in den dritten Satz.",
-     "l2": "Fast jedes zweite davon (49,1 %):",
+     "l2": "Fast jedes zweite davon (48,9 %):",
      "big": "ein Comeback."
     },
     {
@@ -568,7 +569,7 @@
        "29"
       ]
      ],
-     "sub": "Nur *181* Sätze endeten 2026 mit 30:29."
+     "sub": "Nur *191* Sätze endeten 2026 mit 30:29."
     },
     {
      "kind": "match",

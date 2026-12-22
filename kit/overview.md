@@ -59,9 +59,9 @@
 | 2026-12-06 | 2026-12-08-vereinsstatistik | geplant: Karussell 09.12.2026, 10:30 (zum Feedback-Reel), Doppel-Reel 29.12.2026 | Karussell: Instagram, Facebook · Reel: Instagram, Facebook, YouTube |
 | 2026-12-06 | 2026-12-08-festung | geplant für 14.12.2026, 18:00 | Instagram, Facebook, YouTube |
 | 2026-12-06 | 2026-12-08-feedback | geplant für 07.12.2026, 18:00 | Instagram, Facebook, YouTube |
-| 2026-12-07 | 2026-12-29-wrapped | Badminton ELO Wrapped 2026 (Jahresrückblick) | Wrapped-Look statt ELO-Design, Reel ohne Stimme mit Musik, 37,6 s; Karussell 7 Folien |
-| 2026-12-07 | 2026-12-29-wrapped-reel | geplant für 30.12.2026, 10:00 | Instagram, Facebook, YouTube |
-| 2026-12-07 | 2026-12-29-wrapped-carousel | geplant für 31.12.2026, 10:00 | Instagram, Facebook |
+| 2026-12-07 | 2026-12-29-wrapped | Badminton ELO Wrapped 2026 (Jahresrückblick) | Wrapped-Look statt ELO-Design, Reel ohne Stimme mit Musik, 37,6 s; Karussell 7 Folien; Zahlen aktualisiert, Datenstand 21.12.2026 |
+| 2026-12-07 | 2026-12-29-wrapped-reel | geplant für 29.12.2026, 16:00 | Instagram, Facebook, YouTube |
+| 2026-12-07 | 2026-12-29-wrapped-carousel | geplant für 30.12.2026, 16:00 | Instagram, Facebook |
 | 2026-12-08 | 2026-12-15-bis15-ausrede | Neu berechnet: Bis 15 ist keine Ausrede (Gegenthese zu „bis 15 ist Lotterie“) | POC, Computerstimme. Athena 08.12.2026: 69.150 Erwachsenen-Turnierspiele seit 08/2025 ohne Jugend/Hobby/Walkover (12.644 bis 15). Favorit gewinnt bis 15/21: 59,0/58,3, 74,4/74,3, 87,4/88,6, 94,1/95,6, 98,1/98,4; standardisiert −0,1 Pp. Knappe Sätze (≤2 Pkt) bei 80–90 %: 19/14 %. Ersetzt 2026-12-01-aussenseiter (in Metricool auf Entwurf gesetzt, Effekt kam vor allem aus Jugendturnieren). |
 | 2026-12-08 | 2026-12-15-bis15-ausrede | geplant: Reel 15.12.2026 10:00 (Instagram, Facebook, YouTube), Karussell 17.12.2026 10:00 (Instagram, Facebook) | Ersetzt die Außenseiter-Beiträge in denselben Metricool-Posts. ElevenLabs final, Titelbild Reel = Deckfolie, Medien elo-socials@c80f012 |
 | 2026-12-12 | 2026-11-25-gegen-wen | Neufassung (große Variante), ersetzt in Metricool für 13.12.2026 10:00 | 22,2 s, 6 Szenen: Ein Sieg +28/+84, Regler-Szene „Warum so viel?“ (Gegner stärker, ELO unsicher; Glicko-2 nachgerechnet: ±50 → +4/+11, ±150 → +28/+84), neue ElevenLabs-Stimme, dezente Whooshes, Titelbild = Hook-Bild bei 1 s, YouTube-Tags. Alte Fassung in _kit/arbeit/2026-11-25-gegen-wen/*_alt. Noch nicht auf den PC zurückgeschrieben (PC offline). |
