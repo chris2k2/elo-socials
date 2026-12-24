@@ -182,7 +182,7 @@
     "kicker": "2. Bundesliga Nord",
     "title": "Fast *durch.*",
     "team": "BC PreussenPark 09",
-    "pct": 95,
+    "pct": 97,
     "fn": "Anteil in 20.000 Simulationen · Stand 22.12.",
     "dur": 4.5
    },
@@ -195,11 +195,11 @@
     "teams": [
      [
       "Freystadt",
-      70
+      68
      ],
      [
       "Bischmisheim 2",
-      30
+      32
      ]
     ],
     "duel": [
@@ -220,17 +220,17 @@
     "rows": [
      [
       "Wittorf",
-      52,
+      58,
       0.7
      ],
      [
       "Lüdinghausen",
-      27,
+      25,
       1.0
      ],
      [
       "Refrath",
-      21,
+      17,
       1.3
      ]
     ],

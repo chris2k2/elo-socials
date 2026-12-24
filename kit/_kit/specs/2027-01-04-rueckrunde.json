@@ -182,7 +182,7 @@
     "kicker": "2. Bundesliga Nord",
     "title": "Fast *durch.*",
     "team": "BC PreussenPark 09",
-    "pct": 95,
+    "pct": 97,
     "fn": "Anteil in 20.000 Simulationen · Stand 22.12.",
     "dur": 4.5
    },
@@ -195,11 +195,11 @@
     "teams": [
      [
       "Freystadt",
-      70
+      68
      ],
      [
       "Bischmisheim 2",
-      30
+      32
      ]
     ],
     "duel": [
@@ -220,17 +220,17 @@
     "rows": [
      [
       "Wittorf",
-      52,
+      58,
       0.7
      ],
      [
       "Lüdinghausen",
-      27,
+      25,
       1.0
      ],
      [
       "Refrath",
-      21,
+      17,
       1.3
      ]
     ],
@@ -316,6 +316,281 @@
     37.76,
     26.2
    ]
+  ]
+ },
+ "carousel": {
+  "deck": {
+   "thema": "Vorschau Rückrunde 2027",
+   "schlagzeile": "Die Rückrunde ist schon gespielt.",
+   "rot": "gespielt",
+   "teaser": "20.000 Mal, von ELO. Wo landet dein Verein? Erst tippen, dann wischen."
+  },
+  "end": {
+   "frage": "Wo landet dein Verein wirklich?",
+   "rot": "wirklich",
+   "schick das": "deinem Mannschaftskollegen"
+  },
+  "style": "panorama",
+  "source": "Stand 22.12.2026",
+  "slides": [
+   {
+    "type": "tipps",
+    "kicker": "Die Antwort",
+    "title": "Darauf tippt *ELO*",
+    "rows": [
+     [
+      "2. Bundesliga Nord · Wer wird Erster?",
+      "PreussenPark",
+      "97 %",
+      "Dahinter: Gladbeck mit 3 %"
+     ],
+     [
+      "2. Bundesliga Süd · Wer wird Erster?",
+      "Freystadt",
+      "68 %",
+      "Bischmisheim 2: 32 %. Direktes Duell am 16.1."
+     ],
+     [
+      "1. Bundesliga · Wer holt Platz 4?",
+      "Wittorf",
+      "58 %",
+      "Dahinter: Lüdinghausen 25 %, Refrath 17 %"
+     ]
+    ]
+   },
+   {
+    "type": "points",
+    "kicker": "Wie kommen wir darauf?",
+    "title": "*20.000 Mal* durchgespielt",
+    "points": [
+     "**Stärke messen:** Wir nehmen das ELO der Spieler aus den Aufstellungen dieser Saison.",
+     "**Durchspielen:** Jede offene Begegnung mit sieben Spielen, 20.000 Mal, von der aktuellen Tabelle aus.",
+     "**Prüfen:** In der Hinrunde lag ELO bei **93 von 109** Begegnungen richtig. Und jetzt: Wo landet dein Verein?"
+    ]
+   },
+   {
+    "type": "tabelle",
+    "kicker": "2. Bundesliga Nord",
+    "title": "Endstand laut *ELO*",
+    "rows": [
+     [
+      "PreussenPark",
+      0,
+      "53,0",
+      true
+     ],
+     [
+      "Gladbeck",
+      0,
+      "44,4",
+      false
+     ],
+     [
+      "Sterkrade-Nord",
+      1,
+      "37,3",
+      false
+     ],
+     [
+      "Trittau",
+      -1,
+      "33,7",
+      false
+     ],
+     [
+      "Beuel",
+      1,
+      "32,1",
+      false
+     ],
+     [
+      "Recklinghausen",
+      -1,
+      "31,6",
+      false
+     ],
+     [
+      "Lüdinghausen 2",
+      0,
+      "31,6",
+      false
+     ],
+     [
+      "Refrath 2",
+      0,
+      "31,1",
+      false
+     ],
+     [
+      "Solingen",
+      0,
+      "19,7",
+      false
+     ],
+     [
+      "GW Mülheim",
+      0,
+      "18,7",
+      false
+     ],
+     [
+      "1. BV Mülheim 2",
+      0,
+      "15,7",
+      false
+     ],
+     [
+      "Berliner Brauereien",
+      0,
+      "7,5",
+      false
+     ]
+    ],
+    "col": "Ø Punkte",
+    "line": 10,
+    "lineT": "Abstiegsplätze",
+    "cap": "Platz 4 bis 8: *keine 3 Punkte* Abstand. Alles offen.",
+    "rowH": 55
+   },
+   {
+    "type": "tabelle",
+    "kicker": "2. Bundesliga Süd",
+    "title": "Endstand laut *ELO*",
+    "rows": [
+     [
+      "Freystadt",
+      0,
+      "53,8",
+      true
+     ],
+     [
+      "Bischmisheim 2",
+      0,
+      "52,3",
+      false
+     ],
+     [
+      "Hofheim",
+      0,
+      "35,1",
+      false
+     ],
+     [
+      "Neuhausen-Nymphenburg",
+      3,
+      "32,9",
+      false
+     ],
+     [
+      "Regensburg",
+      -1,
+      "31,1",
+      false
+     ],
+     [
+      "Offenburg",
+      0,
+      "29,7",
+      false
+     ],
+     [
+      "Dortelweil 2",
+      -2,
+      "29,0",
+      false
+     ],
+     [
+      "Jena",
+      0,
+      "29,0",
+      false
+     ],
+     [
+      "Schorndorf",
+      0,
+      "23,1",
+      false
+     ],
+     [
+      "Marktheidenfeld",
+      0,
+      "19,0",
+      false
+     ],
+     [
+      "Remagen",
+      0,
+      "12,9",
+      false
+     ],
+     [
+      "Leipzig",
+      0,
+      "11,1",
+      false
+     ]
+    ],
+    "col": "Ø Punkte",
+    "line": 10,
+    "lineT": "Abstiegsplätze",
+    "cap": "Platz 4 bis 8: *keine 4 Punkte* Abstand. Alles offen.",
+    "rowH": 55
+   },
+   {
+    "type": "tabelle",
+    "kicker": "1. Bundesliga",
+    "title": "Wer schafft’s ins *Final Four?*",
+    "rowH": 84,
+    "rows": [
+     [
+      "Bischmisheim",
+      0,
+      "> 99 %",
+      false
+     ],
+     [
+      "Wipperfeld",
+      0,
+      "> 99 %",
+      false
+     ],
+     [
+      "Dortelweil",
+      0,
+      "> 99 %",
+      false
+     ],
+     [
+      "Wittorf",
+      0,
+      "58 %",
+      true
+     ],
+     [
+      "Lüdinghausen",
+      0,
+      "25 %",
+      false
+     ],
+     [
+      "Refrath",
+      0,
+      "17 %",
+      false
+     ],
+     [
+      "1. BV Mülheim",
+      0,
+      "< 1 %",
+      false
+     ]
+    ],
+    "col": "Chance",
+    "line": 4,
+    "lineT": "Final Four am 24./25. April",
+    "cap": "Drei Plätze sind so gut wie weg. *Einer ist frei.*",
+    "noMv": true
+   }
   ]
  }
 }
