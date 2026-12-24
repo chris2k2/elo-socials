@@ -110,3 +110,4 @@
 2026-12-24 | 2026-12-28-doppel | geplant: 3 Trials 25.12.2026 13:00, 13:20, 13:40 | Instagram TRIAL_REEL
 2026-12-24 | 2027-01-04-rueckrunde | Rückrunden-Vorschau 1. und 2. Bundesliga: ELO simuliert die Restspiele 20.000-mal (Süd-Dubletten bereinigt, 50 ELO Unsicherheit je Team), 95/70/52 %, custom/rueckrunde.js. Hooks: A „Die Rückrunde ist schon gespielt“, B „ELO tippt die Bundesligen durch“, C „PreussenPark, Freystadt und Wittorf“ | Trials 01.01.2027 16:00/16:30/17:00, Reel A 04.01.2027 16:00 (Facebook, YouTube)
 2026-12-24 | 2027-01-04-rueckrunde | Korrektur Punkteregel (3 Punkte nur für 7:0/6:1, 5:2 = 2): 97/68/58 % statt 95/70/52 %; Reels in Metricool ersetzt
+2026-12-24 | 2027-01-04-rueckrunde-carousel | Karussell 7 Folien (Tipps, Methode, Endstand Nord/Süd, Final Four); geplant 06.01.2027 16:00 | Instagram POST, Facebook POST
