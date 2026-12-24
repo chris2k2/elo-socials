@@ -1,0 +1,367 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.2,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/doppel.js",
+    "name": "tafel",
+    "head": "Spielt im Training nicht *irgendwie,* bevor ihr das wisst!",
+    "rows": [
+     [
+      "1. Einspielen",
+      99
+     ],
+     [
+      "2. Irgendwas",
+      0.75
+     ],
+     [
+      "3. Duschen",
+      99
+     ]
+    ],
+    "dur": 3.2,
+    "size": 122
+   },
+   {
+    "type": "custom",
+    "script": "custom/doppel.js",
+    "name": "drin",
+    "kicker": "Herrendoppel · aktuelle Saison",
+    "n": 51,
+    "won": 23,
+    "exp": 28,
+    "line": "Fast 28 waren *drin.*",
+    "at": 4.1,
+    "cap": "So viele Siege hatte unsere ELO erwartet.",
+    "capAt": 4.6,
+    "dur": 7.2
+   },
+   {
+    "type": "custom",
+    "script": "custom/doppel.js",
+    "name": "gegner",
+    "q": "Zu starke Gegner?",
+    "a": "Nein.",
+    "at": 1.45,
+    "text": "Schon *eingerechnet.*",
+    "textAt": 2.2,
+    "dur": 4.6
+   },
+   {
+    "type": "custom",
+    "script": "custom/doppel.js",
+    "name": "disziplinen",
+    "titles": [
+     [
+      0,
+      "Und im *Einzel?*"
+     ],
+     [
+      1.5,
+      "Einzel: drüber."
+     ],
+     [
+      3.9,
+      "Doppel: *drunter.*"
+     ],
+     [
+      5.5,
+      "Darum: mehr *Doppel!*"
+     ]
+    ],
+    "rows": [
+     [
+      "Herreneinzel",
+      2.5,
+      1.5
+     ],
+     [
+      "Dameneinzel",
+      4.6,
+      1.8
+     ],
+     [
+      "Herrendoppel",
+      -9.3,
+      3.8
+     ],
+     [
+      "Damendoppel",
+      -6.1,
+      4.05
+     ],
+     [
+      "Mixed",
+      -9.2,
+      4.3
+     ]
+    ],
+    "fn": "Siegquote gegen Erwartung, in Prozentpunkten.",
+    "dur": 7.6
+   },
+   {
+    "type": "custom",
+    "script": "custom/doppel.js",
+    "name": "beieuch",
+    "title": "Und *bei euch?*",
+    "at": 1.7,
+    "fn": "Beispielverein · Stand 06.12.2026",
+    "dur": 4.8
+   },
+   {
+    "type": "outro",
+    "headline": "Wo lasst *ihr* Siege liegen?",
+    "dur": 3.6
+   }
+  ],
+  "sprechtext": [
+   [
+    0.05,
+    "Spielt im Training nicht irgendwie, bevor ihr das wisst!"
+   ],
+   [
+    3.3,
+    "Im Herrendoppel haben wir dreiundzwanzig von einundfünfzig Spielen gewonnen."
+   ],
+   [
+    7.45,
+    "Drin waren fast achtundzwanzig."
+   ],
+   [
+    10.5,
+    "Zu starke Gegner?"
+   ],
+   [
+    11.8,
+    "Nein. Die hat Elo schon eingerechnet."
+   ],
+   [
+    15.1,
+    "Und im Einzel?"
+   ],
+   [
+    16.25,
+    "Da holen wir mehr als erwartet."
+   ],
+   [
+    18.7,
+    "Es liegt am Doppel."
+   ],
+   [
+    20.45,
+    "Darum spielen wir jetzt mehr davon."
+   ],
+   [
+    22.7,
+    "Und bei euch? Schaut auf eurer Vereinsseite unter Statistik."
+   ],
+   [
+    27.5,
+    "Wo lasst ihr Siege liegen? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "tap",
+    0.8,
+    1
+   ],
+   [
+    "whoosh",
+    3.1,
+    0.1
+   ],
+   [
+    "ticks",
+    3.5,
+    5.1
+   ],
+   [
+    "tap_soft",
+    7.3,
+    0
+   ],
+   [
+    "tap_soft",
+    7.46,
+    1
+   ],
+   [
+    "tap_soft",
+    7.62,
+    2
+   ],
+   [
+    "tap_soft",
+    7.78,
+    3
+   ],
+   [
+    "tap_soft",
+    7.94,
+    0
+   ],
+   [
+    "whoosh",
+    10.3,
+    0.1
+   ],
+   [
+    "tap",
+    11.85,
+    0
+   ],
+   [
+    "tap_soft",
+    12.65,
+    2
+   ],
+   [
+    "whoosh",
+    14.9,
+    0.1
+   ],
+   [
+    "tap",
+    16.6,
+    2
+   ],
+   [
+    "tap",
+    16.9,
+    3
+   ],
+   [
+    "tap",
+    18.9,
+    2
+   ],
+   [
+    "tap",
+    19.15,
+    1
+   ],
+   [
+    "tap",
+    19.4,
+    0
+   ],
+   [
+    "pop",
+    20.55
+   ],
+   [
+    "whoosh",
+    22.5,
+    0.1
+   ],
+   [
+    "tap",
+    24.3,
+    2
+   ],
+   [
+    "pop",
+    24.7
+   ],
+   [
+    "whoosh",
+    27.3,
+    0.1
+   ],
+   [
+    "end",
+    28.1,
+    69
+   ],
+   [
+    "cta",
+    28.4
+   ]
+  ],
+  "stimme": [
+   [
+    31.0,
+    34.105,
+    0.05,
+    1.05
+   ],
+   [
+    2.73,
+    6.77,
+    3.3
+   ],
+   [
+    7.24,
+    8.99,
+    7.45
+   ],
+   [
+    9.52,
+    10.49,
+    10.5
+   ],
+   [
+    10.9,
+    13.28,
+    11.8
+   ],
+   [
+    13.7,
+    14.43,
+    15.1
+   ],
+   [
+    14.81,
+    16.44,
+    16.25
+   ],
+   [
+    16.89,
+    17.93,
+    18.7
+   ],
+   [
+    18.33,
+    19.99,
+    20.45
+   ],
+   [
+    20.41,
+    23.75,
+    22.7
+   ],
+   [
+    24.17,
+    26.48,
+    27.5
+   ]
+  ],
+  "musik": {
+   "grid": 3.0333,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.0333,
+     "groove"
+    ],
+    [
+     27.2333,
+     "outro"
+    ]
+   ]
+  }
+ }
+}

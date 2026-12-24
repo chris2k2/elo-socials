@@ -463,7 +463,7 @@ window.render = function(t){
     const lt = t - sc.start, on = t >= sc.start - 0.01 && (t < sc.end || sc.last);
     sc.el.style.display = on ? 'flex' : 'none';
     if (!on) continue;
-    const o = sc.last ? 0 : ELO.out(ELO.p(lt, sc.dur-0.35, sc.dur));
+    const o = sc.last ? 0 : ELO.out(ELO.p(lt, sc.dur-(R.exit ?? 0.35), sc.dur));
     for (const {e,at,x} of sc.items) {
       const a = ELO.out(ELO.p(lt, at, at+0.45));
       e.style.opacity = ELO.clamp(ELO.p(lt, at, at+0.3)) * (1-o);
