@@ -2,12 +2,12 @@
  "carousel": {
   "deck": {
    "thema": "Kurz erklärt",
-   "schlagzeile": "Verloren, obwohl ELO dich vorne sah?",
-   "rot": "ELO",
-   "teaser": "Kein Rechenfehler: So genau tippt ELO wirklich."
+   "schlagzeile": "ELO tippt jedes vierte Spiel falsch.",
+   "rot": "vierte",
+   "teaser": "Wir geben’s zu. Aber ist das wirklich schlecht?"
   },
   "end": {
-   "frage": "Hat ELO deine Spiele korrekt vorhergesagt?",
+   "frage": "Tippt ELO deine Spiele richtig?",
    "rot": "deine",
    "schick das": "einem Statistik-Fuchs"
   },
@@ -15,74 +15,18 @@
   "source": "Stand 13.12.2026",
   "slides": [
    {
-    "type": "kalibxy",
-    "kicker": "Das war eingeplant",
-    "title": "So genau trifft *ELO*",
-    "points": [
-     [
-      "52,4",
-      "52,7"
-     ],
-     [
-      "57,5",
-      "58,4"
-     ],
-     [
-      "62,5",
-      "63,7"
-     ],
-     [
-      "67,5",
-      "68,8"
-     ],
-     [
-      "72,5",
-      "74,3"
-     ],
-     [
-      "77,5",
-      "79,1"
-     ],
-     [
-      "82,5",
-      "84,5"
-     ],
-     [
-      "87,5",
-      "89,2"
-     ],
-     [
-      "92,4",
-      "94,2"
-     ],
-     [
-      "97,0",
-      "97,9"
-     ]
-    ],
-    "size": 500,
-    "cap": "Sagt ELO 85 %, rechnet es selbst mit **15 Niederlagen von 100**. Tatsächlich sind es nur 13. Bei jeder Siegchance liegen die Punkte knapp über der Linie: ELO ist eher *zu vorsichtig.*",
-    "hl": {
-     "x": "84,9",
-     "y": "86,8",
-     "lx": "ELO sagt 85 %",
-     "ly": "gewinnt 87 %",
-     "note": "15 von 100 verlieren"
-    }
-   },
-   {
     "type": "summe",
-    "kicker": "Unterm Strich",
+    "kicker": "Die ehrliche Zahl",
     "value": "74,1 %",
     "unit": "richtig *getippt*",
     "label": "Drei von vier Spielen, über alle Disziplinen.",
-    "rest": "Klingt wenig?",
-    "restT": "Mal *vergleichen.*"
+    "rest": "Klingt schlecht?",
+    "restT": "Schau mal zu den *Großen.*"
    },
    {
     "type": "vergleich",
-    "kicker": "Im Vergleich",
-    "title": "Auf Augenhöhe mit *Profi-Systemen*",
+    "kicker": "Wie gut ist das?",
+    "title": "Auf *Augenhöhe*",
     "rows": [
      [
       "Tennis-Junioren",
@@ -115,12 +59,32 @@
       "Elo, Basketball"
      ]
     ],
-    "cap": "Mal besser, mal *schlechter.*",
+    "cap": "Und das ist nur der *Schnitt.*",
     "fn": "Quellen: Kiely, Mayew & Mayew 2025 (Tennis UTR), Kovalchik 2016 (ATP), FiveThirtyEight-Elo (NBA). Andere Sportarten, andere Daten: nur zur Einordnung.",
     "link": {
      "label": "Genauer Versuchsaufbau und alle Messwerte",
      "url": "badminton-elo.de/rating-algorithmus"
     }
+   },
+   {
+    "type": "kalib",
+    "kicker": "74 % ist nur der Schnitt",
+    "title": "Je *sicherer* ELO ist, desto öfter stimmt’s",
+    "rows": [
+     [
+      "58 %",
+      "58 %"
+     ],
+     [
+      "85 %",
+      "87 %"
+     ],
+     [
+      "97 %",
+      "98 %"
+     ]
+    ],
+    "cap": "Beim engen Spiel fast ein Münzwurf, beim klaren Favoriten liegt ELO *fast immer* richtig."
    }
   ]
  },
@@ -130,170 +94,142 @@
   "scenes": [
    {
     "type": "custom",
-    "script": "custom/elo-korrektur.js",
-    "name": "korrektur",
-    "top": "Verloren,",
-    "old": "obwohl *ELO*",
-    "new": "obwohl *ELO*",
-    "bottom": "dich vorne sah?",
-    "strikeAt": 99,
-    "dur": 3.0
+    "script": "custom/mithalten.js",
+    "name": "vier-baelle",
+    "small": "Wir geben’s zu:",
+    "head": "ELO tippt jedes *vierte* Spiel falsch.",
+    "breakAt": 2.1,
+    "dur": 3.6
    },
    {
-    "type": "custom",
-    "script": "custom/kalibrierung.js",
-    "name": "kalibxy",
-    "title": "So genau trifft *ELO*",
-    "points": [
-     [
-      "52,4",
-      "52,7"
-     ],
-     [
-      "57,5",
-      "58,4"
-     ],
-     [
-      "62,5",
-      "63,7"
-     ],
-     [
-      "67,5",
-      "68,8"
-     ],
-     [
-      "72,5",
-      "74,3"
-     ],
-     [
-      "77,5",
-      "79,1"
-     ],
-     [
-      "82,5",
-      "84,5"
-     ],
-     [
-      "87,5",
-      "89,2"
-     ],
-     [
-      "92,4",
-      "94,2"
-     ],
-     [
-      "97,0",
-      "97,9"
-     ]
+    "type": "lines",
+    "lines": [
+     {
+      "text": "Klingt schlecht?",
+      "gap": 1.0
+     },
+     {
+      "text": "Dann schau mal zu den *Großen.*",
+      "gap": 1.0
+     }
     ],
-    "start": 0.8,
-    "step": 0.2,
-    "dur": 9.6,
-    "lineAt": 0.2,
-    "lineDur": 0.8,
-    "hl": {
-     "x": "84,9",
-     "y": "86,8",
-     "lx": "ELO sagt 85 %",
-     "ly": "gewinnt 87 %",
-     "at": 2.0,
-     "yAt": 7.5,
-     "note": "15 von 100 verlieren",
-     "noteAt": 4.0
-    },
-    "kicker": "Für jede Siegchance"
+    "dur": 2.5
    },
    {
     "type": "custom",
-    "script": "custom/kalibrierung.js",
-    "name": "summe",
-    "kicker": "Unterm Strich",
-    "value": "74,1 %",
-    "unit": "richtig *getippt*",
-    "extra": "Über alle Disziplinen.",
-    "extraAt": 1.2,
-    "rest": "Klingt wenig?",
-    "restT": "Mal *vergleichen.*",
-    "restAt": 2.8,
-    "stampAt": 99,
-    "dur": 5.0
-   },
-   {
-    "type": "custom",
-    "script": "custom/kalibrierung.js",
-    "name": "vergleich",
+    "script": "custom/mithalten.js",
+    "name": "rangbalken",
     "kicker": "Im Vergleich",
-    "title": "Auf Augenhöhe mit *Profi-Systemen*",
+    "title": "So oft stimmt\nder *Tipp*",
     "rows": [
      [
-      "Tennis-Junioren",
-      "78,9 %",
+      "NBA",
+      "67–68 %",
       false,
-      "UTR"
-     ],
-     [
-      "Badminton ELO",
-      "74,1 %",
-      true,
-      "Liga und Turnier"
+      "Elo, Basketball",
+      0.35
      ],
      [
       "Tennis-Profis",
       "70 %",
       false,
-      "Elo, ATP"
+      "Elo, ATP",
+      3.3
      ],
      [
-      "Tennis-College",
-      "67–71 %",
-      false,
-      "UTR, Quali"
+      "Badminton ELO",
+      "74 %",
+      true,
+      "Liga und Turnier",
+      5.05
      ],
      [
-      "NBA",
-      "67–68 %",
+      "Tennis-Junioren",
+      "79 %",
       false,
-      "Elo, Basketball"
+      "UTR",
+      8.0
      ]
     ],
-    "start": 0.8,
-    "step": 0.45,
-    "cap": "Mal besser, mal *schlechter.*",
-    "fn": "Andere Sportarten, andere Daten: nur zur Einordnung.",
-    "dur": 6.5,
-    "capAt": 3.3
+    "fn": "Andere Sportarten, andere Daten: nur zur Einordnung. Balken starten bei 50 % (Münzwurf).",
+    "dur": 10.6
+   },
+   {
+    "type": "custom",
+    "script": "custom/mithalten.js",
+    "name": "von-hundert",
+    "kicker": "74 % ist nur der *Schnitt*",
+    "rows": [
+     [
+      "Enges Spiel",
+      "ELO ist unsicher:|58 % Siegchance",
+      58,
+      1.7,
+      4.3
+     ],
+     [
+      "Klarer Favorit",
+      "ELO ist sich sicher:|85 % Siegchance",
+      87,
+      6.85,
+      9.2
+     ]
+    ],
+    "end": "Je *sicherer* ELO ist,\ndesto öfter stimmt’s.",
+    "endAt": 11.3,
+    "dur": 14.6
    },
    {
     "type": "outro",
-    "headline": "Hat ELO *deine* Spiele korrekt vorhergesagt?",
+    "headline": "Hat ELO dein *letztes* Spiel richtig getippt?",
     "cta": "Findet es heraus – Link in Bio",
-    "dur": 4.0
+    "dur": 3.7
    }
   ],
   "sprechtext": [
    [
-    0.1,
-    "Verloren, obwohl Elo dich vorne sah?"
+    0.05,
+    "Wir geben's zu: Elo tippt jedes vierte Spiel falsch."
    ],
    [
-    3.1,
-    "Das war eingeplant: Sagt Elo fünfundachtzig Prozent, rechnet es mit fünfzehn Niederlagen von hundert."
+    3.7,
+    "Klingt schlecht? Dann schau mal zu den Großen."
    ],
    [
-    8.45,
-    "Tatsächlich gewinnt der Favorit sogar siebenundachtzig. Bei jeder Siegchance."
+    6.25,
+    "Enn bi äi: siebenundsechzig bis achtundsechzig Prozent."
    ],
    [
-    12.7,
-    "Unterm Strich tippt Elo drei von vier Spielen richtig. Klingt wenig?"
+    9.75,
+    "Tennis-Profis: siebzig."
    ],
    [
-    17.7,
-    "Tennis-Profis: siebzig Prozent. NBA: siebenundsechzig. Elo spielt auf Augenhöhe."
+    11.3,
+    "Badminton Elo: vierundsiebzig."
    ],
    [
-    24.2,
-    "Hat Elo deine Spiele richtig vorhergesagt? Link in Bio."
+    13.5,
+    "Nur bei den Tennis-Junioren klappt's besser: neunundsiebzig."
+   ],
+   [
+    16.8,
+    "Und vierundsiebzig ist nur der Schnitt."
+   ],
+   [
+    18.65,
+    "Bei engen Spielen ist Elo unsicher. Da stimmen nur achtundfünfzig von hundert Tipps."
+   ],
+   [
+    23.55,
+    "Bei klaren Favoriten ist Elo sich sicher. Da stimmen siebenundachtzig von hundert."
+   ],
+   [
+    28.0,
+    "Je sicherer Elo ist, desto öfter stimmt's."
+   ],
+   [
+    31.35,
+    "Hat Elo dein letztes Spiel richtig getippt? Link in Bio."
    ]
   ],
   "sfx": [
@@ -303,182 +239,177 @@
     0.15
    ],
    [
-    "whoosh",
-    2.87,
-    0.1
-   ],
-   [
     "tap_soft",
-    3.27,
-    1
-   ],
-   [
-    "tap_soft",
-    3.8,
+    0.42,
     0
    ],
    [
     "tap_soft",
-    4.0,
+    0.74,
     1
    ],
    [
     "tap_soft",
-    4.2,
+    1.06,
     2
-   ],
-   [
-    "tap_soft",
-    4.4,
-    3
-   ],
-   [
-    "tap_soft",
-    4.6,
-    4
-   ],
-   [
-    "tap_soft",
-    4.8,
-    5
-   ],
-   [
-    "tap_soft",
-    5.0,
-    6
    ],
    [
     "pop",
-    5.0
-   ],
-   [
-    "tap_soft",
-    5.2,
-    7
-   ],
-   [
-    "tap_soft",
-    5.4,
-    8
-   ],
-   [
-    "tap_soft",
-    5.6,
-    0
-   ],
-   [
-    "tap_soft",
-    7.0,
-    3
-   ],
-   [
-    "tap_soft",
-    10.5,
-    4
+    2.12
    ],
    [
     "whoosh",
-    12.47,
-    0.1
-   ],
-   [
-    "ticks",
-    12.75,
-    14.1
-   ],
-   [
-    "tap_soft",
-    14.0,
-    2
-   ],
-   [
-    "tap",
-    15.4,
-    3
-   ],
-   [
-    "whoosh",
-    17.47,
+    3.47,
     0.1
    ],
    [
     "tap_soft",
-    18.4,
-    0
-   ],
-   [
-    "tap_soft",
-    18.85,
+    3.75,
     1
    ],
    [
     "tap_soft",
-    19.3,
-    2
-   ],
-   [
-    "tap_soft",
-    19.75,
-    3
-   ],
-   [
-    "tap_soft",
-    20.2,
-    0
-   ],
-   [
-    "tap",
-    20.9,
+    4.85,
     3
    ],
    [
     "whoosh",
-    23.97,
+    5.97,
+    0.1
+   ],
+   [
+    "tap_soft",
+    6.48,
+    0
+   ],
+   [
+    "tap_soft",
+    9.43,
+    2
+   ],
+   [
+    "tap",
+    11.18,
+    4
+   ],
+   [
+    "pop",
+    11.8
+   ],
+   [
+    "tap",
+    14.13,
+    5
+   ],
+   [
+    "whoosh",
+    16.57,
+    0.1
+   ],
+   [
+    "tap_soft",
+    18.45,
+    1
+   ],
+   [
+    "ticks",
+    21.0,
+    22.3
+   ],
+   [
+    "tap_soft",
+    23.6,
+    2
+   ],
+   [
+    "ticks",
+    25.9,
+    27.2
+   ],
+   [
+    "tap",
+    28.05,
+    4
+   ],
+   [
+    "whoosh",
+    31.17,
     0.1
    ],
    [
     "end",
-    24.93,
+    32.1,
     69
    ],
    [
     "cta",
-    25.23
+    32.45
    ]
   ],
   "stimme": [
    [
     0,
-    2.7,
-    0.05
-   ],
-   [
-    2.75,
-    8.9,
-    3.0,
-    1.1
-   ],
-   [
-    8.95,
-    13.97,
-    8.45,
-    1.2
-   ],
-   [
-    14.1,
-    19.6,
-    12.6,
+    3.7,
+    0.05,
     1.08
    ],
    [
-    19.62,
-    24.95,
-    17.6
+    4.2,
+    6.55,
+    3.7,
+    1.05
    ],
    [
-    25.1,
-    28.7,
-    24.05
+    6.96,
+    10.47,
+    6.3,
+    1.1
+   ],
+   [
+    10.89,
+    12.71,
+    9.6,
+    1.1
+   ],
+   [
+    13.13,
+    15.2,
+    11.4,
+    1.05
+   ],
+   [
+    15.65,
+    18.79,
+    13.5,
+    1.1
+   ],
+   [
+    19.34,
+    21.22,
+    16.85,
+    1.05
+   ],
+   [
+    21.63,
+    26.5,
+    18.75,
+    1.08
+   ],
+   [
+    26.93,
+    31.45,
+    23.6,
+    1.08
+   ],
+   [
+    31.92,
+    34.52,
+    28.0
+   ],
+   [
+    34.94,
+    38.13,
+    31.4
    ]
   ]
  }

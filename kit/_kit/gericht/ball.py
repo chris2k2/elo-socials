@@ -1,0 +1,4 @@
+from playwright.sync_api import sync_playwright
+svg='''<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 -60 120 120" width="900" height="900"><path d="M-17 14L-42 -46L-21 -40L0 -50L21 -40L42 -46L17 14Z" fill="#fff" stroke="#000037" stroke-width="4" stroke-linejoin="round"/><path d="M-8 12L-21 -40M8 12L21 -40M0 12V-50M-29 -14H29M-23 0H23" stroke="#000037" stroke-width="2.5" fill="none"/><path d="M-20 14H20V26Q20 47 0 47Q-20 47 -20 26Z" fill="#fff" stroke="#000037" stroke-width="4"/><path d="M-20 14H20V23H-20Z" fill="#BE2850" stroke="#000037" stroke-width="4"/></svg>'''
+with sync_playwright() as p:
+    b=p.chromium.launch(args=['--no-sandbox']);g=b.new_page(viewport=dict(width=900,height=900));g.set_content(f'<body style="margin:0;background:transparent">{svg}');g.screenshot(path='/home/claude/gericht/ball.png',omit_background=True)

@@ -1,0 +1,283 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/mithalten.js",
+    "name": "handheben",
+    "small": "Wir geben’s zu:",
+    "head": "ELO irrt *sich.*",
+    "upAt": 0.5,
+    "dur": 2.6
+   },
+   {
+    "type": "lines",
+    "lines": [
+     {
+      "text": "Klingt schlecht?",
+      "gap": 1.0
+     },
+     {
+      "text": "Dann schau mal zu den *Großen.*",
+      "gap": 1.0
+     }
+    ],
+    "dur": 2.5
+   },
+   {
+    "type": "custom",
+    "script": "custom/mithalten.js",
+    "name": "rangbalken",
+    "kicker": "Im Vergleich",
+    "title": "So oft stimmt\nder *Tipp*",
+    "rows": [
+     [
+      "NBA",
+      "67–68 %",
+      false,
+      "Elo, Basketball",
+      0.35
+     ],
+     [
+      "Tennis-Profis",
+      "70 %",
+      false,
+      "Elo, ATP",
+      3.3
+     ],
+     [
+      "Badminton ELO",
+      "74 %",
+      true,
+      "Liga und Turnier",
+      5.05
+     ],
+     [
+      "Tennis-Junioren",
+      "79 %",
+      false,
+      "UTR",
+      8.0
+     ]
+    ],
+    "fn": "Andere Sportarten, andere Daten: nur zur Einordnung. Balken starten bei 50 % (Münzwurf).",
+    "dur": 10.6
+   },
+   {
+    "type": "custom",
+    "script": "custom/mithalten.js",
+    "name": "von-hundert",
+    "kicker": "74 % ist nur der *Schnitt*",
+    "rows": [
+     [
+      "Enges Spiel",
+      "ELO ist unsicher:|58 % Siegchance",
+      58,
+      1.7,
+      4.3
+     ],
+     [
+      "Klarer Favorit",
+      "ELO ist sich sicher:|85 % Siegchance",
+      87,
+      6.85,
+      9.2
+     ]
+    ],
+    "end": "Je *sicherer* ELO ist,\ndesto öfter stimmt’s.",
+    "endAt": 11.3,
+    "dur": 14.6
+   },
+   {
+    "type": "outro",
+    "headline": "Hat ELO dein *letztes* Spiel richtig getippt?",
+    "cta": "Findet es heraus – Link in Bio",
+    "dur": 3.7
+   }
+  ],
+  "sprechtext": [],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "pop",
+    0.62
+   ],
+   [
+    "whoosh",
+    2.47,
+    0.1
+   ],
+   [
+    "tap_soft",
+    2.75,
+    1
+   ],
+   [
+    "tap_soft",
+    3.85,
+    3
+   ],
+   [
+    "whoosh",
+    4.97,
+    0.1
+   ],
+   [
+    "tap_soft",
+    5.48,
+    0
+   ],
+   [
+    "tap_soft",
+    8.43,
+    2
+   ],
+   [
+    "tap",
+    10.18,
+    4
+   ],
+   [
+    "pop",
+    10.8
+   ],
+   [
+    "tap",
+    13.13,
+    5
+   ],
+   [
+    "whoosh",
+    15.57,
+    0.1
+   ],
+   [
+    "tap_soft",
+    17.45,
+    1
+   ],
+   [
+    "ticks",
+    20.0,
+    21.3
+   ],
+   [
+    "tap_soft",
+    22.6,
+    2
+   ],
+   [
+    "ticks",
+    24.9,
+    26.2
+   ],
+   [
+    "tap",
+    27.05,
+    4
+   ],
+   [
+    "whoosh",
+    30.17,
+    0.1
+   ],
+   [
+    "end",
+    31.1,
+    69
+   ],
+   [
+    "cta",
+    31.45
+   ]
+  ],
+  "stimme": [
+   [
+    39.12,
+    41.38,
+    0.05
+   ],
+   [
+    4.2,
+    6.55,
+    2.7,
+    1.05
+   ],
+   [
+    6.96,
+    10.47,
+    5.3,
+    1.1
+   ],
+   [
+    10.89,
+    12.71,
+    8.6,
+    1.1
+   ],
+   [
+    13.13,
+    15.2,
+    10.4,
+    1.05
+   ],
+   [
+    15.65,
+    18.79,
+    12.5,
+    1.1
+   ],
+   [
+    19.34,
+    21.22,
+    15.85,
+    1.05
+   ],
+   [
+    21.63,
+    26.5,
+    17.75,
+    1.08
+   ],
+   [
+    26.93,
+    31.45,
+    22.6,
+    1.08
+   ],
+   [
+    31.92,
+    34.52,
+    27.0
+   ],
+   [
+    34.94,
+    38.13,
+    30.4
+   ]
+  ],
+  "musik": {
+   "grid": 2.2667,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     2.2667,
+     "groove"
+    ],
+    [
+     30.4333,
+     "outro"
+    ]
+   ]
+  }
+ }
+}
