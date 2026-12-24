@@ -1,0 +1,344 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.2,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/ligakarte.js",
+    "name": "ligakarte",
+    "dur": 16.6,
+    "dimAt": 3.5,
+    "puls": 15.4,
+    "titel": [
+     [
+      0,
+      [
+       [
+        "*1.850 ELO.*",
+        150
+       ],
+       [
+        "Welche Liga",
+        126
+       ],
+       [
+        "ist das?",
+        126
+       ]
+      ]
+     ],
+     [
+      3.5,
+      [
+       [
+        "1.850 ELO in Mittelfranken",
+        56,
+        ""
+       ],
+       [
+        "*Bezirksoberliga*",
+        118,
+        ""
+       ],
+       [
+        "Ebene 6",
+        84,
+        ""
+       ]
+      ]
+     ],
+     [
+      7.4,
+      [
+       [
+        "1.850 ELO in NRW",
+        56,
+        ""
+       ],
+       [
+        "*Bezirksliga*",
+        158,
+        ""
+       ],
+       [
+        "Ebene 7",
+        84,
+        ""
+       ]
+      ]
+     ],
+     [
+      10.45,
+      [
+       [
+        "1.850 ELO in Berlin-Brandenburg",
+        56,
+        ""
+       ],
+       [
+        "*Bezirksklasse*",
+        128,
+        ""
+       ],
+       [
+        "Ebene 7",
+        84,
+        ""
+       ]
+      ]
+     ],
+     [
+      14.85,
+      [
+       [
+        "Und *du?*",
+        220
+       ],
+       [
+        "Finde es heraus.",
+        116
+       ]
+      ]
+     ]
+    ],
+    "laender": [
+     {
+      "key": "bbv",
+      "at": 3.7,
+      "bis": 99,
+      "ebene": 6
+     },
+     {
+      "key": "nrw",
+      "at": 7.7,
+      "bis": 99,
+      "ebene": 7
+     },
+     {
+      "key": "bbb",
+      "at": 10.75,
+      "bis": 99,
+      "ebene": 7
+     }
+    ],
+    "kamera": [
+     [
+      3.4,
+      "bbv"
+     ],
+     [
+      7.3,
+      "nrw"
+     ],
+     [
+      10.4,
+      "bbb"
+     ],
+     [
+      14.7,
+      null
+     ]
+    ],
+    "werte": [
+     {
+      "at": 4.4,
+      "bis": 7.4,
+      "name": "Ø-ELO der Liga",
+      "wert": "1.910"
+     },
+     {
+      "at": 8.1,
+      "bis": 10.4,
+      "name": "Ø-ELO der Liga",
+      "wert": "1.909"
+     },
+     {
+      "at": 11.2,
+      "bis": 14.7,
+      "name": "Ø-ELO der Liga",
+      "wert": "1.824"
+     }
+    ],
+    "fn": "Herreneinzel, Ligaspiele der Saison 2026/27\nEbene 1 = 1. Bundesliga"
+   },
+   {
+    "type": "custom",
+    "script": "custom/ligaseite.js",
+    "name": "ligaseite",
+    "dur": 8.7,
+    "titel": [
+     [
+      0,
+      [
+       [
+        "Tipp auf dein *Land*",
+        104
+       ]
+      ]
+     ],
+     [
+      1.6,
+      [
+       [
+        "Such dir eine *Liga*",
+        104
+       ]
+      ]
+     ],
+     [
+      3.4,
+      [
+       [
+        "So *stark* ist sie",
+        116
+       ]
+      ]
+     ],
+     [
+      5.6,
+      [
+       [
+        "Nur *60 ELO* mehr",
+        112
+       ]
+      ]
+     ]
+    ],
+    "scrollA": 100,
+    "scrollB": 975,
+    "tapLand": 1.1,
+    "land": [
+     235,
+     610
+    ],
+    "tapLiga": 3.0,
+    "chip": [
+     163,
+     1325
+    ],
+    "zeileY": 338,
+    "vgl": 5.7,
+    "vglTop": 960,
+    "du": "1850",
+    "liga": "1910",
+    "scrollAt": [
+     0.05,
+     0.6
+    ],
+    "scrollBAt": [
+     0.3,
+     1.1
+    ]
+   },
+   {
+    "type": "outro",
+    "headline": "Und wie *hoch* kannst du spielen?",
+    "lh": 1.0,
+    "dur": 3.3
+   }
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "whoosh",
+    3.4,
+    0.1
+   ],
+   [
+    "ticks",
+    4.5,
+    5.3
+   ],
+   [
+    "whoosh",
+    7.3,
+    0.1
+   ],
+   [
+    "ticks",
+    8.2,
+    9.0
+   ],
+   [
+    "whoosh",
+    10.4,
+    0.1
+   ],
+   [
+    "ticks",
+    11.3,
+    12.1
+   ],
+   [
+    "pop",
+    15.4
+   ],
+   [
+    "whoosh",
+    16.5,
+    0.1
+   ],
+   [
+    "click",
+    17.700000000000003
+   ],
+   [
+    "click",
+    19.6
+   ],
+   [
+    "tap",
+    21.450000000000003,
+    2
+   ],
+   [
+    "tap",
+    22.6,
+    0
+   ],
+   [
+    "tap",
+    22.85,
+    3
+   ],
+   [
+    "whoosh",
+    25.2,
+    0.1
+   ],
+   [
+    "end",
+    25.900000000000002,
+    69
+   ],
+   [
+    "cta",
+    26.2
+   ]
+  ],
+  "musik": {
+   "grid": 3.4,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.4,
+     "groove"
+    ],
+    [
+     25.3,
+     "outro"
+    ]
+   ],
+   "pegel": 0.35
+  }
+ }
+}
