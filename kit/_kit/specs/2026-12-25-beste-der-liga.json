@@ -1,0 +1,791 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.2,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-hook",
+    "dur": 3.53,
+    "titel": "Alle Einzel\n*gewonnen.*",
+    "size": 158,
+    "unter": "Und trotzdem nicht die Nummer 1.",
+    "n": "Eliel Mellerie",
+    "liga": "2. Bundesliga Nord · Einzel",
+    "siege": 9,
+    "puls": 0.25,
+    "takt": 0.16,
+    "kipp": 2.37
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-seite",
+    "dur": 4.75,
+    "titel": "Nur *Platz 2*",
+    "spieler": [
+     {
+      "n": "Eliel Mellerie",
+      "w": 9,
+      "l": 0,
+      "e": 3188,
+      "x": 161,
+      "rw": 0,
+      "re": 1,
+      "rx": 1,
+      "c": "BC PreussenPark"
+     },
+     {
+      "n": "Mateusz Danielak",
+      "w": 4,
+      "l": 0,
+      "e": 3201,
+      "x": 122,
+      "rw": 7,
+      "re": 0,
+      "rx": 3,
+      "c": "Gladbecker FC"
+     },
+     {
+      "n": "Maksymilian Danielak",
+      "w": 5,
+      "l": 1,
+      "e": 2944,
+      "x": 367,
+      "rw": 3,
+      "re": 7,
+      "rx": 0,
+      "c": "STC Blau-Weiss Solingen"
+     },
+     {
+      "n": "Spieler D",
+      "w": 7,
+      "l": 0,
+      "e": 3082,
+      "x": 46,
+      "rw": 1,
+      "re": 4,
+      "rx": 10
+     },
+     {
+      "n": "Spieler E",
+      "w": 6,
+      "l": 3,
+      "e": 2896,
+      "x": 54,
+      "rw": 2,
+      "re": 10,
+      "rx": 8
+     },
+     {
+      "n": "Spieler F",
+      "w": 5,
+      "l": 2,
+      "e": 3000,
+      "x": 54,
+      "rw": 4,
+      "re": 6,
+      "rx": 7
+     },
+     {
+      "n": "Spieler G",
+      "w": 5,
+      "l": 2,
+      "e": 2827,
+      "x": 35,
+      "rw": 5,
+      "re": 14,
+      "rx": 13
+     },
+     {
+      "n": "Spieler H",
+      "w": 5,
+      "l": 4,
+      "e": 2749,
+      "x": 89,
+      "rw": 6,
+      "re": 19,
+      "rx": 5
+     },
+     {
+      "n": "Spieler I",
+      "w": 3,
+      "l": 0,
+      "e": 3110,
+      "x": -16,
+      "rw": 13,
+      "re": 2,
+      "rx": 28
+     },
+     {
+      "n": "Spieler J",
+      "w": 3,
+      "l": 1,
+      "e": 3094,
+      "x": 39,
+      "rw": 14,
+      "re": 3,
+      "rx": 12
+     },
+     {
+      "n": "Spieler K",
+      "w": 4,
+      "l": 1,
+      "e": 3010,
+      "x": 47,
+      "rw": 9,
+      "re": 5,
+      "rx": 9
+     },
+     {
+      "n": "Spieler L",
+      "w": 4,
+      "l": 0,
+      "e": 2887,
+      "x": 129,
+      "rw": 8,
+      "re": 11,
+      "rx": 2
+     },
+     {
+      "n": "Spieler M",
+      "w": 1,
+      "l": 0,
+      "e": 2588,
+      "x": 99,
+      "rw": 24,
+      "re": 34,
+      "rx": 4
+     },
+     {
+      "n": "Spieler N",
+      "w": 4,
+      "l": 2,
+      "e": 2768,
+      "x": 69,
+      "rw": 11,
+      "re": 18,
+      "rx": 6
+     }
+    ],
+    "marken": [
+     [
+      0,
+      0.5,
+      2.36,
+      "w"
+     ],
+     [
+      1,
+      2.61,
+      99,
+      "e"
+     ]
+    ],
+    "fn": "Ohne Neueinsteiger · Stand 29.11.2026"
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-duell",
+    "dur": 8.62,
+    "titel": "Alles gewinnen heißt nicht *der Beste sein.*",
+    "size": 112,
+    "a": [
+     "Eliel",
+     "Mellerie"
+    ],
+    "b": [
+     "Mateusz",
+     "Danielak"
+    ],
+    "at": [
+     3.28,
+     4.85,
+     6.81
+    ],
+    "zeilen": [
+     {
+      "l": "Einzel-Bilanz",
+      "a": "9:0",
+      "b": "4:0",
+      "sieger": 0
+     },
+     {
+      "l": "Ø ELO der Gegner",
+      "a": "2.750",
+      "b": "2.881",
+      "sieger": 1
+     },
+     {
+      "l": "ELO",
+      "a": "3.188",
+      "b": "3.201",
+      "sieger": 1
+     }
+    ],
+    "fn": "Ohne Neueinsteiger · Stand 29.11.2026"
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-seite",
+    "dur": 4.2,
+    "titel": "Der *Aufsteiger*",
+    "size": 112,
+    "spieler": [
+     {
+      "n": "Eliel Mellerie",
+      "w": 9,
+      "l": 0,
+      "e": 3188,
+      "x": 161,
+      "rw": 0,
+      "re": 1,
+      "rx": 1,
+      "c": "BC PreussenPark"
+     },
+     {
+      "n": "Mateusz Danielak",
+      "w": 4,
+      "l": 0,
+      "e": 3201,
+      "x": 122,
+      "rw": 7,
+      "re": 0,
+      "rx": 3,
+      "c": "Gladbecker FC"
+     },
+     {
+      "n": "Maksymilian Danielak",
+      "w": 5,
+      "l": 1,
+      "e": 2944,
+      "x": 367,
+      "rw": 3,
+      "re": 7,
+      "rx": 0,
+      "c": "STC Blau-Weiss Solingen"
+     },
+     {
+      "n": "Spieler D",
+      "w": 7,
+      "l": 0,
+      "e": 3082,
+      "x": 46,
+      "rw": 1,
+      "re": 4,
+      "rx": 10
+     },
+     {
+      "n": "Spieler E",
+      "w": 6,
+      "l": 3,
+      "e": 2896,
+      "x": 54,
+      "rw": 2,
+      "re": 10,
+      "rx": 8
+     },
+     {
+      "n": "Spieler F",
+      "w": 5,
+      "l": 2,
+      "e": 3000,
+      "x": 54,
+      "rw": 4,
+      "re": 6,
+      "rx": 7
+     },
+     {
+      "n": "Spieler G",
+      "w": 5,
+      "l": 2,
+      "e": 2827,
+      "x": 35,
+      "rw": 5,
+      "re": 14,
+      "rx": 13
+     },
+     {
+      "n": "Spieler H",
+      "w": 5,
+      "l": 4,
+      "e": 2749,
+      "x": 89,
+      "rw": 6,
+      "re": 19,
+      "rx": 5
+     },
+     {
+      "n": "Spieler I",
+      "w": 3,
+      "l": 0,
+      "e": 3110,
+      "x": -16,
+      "rw": 13,
+      "re": 2,
+      "rx": 28
+     },
+     {
+      "n": "Spieler J",
+      "w": 3,
+      "l": 1,
+      "e": 3094,
+      "x": 39,
+      "rw": 14,
+      "re": 3,
+      "rx": 12
+     },
+     {
+      "n": "Spieler K",
+      "w": 4,
+      "l": 1,
+      "e": 3010,
+      "x": 47,
+      "rw": 9,
+      "re": 5,
+      "rx": 9
+     },
+     {
+      "n": "Spieler L",
+      "w": 4,
+      "l": 0,
+      "e": 2887,
+      "x": 129,
+      "rw": 8,
+      "re": 11,
+      "rx": 2
+     },
+     {
+      "n": "Spieler M",
+      "w": 1,
+      "l": 0,
+      "e": 2588,
+      "x": 99,
+      "rw": 24,
+      "re": 34,
+      "rx": 4
+     },
+     {
+      "n": "Spieler N",
+      "w": 4,
+      "l": 2,
+      "e": 2768,
+      "x": 69,
+      "rw": 11,
+      "re": 18,
+      "rx": 6
+     }
+    ],
+    "von": "e",
+    "nach": "x",
+    "tap": 0.94,
+    "marken": [
+     [
+      2,
+      1.74,
+      99,
+      "x"
+     ]
+    ],
+    "fn": "Ohne Neueinsteiger · Stand 29.11.2026"
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-klick",
+    "dur": 6.46,
+    "titel": "Und in *deiner* Liga?",
+    "liga": "Deine Liga",
+    "schritte": [
+     "Liga öffnen",
+     "„Spieler“ antippen",
+     "Auf „Siege“ umschalten"
+    ],
+    "at": [
+     0.45,
+     1.92,
+     4.11
+    ],
+    "tap": [
+     1.57,
+     2.57,
+     5.51
+    ]
+   },
+   {
+    "type": "outro",
+    "headline": "Ist bei euch der *Stärkste* vorne?",
+    "lh": 1.0,
+    "size": 160,
+    "dur": 4.65
+   }
+  ],
+  "sprechtext": [
+   [
+    0.0,
+    "Alle Einzel gewonnen. Und trotzdem nicht die Nummer eins."
+   ],
+   [
+    3.65,
+    "Eliel Mellerie steht nur auf Platz zwei. Vor ihm: Mateusz Danielak."
+   ],
+   [
+    8.4,
+    "Denn wer alles gewinnt, ist nicht automatisch der Beste. Mellerie hat mehr Siege. Danielak hatte stärkere Gegner. Und die höhere Elo."
+   ],
+   [
+    17.02,
+    "Und der Aufsteiger der Saison? Maksymilian Danielak!"
+   ],
+   [
+    21.22,
+    "Und in deiner Liga? Öffne sie und tippe auf Spieler. Oben steht der Stärkste. Dann schalte auf Siege um."
+   ],
+   [
+    27.68,
+    "Und, ist bei euch der Stärkste vorne? Link in Bio."
+   ]
+  ],
+  "stimme": [
+   [
+    0.02,
+    1.25,
+    0.0,
+    1.06
+   ],
+   [
+    1.66,
+    3.53,
+    1.42,
+    1.06
+   ],
+   [
+    3.95,
+    6.37,
+    3.65,
+    1.06
+   ],
+   [
+    6.85,
+    8.69,
+    6.19,
+    1.06
+   ],
+   [
+    9.13,
+    12.2,
+    8.4,
+    1.06
+   ],
+   [
+    12.66,
+    14.05,
+    11.56,
+    1.06
+   ],
+   [
+    14.49,
+    16.29,
+    13.13,
+    1.06
+   ],
+   [
+    16.65,
+    17.99,
+    15.09,
+    1.06
+   ],
+   [
+    18.47,
+    19.86,
+    17.02,
+    1.06
+   ],
+   [
+    20.22,
+    21.61,
+    18.59,
+    1.06
+   ],
+   [
+    22.15,
+    23.15,
+    21.22,
+    1.06
+   ],
+   [
+    23.59,
+    25.33,
+    22.42,
+    1.06
+   ],
+   [
+    25.78,
+    27.08,
+    24.32,
+    1.06
+   ],
+   [
+    27.49,
+    28.92,
+    25.81,
+    1.06
+   ],
+   [
+    29.37,
+    31.39,
+    27.68,
+    1.06
+   ],
+   [
+    31.79,
+    32.49,
+    29.85,
+    1.06
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "tap_soft",
+    0.4,
+    0
+   ],
+   [
+    "tap_soft",
+    0.56,
+    1
+   ],
+   [
+    "tap_soft",
+    0.72,
+    2
+   ],
+   [
+    "tap_soft",
+    0.88,
+    3
+   ],
+   [
+    "tap_soft",
+    1.04,
+    4
+   ],
+   [
+    "tap_soft",
+    1.2,
+    0
+   ],
+   [
+    "tap_soft",
+    1.36,
+    1
+   ],
+   [
+    "tap_soft",
+    1.52,
+    2
+   ],
+   [
+    "tap_soft",
+    1.68,
+    3
+   ],
+   [
+    "click",
+    2.47
+   ],
+   [
+    "whoosh",
+    3.43,
+    0.1
+   ],
+   [
+    "tap",
+    4.08,
+    0
+   ],
+   [
+    "pop",
+    6.19
+   ],
+   [
+    "whoosh",
+    8.18,
+    0.1
+   ],
+   [
+    "tap",
+    11.66,
+    0
+   ],
+   [
+    "tap",
+    13.23,
+    2
+   ],
+   [
+    "tap",
+    15.19,
+    4
+   ],
+   [
+    "pop",
+    15.64
+   ],
+   [
+    "whoosh",
+    16.8,
+    0.1
+   ],
+   [
+    "click",
+    17.84
+   ],
+   [
+    "pop",
+    18.64
+   ],
+   [
+    "whoosh",
+    21.0,
+    0.1
+   ],
+   [
+    "tap",
+    21.6,
+    0
+   ],
+   [
+    "click",
+    22.67
+   ],
+   [
+    "tap",
+    23.07,
+    2
+   ],
+   [
+    "click",
+    23.67
+   ],
+   [
+    "tap",
+    25.26,
+    4
+   ],
+   [
+    "click",
+    26.61
+   ],
+   [
+    "whoosh",
+    27.46,
+    0.1
+   ],
+   [
+    "end",
+    27.71,
+    69
+   ],
+   [
+    "cta",
+    28.36
+   ]
+  ],
+  "musik": {
+   "grid": 3.53,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.53,
+     "groove"
+    ],
+    [
+     27.56,
+     "outro"
+    ]
+   ],
+   "pegel": 0.35
+  }
+ },
+ "carousel": {
+  "deck": {
+   "thema": "Wer ist der Stärkste?",
+   "schlagzeile": "Alle Einzel gewonnen. Trotzdem nicht Nummer 1.",
+   "rot": "nicht",
+   "teaser": "2. Bundesliga Nord: Wer steht vor ihm? Schätz, bevor du wischst."
+  },
+  "end": {
+   "frage": "Ist bei euch der Stärkste vorne?",
+   "rot": "Stärkste",
+   "schick das": "deiner Mannschaft"
+  },
+  "style": "panorama",
+  "source": "Stand 29.11.2026",
+  "slides": [
+   {
+    "type": "shot",
+    "kicker": "Die Antwort",
+    "title": "*Platz 2* für Mellerie",
+    "src": "screens/beste-platz2.png",
+    "maxH": 620,
+    "cap": "**Alle Einzel gewonnen**, aber Mateusz Danielak liegt nach ELO vorn. Wie kann das sein?"
+   },
+   {
+    "type": "shot",
+    "kicker": "Wie kommen wir darauf?",
+    "title": "Alles gewinnen heißt nicht *der Beste sein*",
+    "src": "screens/beste-duell.png",
+    "plain": true,
+    "maxH": 505,
+    "cap": "Mellerie hat mehr Siege, Danielak hatte die **stärkeren Gegner**. Und wer hat sich am meisten verbessert?"
+   },
+   {
+    "type": "shot",
+    "kicker": "Sortiert nach ELO +/−",
+    "title": "Der *Aufsteiger*",
+    "src": "screens/beste-aufsteiger.png",
+    "maxH": 620,
+    "cap": "**Maksymilian Danielak**, seit Saisonstart **+367 ELO**. Und in deiner Liga?"
+   },
+   {
+    "type": "selbst",
+    "kicker": "Und deine Liga?",
+    "title": "In *3 Schritten*",
+    "steps": [
+     {
+      "t": "Öffne auf **badminton-elo.de** deine **Liga**.",
+      "imgs": [
+       "screens/beste-schritt1.png"
+      ]
+     },
+     {
+      "t": "Tippe auf **Spieler**. Oben steht der Stärkste.",
+      "imgs": [
+       "screens/beste-schritt2.png"
+      ]
+     },
+     {
+      "t": "Schalte auf **Siege** um und vergleiche.",
+      "imgs": [
+       "screens/beste-schritt3.png"
+      ]
+     }
+    ],
+    "cap": "Steht oben immer noch *derselbe?*"
+   }
+  ]
+ }
+}

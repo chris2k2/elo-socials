@@ -1,0 +1,717 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.2,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-hook",
+    "dur": 3.53,
+    "titel": "Alle Einzel\n*gewonnen.*",
+    "size": 158,
+    "unter": "Und trotzdem nicht die Nummer 1.",
+    "n": "Spieler A",
+    "liga": "2. Bundesliga Nord · Einzel",
+    "siege": 9,
+    "puls": 0.25,
+    "takt": 0.16,
+    "kipp": 2.37
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-seite",
+    "dur": 4.13,
+    "titel": "Nur *Platz 2*",
+    "spieler": [
+     {
+      "n": "Spieler A",
+      "w": 9,
+      "l": 0,
+      "e": 3188,
+      "x": 161,
+      "rw": 0,
+      "re": 1,
+      "rx": 1
+     },
+     {
+      "n": "Spieler B",
+      "w": 4,
+      "l": 0,
+      "e": 3201,
+      "x": 122,
+      "rw": 7,
+      "re": 0,
+      "rx": 3
+     },
+     {
+      "n": "Spieler C",
+      "w": 5,
+      "l": 1,
+      "e": 2944,
+      "x": 367,
+      "rw": 3,
+      "re": 7,
+      "rx": 0
+     },
+     {
+      "n": "Spieler D",
+      "w": 7,
+      "l": 0,
+      "e": 3082,
+      "x": 46,
+      "rw": 1,
+      "re": 4,
+      "rx": 10
+     },
+     {
+      "n": "Spieler E",
+      "w": 6,
+      "l": 3,
+      "e": 2896,
+      "x": 54,
+      "rw": 2,
+      "re": 10,
+      "rx": 8
+     },
+     {
+      "n": "Spieler F",
+      "w": 5,
+      "l": 2,
+      "e": 3000,
+      "x": 54,
+      "rw": 4,
+      "re": 6,
+      "rx": 7
+     },
+     {
+      "n": "Spieler G",
+      "w": 5,
+      "l": 2,
+      "e": 2827,
+      "x": 35,
+      "rw": 5,
+      "re": 14,
+      "rx": 13
+     },
+     {
+      "n": "Spieler H",
+      "w": 5,
+      "l": 4,
+      "e": 2749,
+      "x": 89,
+      "rw": 6,
+      "re": 19,
+      "rx": 5
+     },
+     {
+      "n": "Spieler I",
+      "w": 3,
+      "l": 0,
+      "e": 3110,
+      "x": -16,
+      "rw": 13,
+      "re": 2,
+      "rx": 28
+     },
+     {
+      "n": "Spieler J",
+      "w": 3,
+      "l": 1,
+      "e": 3094,
+      "x": 39,
+      "rw": 14,
+      "re": 3,
+      "rx": 12
+     },
+     {
+      "n": "Spieler K",
+      "w": 4,
+      "l": 1,
+      "e": 3010,
+      "x": 47,
+      "rw": 9,
+      "re": 5,
+      "rx": 9
+     },
+     {
+      "n": "Spieler L",
+      "w": 4,
+      "l": 0,
+      "e": 2887,
+      "x": 129,
+      "rw": 8,
+      "re": 11,
+      "rx": 2
+     },
+     {
+      "n": "Spieler M",
+      "w": 1,
+      "l": 0,
+      "e": 2588,
+      "x": 99,
+      "rw": 24,
+      "re": 34,
+      "rx": 4
+     },
+     {
+      "n": "Spieler N",
+      "w": 4,
+      "l": 2,
+      "e": 2768,
+      "x": 69,
+      "rw": 11,
+      "re": 18,
+      "rx": 6
+     }
+    ],
+    "marken": [
+     [
+      0,
+      0.5,
+      2.18,
+      "w"
+     ],
+     [
+      1,
+      2.43,
+      99,
+      "e"
+     ]
+    ],
+    "fn": "Ohne Neueinsteiger · Stand 29.11.2026"
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-duell",
+    "dur": 8.93,
+    "titel": "Alles gewinnen heißt nicht *der Beste sein.*",
+    "size": 112,
+    "a": [
+     "Spieler",
+     "A"
+    ],
+    "b": [
+     "Spieler",
+     "B"
+    ],
+    "at": [
+     3.25,
+     5.01,
+     7.14
+    ],
+    "zeilen": [
+     {
+      "l": "Einzel-Bilanz",
+      "a": "9:0",
+      "b": "4:0",
+      "sieger": 0
+     },
+     {
+      "l": "Ø ELO der Gegner",
+      "a": "2.750",
+      "b": "2.881",
+      "sieger": 1
+     },
+     {
+      "l": "ELO",
+      "a": "3.188",
+      "b": "3.201",
+      "sieger": 1
+     }
+    ],
+    "fn": "Ohne Neueinsteiger · Stand 29.11.2026"
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-seite",
+    "dur": 4.2,
+    "titel": "Der *Aufsteiger*",
+    "size": 112,
+    "spieler": [
+     {
+      "n": "Spieler A",
+      "w": 9,
+      "l": 0,
+      "e": 3188,
+      "x": 161,
+      "rw": 0,
+      "re": 1,
+      "rx": 1
+     },
+     {
+      "n": "Spieler B",
+      "w": 4,
+      "l": 0,
+      "e": 3201,
+      "x": 122,
+      "rw": 7,
+      "re": 0,
+      "rx": 3
+     },
+     {
+      "n": "Spieler C",
+      "w": 5,
+      "l": 1,
+      "e": 2944,
+      "x": 367,
+      "rw": 3,
+      "re": 7,
+      "rx": 0
+     },
+     {
+      "n": "Spieler D",
+      "w": 7,
+      "l": 0,
+      "e": 3082,
+      "x": 46,
+      "rw": 1,
+      "re": 4,
+      "rx": 10
+     },
+     {
+      "n": "Spieler E",
+      "w": 6,
+      "l": 3,
+      "e": 2896,
+      "x": 54,
+      "rw": 2,
+      "re": 10,
+      "rx": 8
+     },
+     {
+      "n": "Spieler F",
+      "w": 5,
+      "l": 2,
+      "e": 3000,
+      "x": 54,
+      "rw": 4,
+      "re": 6,
+      "rx": 7
+     },
+     {
+      "n": "Spieler G",
+      "w": 5,
+      "l": 2,
+      "e": 2827,
+      "x": 35,
+      "rw": 5,
+      "re": 14,
+      "rx": 13
+     },
+     {
+      "n": "Spieler H",
+      "w": 5,
+      "l": 4,
+      "e": 2749,
+      "x": 89,
+      "rw": 6,
+      "re": 19,
+      "rx": 5
+     },
+     {
+      "n": "Spieler I",
+      "w": 3,
+      "l": 0,
+      "e": 3110,
+      "x": -16,
+      "rw": 13,
+      "re": 2,
+      "rx": 28
+     },
+     {
+      "n": "Spieler J",
+      "w": 3,
+      "l": 1,
+      "e": 3094,
+      "x": 39,
+      "rw": 14,
+      "re": 3,
+      "rx": 12
+     },
+     {
+      "n": "Spieler K",
+      "w": 4,
+      "l": 1,
+      "e": 3010,
+      "x": 47,
+      "rw": 9,
+      "re": 5,
+      "rx": 9
+     },
+     {
+      "n": "Spieler L",
+      "w": 4,
+      "l": 0,
+      "e": 2887,
+      "x": 129,
+      "rw": 8,
+      "re": 11,
+      "rx": 2
+     },
+     {
+      "n": "Spieler M",
+      "w": 1,
+      "l": 0,
+      "e": 2588,
+      "x": 99,
+      "rw": 24,
+      "re": 34,
+      "rx": 4
+     },
+     {
+      "n": "Spieler N",
+      "w": 4,
+      "l": 2,
+      "e": 2768,
+      "x": 69,
+      "rw": 11,
+      "re": 18,
+      "rx": 6
+     }
+    ],
+    "von": "e",
+    "nach": "x",
+    "tap": 0.94,
+    "marken": [
+     [
+      2,
+      1.74,
+      99,
+      "x"
+     ]
+    ],
+    "fn": "Ohne Neueinsteiger · Stand 29.11.2026"
+   },
+   {
+    "type": "custom",
+    "script": "custom/beste-der-liga.js",
+    "name": "beste-klick",
+    "dur": 6.46,
+    "titel": "Und in *deiner* Liga?",
+    "liga": "Deine Liga",
+    "schritte": [
+     "Liga öffnen",
+     "„Spieler“ antippen",
+     "Auf „Siege“ umschalten"
+    ],
+    "at": [
+     0.45,
+     1.92,
+     4.11
+    ],
+    "tap": [
+     1.57,
+     2.57,
+     5.51
+    ]
+   },
+   {
+    "type": "outro",
+    "headline": "Ist bei euch der *Stärkste* vorne?",
+    "lh": 1.0,
+    "size": 160,
+    "dur": 4.65
+   }
+  ],
+  "sprechtext": [
+   [
+    0.0,
+    "Alle Einzel gewonnen. Und trotzdem nicht die Nummer eins."
+   ],
+   [
+    3.65,
+    "Spieler A steht nur auf Platz zwei. Vor ihm: Spieler B."
+   ],
+   [
+    7.78,
+    "Denn wer alles gewinnt, ist nicht automatisch der Beste. Spieler A hat mehr Siege. Spieler B hatte stärkere Gegner. Und die höhere Elo."
+   ],
+   [
+    16.71,
+    "Und der Aufsteiger der Saison? Spieler C!"
+   ],
+   [
+    20.91,
+    "Und in deiner Liga? Öffne sie und tippe auf Spieler. Oben steht der Stärkste. Dann schalte auf Siege um."
+   ],
+   [
+    27.37,
+    "Und, ist bei euch der Stärkste vorne? Link in Bio."
+   ]
+  ],
+  "stimme": [
+   [
+    0.02,
+    1.25,
+    0.0,
+    1.06
+   ],
+   [
+    1.66,
+    3.53,
+    1.42,
+    1.06
+   ],
+   [
+    33.1,
+    35.33,
+    3.65,
+    1.06
+   ],
+   [
+    35.8,
+    37.17,
+    6.01,
+    1.06
+   ],
+   [
+    37.61,
+    40.65,
+    7.78,
+    1.06
+   ],
+   [
+    41.1,
+    42.69,
+    10.91,
+    1.06
+   ],
+   [
+    43.03,
+    45.01,
+    12.67,
+    1.06
+   ],
+   [
+    45.31,
+    46.63,
+    14.8,
+    1.06
+   ],
+   [
+    47.11,
+    48.5,
+    16.71,
+    1.06
+   ],
+   [
+    48.87,
+    49.69,
+    18.28,
+    1.06
+   ],
+   [
+    22.15,
+    23.15,
+    20.91,
+    1.06
+   ],
+   [
+    23.59,
+    25.33,
+    22.11,
+    1.06
+   ],
+   [
+    25.78,
+    27.08,
+    24.01,
+    1.06
+   ],
+   [
+    27.49,
+    28.92,
+    25.5,
+    1.06
+   ],
+   [
+    29.37,
+    31.39,
+    27.37,
+    1.06
+   ],
+   [
+    31.79,
+    32.49,
+    29.54,
+    1.06
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "tap_soft",
+    0.4,
+    0
+   ],
+   [
+    "tap_soft",
+    0.56,
+    1
+   ],
+   [
+    "tap_soft",
+    0.72,
+    2
+   ],
+   [
+    "tap_soft",
+    0.88,
+    3
+   ],
+   [
+    "tap_soft",
+    1.04,
+    4
+   ],
+   [
+    "tap_soft",
+    1.2,
+    0
+   ],
+   [
+    "tap_soft",
+    1.36,
+    1
+   ],
+   [
+    "tap_soft",
+    1.52,
+    2
+   ],
+   [
+    "tap_soft",
+    1.68,
+    3
+   ],
+   [
+    "click",
+    2.47
+   ],
+   [
+    "whoosh",
+    3.43,
+    0.1
+   ],
+   [
+    "tap",
+    4.08,
+    0
+   ],
+   [
+    "pop",
+    6.01
+   ],
+   [
+    "whoosh",
+    7.56,
+    0.1
+   ],
+   [
+    "tap",
+    11.01,
+    0
+   ],
+   [
+    "tap",
+    12.77,
+    2
+   ],
+   [
+    "tap",
+    14.9,
+    4
+   ],
+   [
+    "pop",
+    15.35
+   ],
+   [
+    "whoosh",
+    16.49,
+    0.1
+   ],
+   [
+    "click",
+    17.53
+   ],
+   [
+    "pop",
+    18.33
+   ],
+   [
+    "whoosh",
+    20.69,
+    0.1
+   ],
+   [
+    "tap",
+    21.29,
+    0
+   ],
+   [
+    "click",
+    22.36
+   ],
+   [
+    "tap",
+    22.76,
+    2
+   ],
+   [
+    "click",
+    23.36
+   ],
+   [
+    "tap",
+    24.95,
+    4
+   ],
+   [
+    "click",
+    26.3
+   ],
+   [
+    "whoosh",
+    27.15,
+    0.1
+   ],
+   [
+    "end",
+    27.4,
+    69
+   ],
+   [
+    "cta",
+    28.05
+   ]
+  ],
+  "musik": {
+   "grid": 3.53,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.53,
+     "groove"
+    ],
+    [
+     27.25,
+     "outro"
+    ]
+   ],
+   "pegel": 0.35
+  }
+ }
+}
