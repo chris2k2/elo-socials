@@ -340,5 +340,182 @@
    ],
    "pegel": 0.35
   }
+ },
+ "carousel": {
+  "deck": {
+   "thema": "Die Liga-Leiter",
+   "schlagzeile": "Wie hoch KANNST du spielen?",
+   "rot": "KANNST",
+   "teaser": "1.850 ELO, drei Bundesländer: Welche Liga passt? Schätz, bevor du wischst."
+  },
+  "end": {
+   "frage": "Und wie hoch kannst du spielen?",
+   "rot": "hoch",
+   "schick das": "deinem Mannschaftskollegen"
+  },
+  "style": "panorama",
+  "source": "Herreneinzel 2026/27 · Stand 20.12.2026",
+  "slides": [
+   {
+    "type": "tipps",
+    "kicker": "Die Antwort",
+    "title": "1.850 ELO, *drei Ligen*",
+    "rows": [
+     [
+      "Mittelfranken · Ø ELO der Liga",
+      "Bezirksoberliga",
+      "1.910",
+      "Ebene 6"
+     ],
+     [
+      "NRW · Ø ELO der Liga",
+      "Bezirksliga",
+      "1.909",
+      "Ebene 7"
+     ],
+     [
+      "Berlin-Brandenburg · Ø ELO der Liga",
+      "Bezirksklasse",
+      "1.824",
+      "Ebene 7"
+     ]
+    ],
+    "cap": "Gleiches ELO, *anderer Name.*"
+   },
+   {
+    "type": "selbst",
+    "kicker": "Und deine Liga?",
+    "title": "In *3 Schritten*",
+    "steps": [
+     {
+      "t": "Such deinen Namen auf **badminton-elo.de** und merk dir dein **Einzel-ELO**.",
+      "imgs": [
+       "screens/selbst-suche.png",
+       "screens/selbst-einzel.png"
+      ]
+     },
+     {
+      "t": "Öffne dort eine **Liga** und schau, wie stark sie ist.",
+      "imgs": [
+       "screens/selbst-liga.png",
+       "screens/selbst-liga-elo.png"
+      ]
+     },
+     {
+      "t": "Je näher am Schnitt, desto besser **passt die Liga** zu dir."
+     }
+    ],
+    "cap": "Bayern, NRW oder Berlin-Brandenburg? Einfach *weiterwischen.*"
+   },
+   {
+    "type": "ligen",
+    "kicker": "Die Leiter in Bayern",
+    "title": "1.850 heißt hier *Bezirksoberliga*",
+    "du": "1.850",
+    "rows": [
+     [
+      "Oberliga",
+      "2.245"
+     ],
+     [
+      "Bayernliga",
+      "2.066"
+     ],
+     [
+      "Bezirksoberliga",
+      "1.834",
+      true
+     ],
+     [
+      "Bezirksliga",
+      "1.644"
+     ],
+     [
+      "Bezirksklasse A",
+      "1.507"
+     ],
+     [
+      "Bezirksklasse B",
+      "1.338"
+     ]
+    ],
+    "cap": "Schnitt über alle Bezirke. Die Bezirksoberliga reicht von **1.607** (Oberfranken) bis **2.024** (Oberbayern). Und in NRW?",
+    "rowH": 74
+   },
+   {
+    "type": "ligen",
+    "kicker": "Die Leiter in NRW",
+    "title": "1.850 heißt hier *Bezirksliga*",
+    "du": "1.850",
+    "rowH": 68,
+    "rows": [
+     [
+      "Oberliga",
+      "2.414"
+     ],
+     [
+      "Verbandsliga",
+      "2.301"
+     ],
+     [
+      "Landesliga",
+      "2.103"
+     ],
+     [
+      "Bezirksliga",
+      "1.909",
+      true
+     ],
+     [
+      "Bezirksklasse",
+      "1.707"
+     ],
+     [
+      "Kreisliga",
+      "1.493"
+     ],
+     [
+      "Kreisklasse",
+      "1.365"
+     ]
+    ],
+    "cap": "Eine Ebene tiefer als in Bayern. Und in Berlin-Brandenburg?"
+   },
+   {
+    "type": "ligen",
+    "kicker": "Die Leiter in Berlin-Brandenburg",
+    "title": "1.850 heißt hier *Bezirksklasse*",
+    "du": "1.850",
+    "rowH": 72,
+    "rows": [
+     [
+      "Berlin-Brandenburg-Liga",
+      "2.169"
+     ],
+     [
+      "Landesliga",
+      "1.993"
+     ],
+     [
+      "Bezirksklasse",
+      "1.824",
+      true
+     ],
+     [
+      "A-Klasse",
+      "1.714"
+     ],
+     [
+      "B-Klasse",
+      "1.576"
+     ],
+     [
+      "C-Klasse",
+      "1.581"
+     ]
+    ],
+    "cap": "D- bis G-Klasse: **1.504** bis **1.313**. Über allen Ländern: Regionalliga **2.529**, 2. Bundesliga **2.744**, 1. Bundesliga **2.919**."
+   }
+  ]
  }
 }
