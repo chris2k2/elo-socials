@@ -122,6 +122,8 @@ Folientypen im Karussell (4–7 Folien, eine Aussage pro Folie):
 | `list` | `kicker`, `title`, `boards:[{label, rows:[[Name, Wert]]}]` (max. 2 Boards à 5) | Ranglisten im ELO-Stil |
 | `clubcard` | `kicker`, `title`, `rows:[{label,value,rank,note}]`, `big` | Vereins-ELO-Kasten wie auf der Website, Anmerkungen daneben |
 | `ladder` | `kicker`, `title`, `rows:[["10 %", "2030", hervorheben]]`, `cap` | Leiter „Ab dieser ELO gehörst du zu den Top x %“ (Balken proportional zum Wert) |
+| `balken` | `kicker`, `title`, `e`, `r` (Prozent), `d` (Elo ±), `erg`, `call`, `next` | Erwartung, Ergebnis und Elo als Balken wie im Reel 2026-12-19-dreisatz |
+| `spielkarte` | `kicker`, `title`, `meta`, `delta`, `a`, `ra`, `sa`, `b`, `rb`, `sb`, `text`, `next` | Echtes Spielergebnis wie auf der Website |
 | `cta` | – | Endfolie, wird aus den Feldern gebaut (nicht in die Spec schreiben) |
 
 Reel-Szenentypen (Dauer `dur` in Sekunden ist optional, sonst automatisch):

@@ -7,29 +7,79 @@
    "teaser": "Ab welcher Siegchance kostet dich ein Dreisatzsieg Punkte? Schätz, bevor du wischst."
   },
   "end": {
-   "frage": "Wo stehst du gegen deinen Gegner?",
-   "rot": "du",
+   "frage": "Musst du glatt gewinnen?",
+   "rot": "glatt",
    "schick das": "deinem Doppelpartner"
   },
   "style": "panorama",
-  "source": "Stand 22.11.2026 · Gegner anonymisiert",
+  "source": "Stand 22.11.2026",
   "slides": [
    {
     "type": "stat",
     "kicker": "Die Antwort",
     "value": "75 %",
     "unit": "ab dieser *Siegchance*",
-    "label": "Liegt deine Siegchance laut Elo darüber, kostet dich ein Sieg in drei Sätzen Punkte."
+    "label": "Liegt deine Siegchance laut Elo darüber, kostet dich ein Sieg in drei Sätzen Punkte. **Warum?**"
    },
    {
-    "type": "points",
+    "type": "balken",
     "kicker": "Wie kommen wir darauf?",
-    "title": "Elo zählt *Sätze* mit",
-    "points": [
-     "Sieg in 2 Sätzen = 100 %",
-     "Sieg in 3 Sätzen = 75 %",
-     "Niederlage in 3 Sätzen = 25 %"
-    ]
+    "title": "Glatter Sieg: *Plus*",
+    "e": 80,
+    "r": 100,
+    "d": 19,
+    "erg": "Sieg 2:0",
+    "call": "20 % über Erwartung",
+    "next": "Du bist Favorit und gewinnst glatt: mehr als erwartet. **Und in drei Sätzen?**",
+    "src_note": "Beispielrechnung"
+   },
+   {
+    "type": "balken",
+    "kicker": "Du bist Favorit",
+    "title": "Dreisatzsieg: *Minus*",
+    "e": 80,
+    "r": 75,
+    "d": -5,
+    "erg": "Sieg 2:1",
+    "call": "5 % unter Erwartung",
+    "next": "Ein Sieg in drei Sätzen zählt nur 75 %. **Kommt das wirklich vor?**",
+    "src_note": "Beispielrechnung"
+   },
+   {
+    "type": "spielkarte",
+    "kicker": "Ein echtes Spiel",
+    "title": "Gewonnen, *2 Elo weg*",
+    "meta": "MS · 22.11.26",
+    "delta": "−2",
+    "a": "C. Weyermann",
+    "ra": 2040,
+    "b": "A. Nonym",
+    "rb": 1761,
+    "sa": [
+     18,
+     21,
+     21
+    ],
+    "sb": [
+     21,
+     4,
+     16
+    ],
+    "text": "279 Elo Vorsprung, also klarer Favorit. Der verlorene erste Satz hat gereicht.",
+    "next": "Und was bekommt der Gegner?",
+    "src_note": "Stand 22.11.2026 · Gegner anonymisiert"
+   },
+   {
+    "type": "balken",
+    "kicker": "Du bist Außenseiter",
+    "title": "Niederlage mit *Plus*",
+    "e": 15,
+    "r": 25,
+    "d": 10,
+    "erg": "Niederlage 1:2",
+    "call": "10 % über Erwartung",
+    "next": "Gut gekämpft! **Was dich erwartet, zeigt dir vorher der Spielervergleich.**",
+    "src_note": "Beispielrechnung"
    }
   ]
  },
