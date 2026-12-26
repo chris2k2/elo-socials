@@ -1,0 +1,564 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/festungsliste.js",
+    "name": "festungsliste",
+    "headline": "Jeder nennt seine Halle eine *Festung.*",
+    "sub": "Nur *2 von 54* haben recht.",
+    "foot": "54 Vereine aus 1. BL, 2. BL und Regionalliga · Heimspiele seit 01.09.2026",
+    "clubs": [
+     [
+      "BC PreussenPark",
+      "festung"
+     ],
+     [
+      "SG Rheinhessen",
+      "festung"
+     ],
+     [
+      "TuS Geretsried",
+      "burg"
+     ],
+     [
+      "BV RW Wesel",
+      "burg"
+     ],
+     [
+      "TuS Schwanheim",
+      "burg"
+     ],
+     [
+      "1. BC Beuel",
+      "burg"
+     ],
+     [
+      "TV Hofheim",
+      "burg"
+     ],
+     [
+      "SV Fun-Ball Dortelweil",
+      "burg"
+     ],
+     [
+      "TSV Neuhausen-Nymphenburg",
+      "burg"
+     ],
+     [
+      "1. CfB Köln",
+      "haus"
+     ],
+     [
+      "TSV Niederwürschnitz",
+      "haus"
+     ],
+     [
+      "PSV Saar",
+      "haus"
+     ],
+     [
+      "SC Union Lüdinghausen",
+      "haus"
+     ],
+     [
+      "TuS Metzingen",
+      "haus"
+     ],
+     [
+      "SV Berliner Brauereien",
+      "haus"
+     ],
+     [
+      "BV Gifhorn",
+      "haus"
+     ],
+     [
+      "1. BC Recklinghausen",
+      "haus"
+     ],
+     [
+      "TSV Freystadt",
+      "haus"
+     ],
+     [
+      "1. BC Saarbrücken-Bischmisheim",
+      "haus"
+     ],
+     [
+      "HSG DHfK Leipzig",
+      "haus"
+     ],
+     [
+      "TV Mainz-Zahlbach",
+      "haus"
+     ],
+     [
+      "TSV Haunstetten",
+      "haus"
+     ],
+     [
+      "Gladbecker FC",
+      "haus"
+     ],
+     [
+      "SG Schorndorf",
+      "haus"
+     ],
+     [
+      "SSV WBG Bochum",
+      "haus"
+     ],
+     [
+      "BC Hohenlimburg",
+      "haus"
+     ],
+     [
+      "VfB GW Mülheim",
+      "haus"
+     ],
+     [
+      "TV Dillingen",
+      "haus"
+     ],
+     [
+      "BC Offenburg",
+      "haus"
+     ],
+     [
+      "Horner TV",
+      "haus"
+     ],
+     [
+      "Spvgg Sterkrade-Nord",
+      "haus"
+     ],
+     [
+      "SV Fortuna Regensburg",
+      "haus"
+     ],
+     [
+      "Blau-Weiss Wittorf-NMS",
+      "haus"
+     ],
+     [
+      "TV Witzhelden",
+      "haus"
+     ],
+     [
+      "TSV Tempelhof-Mariendorf",
+      "haus"
+     ],
+     [
+      "TV Refrath",
+      "haus"
+     ],
+     [
+      "BSV Eggenstein-Leopoldshafen",
+      "haus"
+     ],
+     [
+      "SV GutsMuths Jena",
+      "haus"
+     ],
+     [
+      "TSV Trittau",
+      "haus"
+     ],
+     [
+      "OSC München",
+      "haus"
+     ],
+     [
+      "SV Lohhof",
+      "haus"
+     ],
+     [
+      "SG Hammer/Molfsee",
+      "haus"
+     ],
+     [
+      "SG VfB/SC Peine",
+      "haus"
+     ],
+     [
+      "1. BV Mülheim",
+      "haus"
+     ],
+     [
+      "TV Marktheidenfeld",
+      "haus"
+     ],
+     [
+      "STC Blau-Weiss Solingen",
+      "haus"
+     ],
+     [
+      "SpVgg Mössingen",
+      "hütte"
+     ],
+     [
+      "1. BV Maintal",
+      "hütte"
+     ],
+     [
+      "TSV Neubiberg-Ottobrunn",
+      "hütte"
+     ],
+     [
+      "ESV Flügelrad Nürnberg",
+      "hütte"
+     ],
+     [
+      "BC Remagen",
+      "hütte"
+     ],
+     [
+      "1. BC Wipperfeld",
+      "hütte"
+     ],
+     [
+      "TB Andernach",
+      "hütte"
+     ],
+     [
+      "TSV Diedorf",
+      "zelt"
+     ]
+    ],
+    "dur": 6.0,
+    "headSize": 88,
+    "subSize": 66,
+    "subAt": 3.6,
+    "pulseAt": 3.7,
+    "elimFrom": 1.0,
+    "elimStep": 0.65,
+    "spread": 0.4
+   },
+   {
+    "type": "custom",
+    "script": "custom/heim-erklaerung.js",
+    "name": "heim-erklaerung",
+    "title": "Alle Heimspiele *dieser Saison*",
+    "sub": "54 Vereine von der 1. Bundesliga bis zur Regionalliga",
+    "rows": [
+     {
+      "t": "So oft gewonnen",
+      "d": "Siege in der eigenen Halle"
+     },
+     {
+      "sign": "−",
+      "t": "So oft erwartet",
+      "d": "nach den ELO-Werten der Spieler:innen, Heimvorteil schon eingerechnet"
+     },
+     {
+      "sign": "=",
+      "t": "Heimstärke",
+      "hl": true
+     }
+    ],
+    "at": [
+     5.5,
+     7.3,
+     10.85
+    ],
+    "dur": 14.0
+   },
+   {
+    "type": "custom",
+    "script": "custom/heimbalken.js",
+    "name": "heimbalken",
+    "title": "SG Rheinhessen holt *mehr als erwartet*",
+    "won": 79,
+    "exp": 66,
+    "doubt": " ",
+    "wonLabel": "Von 101 Heimspielen gewonnen",
+    "expLabel": "Erwartet",
+    "badge": "eine *Festung*",
+    "fillAt": 0.3,
+    "doubtAt": 99,
+    "expAt": 3.15,
+    "gapAt": 5.1,
+    "badgeAt": 6.3,
+    "dur": 7.8
+   },
+   {
+    "type": "custom",
+    "script": "custom/stufen.js",
+    "name": "stufen",
+    "title": "Ist *+13* viel?",
+    "dur": 5.0,
+    "at": 0.5,
+    "step": 0.3,
+    "rows": [
+     {
+      "name": "Festung",
+      "range": "ab +12",
+      "share": 2,
+      "hl": true,
+      "val": "2"
+     },
+     {
+      "name": "Burg",
+      "range": "+6 bis +12",
+      "share": 7,
+      "val": "7"
+     },
+     {
+      "name": "Haus",
+      "range": "±6",
+      "share": 37,
+      "val": "37"
+     },
+     {
+      "name": "Hütte",
+      "range": "−12 bis −6",
+      "share": 7,
+      "val": "7"
+     },
+     {
+      "name": "Zelt",
+      "range": "unter −12",
+      "share": 1,
+      "val": "1"
+     }
+    ],
+    "cap": "Abstand = gewonnen minus erwartet, in Prozentpunkten.",
+    "rangeLabel": "Abstand"
+   },
+   {
+    "type": "outro",
+    "headline": "Wie stark ist dein Verein *daheim*?",
+    "path": "Vereinsseite → *Statistik*",
+    "pathAt": 0.3,
+    "dur": 3.5
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Jeder nennt seine Halle eine Festung."
+   ],
+   [
+    3.45,
+    "Nur zwei von vierundfünfzig haben recht."
+   ],
+   [
+    6.2,
+    "Berechnet aus allen Heimspielen, von der Bundesliga bis zur Regionalliga."
+   ],
+   [
+    10.4,
+    "Die Frage: Gewinnt ein Verein daheim öfter, als nach den Elo-Werten der Spielerinnen und Spieler erwartet?"
+   ],
+   [
+    16.85,
+    "Der Abstand ist die Heimstärke."
+   ],
+   [
+    20.2,
+    "Die SG Rheinhessen gewinnt neunundsiebzig Prozent."
+   ],
+   [
+    23.15,
+    "Erwartet waren sechsundsechzig."
+   ],
+   [
+    25.1,
+    "Dreizehn mehr. Das ist eine Festung."
+   ],
+   [
+    28.0,
+    "Die meisten anderen? Ein ganz normales Haus."
+   ],
+   [
+    33.0,
+    "Wie stark ist dein Verein daheim? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0.0,
+    0.15
+   ],
+   [
+    "tap",
+    1.0,
+    0
+   ],
+   [
+    "tap",
+    1.65,
+    1
+   ],
+   [
+    "tap",
+    2.3,
+    2
+   ],
+   [
+    "tap",
+    2.95,
+    3
+   ],
+   [
+    "tap_soft",
+    3.6,
+    2
+   ],
+   [
+    "pop",
+    3.7
+   ],
+   [
+    "whoosh",
+    5.87,
+    0.1
+   ],
+   [
+    "tap",
+    11.5,
+    0
+   ],
+   [
+    "tap",
+    13.3,
+    1
+   ],
+   [
+    "pop",
+    16.85
+   ],
+   [
+    "whoosh",
+    19.87,
+    0.1
+   ],
+   [
+    "ticks",
+    20.3,
+    21.3
+   ],
+   [
+    "ticks",
+    23.25,
+    24.25
+   ],
+   [
+    "pop",
+    25.1
+   ],
+   [
+    "tap",
+    26.3,
+    2
+   ],
+   [
+    "whoosh",
+    27.67,
+    0.1
+   ],
+   [
+    "tap",
+    28.43,
+    0
+   ],
+   [
+    "tap",
+    28.73,
+    1
+   ],
+   [
+    "tap",
+    29.03,
+    2
+   ],
+   [
+    "tap",
+    29.33,
+    3
+   ],
+   [
+    "tap",
+    29.63,
+    0
+   ],
+   [
+    "whoosh",
+    32.67,
+    0.1
+   ],
+   [
+    "end",
+    33.63,
+    69
+   ],
+   [
+    "cta",
+    33.93
+   ]
+  ],
+  "stimme": [
+   [
+    0,
+    2.04,
+    0.1
+   ],
+   [
+    2.46,
+    4.87,
+    3.45
+   ],
+   [
+    5.33,
+    9.59,
+    6.2,
+    1.06
+   ],
+   [
+    30.72,
+    37.31,
+    10.4,
+    1.06
+   ],
+   [
+    37.85,
+    39.75,
+    16.85,
+    1.06
+   ],
+   [
+    16.09,
+    19.04,
+    20.2,
+    1.06
+   ],
+   [
+    19.45,
+    21.29,
+    23.15,
+    1.06
+   ],
+   [
+    21.66,
+    24.28,
+    25.1,
+    1.06
+   ],
+   [
+    24.75,
+    27.29,
+    28.0,
+    1.06
+   ],
+   [
+    27.84,
+    30.46,
+    33.0
+   ]
+  ]
+ }
+}

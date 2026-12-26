@@ -118,3 +118,4 @@
 2026-12-25 | Kit | Story-Vorlage „New reel dropped“ (Entwurf A „Dropshot“): _kit/story.html + _kit/story.py, Pflicht für jedes Reel, Story 1 h nach dem Reel | 
 2026-12-25 | 2026-12-19-dreisatz-carousel | Karussell 7 Folien nach den Reel-Szenen (Antwort 75 %, Balken Sieg 2:0 / Sieg 2:1, echtes Spiel, Balken Niederlage 1:2); neue Folientypen balken und spielkarte | 
 2026-12-25 | 2026-12-19-dreisatz-carousel | geplant für 14.01.2027 16:00 | Instagram POST, Facebook POST
+| 2026-12-26 | 2026-12-26-festung-trial | Test-Reel zu 2026-12-08-festung: gleicher Hook, neue Erklär-Szene (heim-erklaerung.js), Stufen als Anzahl der 54 Vereine, keine Eyebrows | 36,3 s, ElevenLabs, Zahlen Stand 14.12.2026, geplant 26.12.2026 23:35 über AWS (elo-social-poster) | IG Trial |

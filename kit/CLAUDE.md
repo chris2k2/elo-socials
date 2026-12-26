@@ -31,6 +31,7 @@ insta/
 5. Jedes Reel wird **immer vertont** (Soundeffekte, keine Musik – Musik legt Chris in Instagram selbst drunter): `_kit/sfx/vertonen.py`, siehe „Ablauf im Chat“ Schritt 7. Ein Reel ohne Ton gilt als nicht fertig.
    Jedes Reel hat oben eine Fortschrittsanzeige. Länge 15–35 s, ein Gedanke pro Szene. Die Abschluss-Szene endet **immer** mit dem Button „Findet es heraus – Link in Bio →“ (Standard in `outro`, auch in Sonder-Animationen).
 6. Kennzahlen nur, wenn sie geprüft sind: Zahl + Einheit + ein Satz, was sie bedeutet. Gibt es keine klare Zahl, keine Kennzahl-Folie.
+7. Keine Eyebrows (Chris, 26.12.2026): nie eine kleine Zeile über der Überschrift. `kicker` in der Spec immer weglassen, auch wenn die Tabellen unten das Feld nennen. Wichtige Infos in die Überschrift oder an die Zahl.
 
 ## Social-Media-Strategie: Deck- und Endfolie
 

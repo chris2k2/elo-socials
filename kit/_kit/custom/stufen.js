@@ -15,7 +15,7 @@ window.ELO_CUSTOM = window.ELO_CUSTOM || {};
       ${s.title ? `<div class="bc h2 it" data-at="0.2" style="margin:12px 0 44px">${ELO.md(s.title)}</div>` : ''}
       <div class="it" data-at="0.3" style="border-top:4px solid ${NAVY};width:888px;box-sizing:border-box">
         <div style="display:grid;grid-template-columns:76px minmax(0,1fr) 196px 150px 96px;gap:16px;align-items:center;padding:18px 16px;font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:26px;letter-spacing:.06em;text-transform:uppercase;color:#707080;border-bottom:2px solid #E3E3EA">
-          <span></span><span>Stufe</span><span>Punkte</span><span>Vereine</span><span></span>
+          <span></span><span>Stufe</span><span>${s.rangeLabel || 'Punkte'}</span><span>Vereine</span><span></span>
         </div>
         ${rows.map(r => { const c = r.hl ? RED : NAVY; return `
         <div class="st-r" style="display:grid;grid-template-columns:76px minmax(0,1fr) 196px 150px 96px;gap:16px;align-items:center;padding:20px 16px;border-bottom:2px solid #E3E3EA;${r.hl ? 'background:#FCE8E8;' : ''}opacity:0">
