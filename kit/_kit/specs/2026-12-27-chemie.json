@@ -1,4 +1,122 @@
 {
+ "carousel": {
+  "deck": {
+   "thema": "Neu berechnet",
+   "schlagzeile": "Alle gleich stark.\nWer gewinnt?",
+   "rot": "gewinnt",
+   "teaser": "Ein Paar spielt immer zusammen, das andere zum ersten Mal.",
+   "bild": "feld-frage"
+  },
+  "end": {
+   "frage": "Mit wem läuft’s bei dir?",
+   "rot": "dir",
+   "schick das": "deinem Doppelpartner"
+  },
+  "style": "panorama",
+  "source": "Stand 22.12.2026",
+  "scripts": [
+   "custom/chemie.js",
+   "custom/chemie-folien.js"
+  ],
+  "slides": [
+   {
+    "type": "custom",
+    "name": "feld-antwort",
+    "title": "Das *eingespielte* Paar.",
+    "next": "6 von 10 Spielen. *Wirklich?*",
+    "titleSize": 84
+   },
+   {
+    "type": "custom",
+    "name": "herleitung",
+    "title": "Wie kommen wir *darauf?*",
+    "rows": [
+     [
+      "5.007",
+      "Spiele seit August 2023: neues Paar gegen eingespieltes Paar"
+     ],
+     [
+      "50",
+      "ELO-Punkte Abstand, höchstens. Also fast *gleich stark*"
+     ],
+     [
+      "10+",
+      "gemeinsame Spiele hat das eingespielte Paar"
+     ]
+    ],
+    "next": "Und in einem *echten* Spiel?"
+   },
+   {
+    "type": "custom",
+    "name": "bundesliga",
+    "title": "Warum dieses HD1\n*keine* Überraschung war",
+    "text": "Refrath schlägt Mülheim 6:1. Nur das 1. Herrendoppel geht 0:3 verloren.",
+    "games": [
+     "0 Spiele zusammen",
+     "25 Spiele zusammen"
+    ],
+    "labels": [
+     "Siegchance nach Spielstärke",
+     "Mit *gemeinsamen Spielen*"
+    ],
+    "from": 51,
+    "to": 38,
+    "next": "Wann ist man denn *eingespielt?*",
+    "src_note": "1. Bundesliga, 29.11.2025, mit Heimvorteil",
+    "titleSize": 78
+   },
+   {
+    "type": "custom",
+    "name": "kurve",
+    "title": "Wann holst du mit *Leon* auf?",
+    "points": [
+     [
+      "0",
+      39,
+      1
+     ],
+     [
+      "1",
+      41
+     ],
+     [
+      "2",
+      42
+     ],
+     [
+      "3–4",
+      45,
+      1
+     ],
+     [
+      "5–6",
+      45
+     ],
+     [
+      "7–9",
+      46
+     ],
+     [
+      "10–14",
+      48
+     ],
+     [
+      "15+",
+      51,
+      1
+     ]
+    ],
+    "next": "Nach etwa 15 Spielen seid ihr *gleichauf.*",
+    "src_note": "Siegquote gegen eingespielte Paare"
+   },
+   {
+    "type": "custom",
+    "name": "paarungen",
+    "title": "Wie schaut’s bei *euch* aus?",
+    "src_note": "Beispielverein, Namen anonymisiert"
+   }
+  ]
+ },
  "reel": {
   "theme": "hell",
   "progress": true,

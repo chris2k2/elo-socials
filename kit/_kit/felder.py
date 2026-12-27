@@ -87,6 +87,7 @@ def check(D, E, n_folien=None, ausnahmen=()):
     if n_folien is not None and not 2 <= n_folien <= 5: errors.append(f"Folien: {n_folien} statt 2–5")
     if thema and thema not in THEMEN: notes.append(f"Thema „{thema}“ steht nicht in der Empfehlungsliste")
     cover = {"type": "cover", "thema": thema, "headline": accent(head, D.get("rot"), "Deckfolie", errors), "teaser": teaser}
+    if D.get("bild"): cover["bild"] = D["bild"]   # visueller Hook: Folien-Baustein aus carousel.scripts unter dem Teaser
     if reelhook: cover = {"type": "cover", "reelhook": True, "delta": D.get("zahl", ""), "headline": cover["headline"]}
     s = send.rstrip(". ")
     pre, _, last = s.rpartition(" ")   # letztes Wort fett

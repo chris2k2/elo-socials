@@ -40,6 +40,10 @@ html,body{height:1350px}
 .thema{align-self:flex-start;display:inline-block;padding:18px 34px;border-radius:999px;background:var(--accent);color:#fff;font-family:var(--display);font-weight:700;font-size:44px;letter-spacing:.06em;text-transform:uppercase;line-height:1}
 .slide.dark .thema{background:#E0466F}
 .t-cover .h{margin-top:44px}
+/* Deckfolie mit visuellem Hook: Text kompakter, Grafik darunter */
+.t-cover.mit-bild .body{padding-bottom:92px}
+.t-cover.mit-bild .h{margin-top:30px;white-space:nowrap}
+.t-cover.mit-bild .lede{margin-top:22px;font-size:31px;white-space:nowrap;max-width:none}
 .duel{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .duel>div{padding:44px 40px 40px;border-radius:16px;background:var(--card)}
 .duel>div:first-child{background:var(--tint)}
@@ -116,6 +120,8 @@ html,body{height:1350px}
   const strip = document.getElementById('strip'), deco = document.getElementById('deco');
   strip.style.width = (n*1080)+'px'; document.body.style.width = (n*1080)+'px'; document.documentElement.style.width = (n*1080)+'px';
   const ARROW = '<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>';
+  // Eigene Bausteine: carousel.scripts laden, registrieren sich in window.ELO_FOLIEN[name](slide) -> HTML
+  for (const src of C.scripts || []) await new Promise((ok, no) => { const e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = () => no(new Error(src)); document.head.appendChild(e); });
   const md = s => ELO.md(s||''), esc = s => ELO.esc(s||'');
   S.forEach((s,i) => {
     const el = document.createElement('div'); el.className = 'slide t-' + s.type;
@@ -125,7 +131,9 @@ html,body{height:1350px}
     let body = '';
     // Deckfolie: Thema-Label (worum geht es, z. B. "Neu auf der Vereinsseite!"), Hook als Schlagzeile, kurzer Teaser
     if (s.type === 'cover' && s.reelhook) body = `<div style="text-align:center;padding-top:300px"><div style="font-family:var(--body);font-weight:700;font-size:170px;line-height:1;color:var(--accent);white-space:nowrap">${esc(s.delta)}</div><h1 class="bc" style="margin:36px 0 0;font-size:92px;line-height:1;text-transform:uppercase">${md(s.headline)}</h1></div>`;
-    else if (s.type === 'cover') body = `${s.thema?`<div class="thema">${esc(s.thema)}</div>`:''}${s.kicker?`<div class="kicker" style="margin-top:28px">${esc(s.kicker)}</div>`:''}<h1 class="bc h">${md(s.headline)}</h1>${s.teaser?`<p class="lede">${md(s.teaser)}</p>`:''}`;
+    else if (s.type === 'cover') body = `${s.thema?`<div class="thema">${esc(s.thema)}</div>`:''}${s.kicker?`<div class="kicker" style="margin-top:28px">${esc(s.kicker)}</div>`:''}<h1 class="bc h">${md(s.headline)}</h1>${s.teaser?`<p class="lede">${md(s.teaser)}</p>`:''}${s.bild?ELO_FOLIEN[s.bild](s):''}`;
+    if (s.bild) el.classList.add('mit-bild');
+    if (s.type === 'custom') body = ELO_FOLIEN[s.name](s);
     if (s.type === 'versus') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:24px;margin-top:28px"><div class="bc" style="font-size:64px;line-height:.95">${md(s.a)}</div><div class="bc acc" style="font-size:48px;padding-bottom:4px">vs.</div><div class="bc" style="font-size:64px;line-height:.95;text-align:right">${md(s.b)}</div></div><div style="display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;margin-top:28px"><div class="num" style="font-size:190px">${esc(s.va)}</div><div class="bc" style="font-size:120px;color:var(--muted-light)">:</div><div class="num" style="font-size:190px;color:var(--fg);text-align:right">${esc(s.vb)}</div></div>${s.line?`<div class="unit" style="margin-top:36px">${md(s.line)}</div>`:''}${s.label?`<div class="nlabel">${md(s.label)}</div>`:''}${s.disc?`<div style="display:grid;grid-template-columns:repeat(${s.disc.length},1fr);gap:10px;margin-top:32px">${s.disc.map(d=>`<div style="padding:18px 6px;border-radius:14px;background:var(--card);text-align:center"><div class="bc" style="font-size:24px;letter-spacing:.12em;color:var(--muted-light)">${esc(d[0])}</div><div class="bc" style="font-size:38px;margin-top:8px">${esc(d[1])}</div><div style="font-size:23px;margin-top:4px;font-weight:600;color:${String(d[2]).trim().startsWith('+')?'var(--win)':'var(--accent)'}">${esc(d[2])}</div></div>`).join('')}</div>`:''}`;
     if (s.type === 'duel') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m"${s.titleSize?` data-max="${s.titleSize}"`:''}>${md(s.title)}</h2>${s.sub?`<div class="bc" style="margin-top:34px;font-size:58px;line-height:1.05;text-transform:uppercase">${md(s.sub)}</div>`:''}<div class="duel">${(s.values||[]).map((x,i)=>`<div${s.hl!=null?` style="background:${i===s.hl?'var(--tint)':'var(--card)'}"`:''}><div class="v" style="font-size:${String(x.value).length>6?96:String(x.value).length>4?118:150}px${s.hl!=null?`;color:${i===s.hl?'var(--accent)':'var(--fg)'}`:''}">${esc(x.value)}</div><div class="l">${md(x.label)}</div></div>`).join('')}</div>${s.note?`<div class="dnote">${md(s.note)}</div>`:''}${s.big?`<div class="bc" style="margin-top:40px;padding-top:28px;border-top:3px solid var(--line);font-size:${s.bigSize||64}px;text-transform:uppercase;line-height:1">${md(s.big)}</div>`:''}`;
     if (s.type === 'list') body = `${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}<h2 class="bc h m">${md(s.title)}</h2><div class="boards">${(s.boards||[]).map(b=>`<div class="board"><div class="bl">${esc(b.label)}</div>${b.rows.map((r,k)=>`<div class="r"><span class="p">${k+1}</span><span class="n">${esc(r[0])}</span><span class="e">${esc(r[1])}</span></div>`).join('')}</div>`).join('')}</div>${s.cap?`<div class="cap">${md(s.cap)}</div>`:''}`;

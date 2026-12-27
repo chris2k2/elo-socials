@@ -23,6 +23,8 @@ window.ELO_CUSTOM = window.ELO_CUSTOM || {};
   const bubble = (x, w, tail, txt, cls) => `<g class="${cls}" style="transform-origin:${tail}px 214px"><path d="M${tail - 20} 158L${tail} 212L${tail + 26} 158Z" fill="#fff" stroke="${NAVY}" stroke-width="6" stroke-linejoin="round"/><rect x="${x}" y="8" width="${w}" height="152" rx="34" fill="#fff" stroke="${NAVY}" stroke-width="6"/><path d="M${tail - 16} 154h38v8h-38z" fill="#fff"/>
     ${txt.map((l, i) => `<text x="${x + w / 2}" y="${txt.length > 1 ? 72 + i * 58 : 102}" text-anchor="middle" font-family="Barlow Semi Condensed" font-weight="700" font-size="54" fill="${NAVY}">${l}</text>`).join('')}</g>`;
 
+  window.ELO_CHEMIE = {fig, bubble};   // auch fuer die Karussell-Folien (chemie-folien.js)
+
   ELO_CUSTOM['feld'] = function (s) {
     const F = 590, r = s.resultAt, hs = s.heads;
     const lab = (x, v, c, cls) => `<text class="${cls}" x="${x}" y="${F + 142}" text-anchor="middle" font-family="Barlow Semi Condensed" font-weight="700" font-size="138" fill="${c}">${v}</text><text x="${x}" y="${F + 194}" text-anchor="middle" font-family="Barlow Semi Condensed" font-weight="700" font-size="44" fill="${NAVY}">Spiele zusammen</text>`;
