@@ -126,3 +126,4 @@
 2026-12-27 | 2026-12-27-chemie-b | Trial geplant für 12.01.2027 13:30 über AWS (2026-12-27-chemie-trial-b), Medien elo-socials@f5e0c74 | Instagram TRIAL_REEL
 2026-12-27 | 2026-12-27-chemie-c | Trial geplant für 12.01.2027 14:00 über AWS (2026-12-27-chemie-trial-c), Medien elo-socials@f5e0c74 | Instagram TRIAL_REEL
 2026-12-27 | 2026-12-27-chemie-d | Trial geplant für 12.01.2027 14:30 über AWS (2026-12-27-chemie-trial-d), Medien elo-socials@f5e0c74 | Instagram TRIAL_REEL
+2026-12-27 | 2026-12-27-chemie | Karussell (7 Folien, visueller Hook, Bundesliga-Beispiel Refrath gegen Mülheim) geplant für 17.01.2027 16:00 über AWS (2026-12-27-chemie-karussell), Medien elo-socials@5ecfa49 | Instagram CAROUSEL
