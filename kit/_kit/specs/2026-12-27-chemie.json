@@ -1,0 +1,383 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.2,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "feld",
+    "dur": 10.3,
+    "heads": [
+     [
+      0,
+      "Alle gleich stark.\nWer *gewinnt?*"
+     ],
+     [
+      4.6,
+      "Das\n*eingespielte* Paar."
+     ],
+     [
+      7.85,
+      "Und wann holst\ndu mit *Leon* auf?"
+     ]
+    ],
+    "resultAt": 4.6,
+    "pulseAt": 8.05,
+    "left": [
+     "Hey Tom,",
+     "wie immer?"
+    ],
+    "right": [
+     "Hey, ich",
+     "bin Leon."
+    ],
+    "rightAt": 0.4,
+    "together": 10,
+    "win": 61,
+    "fn": "5.007 Spiele gegen gleich starke, eingespielte Paare."
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "kurve",
+    "dur": 6.4,
+    "heads": [
+     [
+      0,
+      "So oft gewinnt\ndas *neue* Paar"
+     ],
+     [
+      3.95,
+      "Ab 15 Spielen:\n*gleichauf.*"
+     ]
+    ],
+    "points": [
+     [
+      "0",
+      39,
+      1
+     ],
+     [
+      "1",
+      41
+     ],
+     [
+      "2",
+      42
+     ],
+     [
+      "3–4",
+      45,
+      1
+     ],
+     [
+      "5–6",
+      45
+     ],
+     [
+      "7–9",
+      46
+     ],
+     [
+      "10–14",
+      48
+     ],
+     [
+      "15+",
+      51,
+      1
+     ]
+    ],
+    "start": 0.4,
+    "step": 0.45,
+    "fn": "Siegquote gegen gleich starke, eingespielte Paare."
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "bonus",
+    "dur": 5.0,
+    "title": "ELO *rechnet* das ein.",
+    "size": 132,
+    "rows": [
+     [
+      "0 Spiele",
+      -56,
+      0.5
+     ],
+     [
+      "15 Spiele",
+      40,
+      1.1
+     ]
+    ],
+    "fn": "ELO-Punkte für das Paar, Beispiel Herrendoppel.",
+    "twist": "Nur halten sich nicht *alle* daran.",
+    "twistAt": 2.5
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "paarungen",
+    "dur": 7.3,
+    "title": "Wie schaut’s bei\n*euch* aus?",
+    "at": [
+     1.9,
+     4.0,
+     4.75
+    ],
+    "fn": "Beispielverein, Namen anonymisiert."
+   },
+   {
+    "type": "outro",
+    "headline": "Mit wem läuft’s bei *dir?*",
+    "dur": 3.3,
+    "lh": 1.02
+   }
+  ],
+  "sprechtext": [
+   [
+    0.05,
+    "Alle gleich stark. Wer gewinnt?"
+   ],
+   [
+    2.4,
+    "Zehn Spiele zusammen, oder null?"
+   ],
+   [
+    4.62,
+    "Das eingespielte Paar. In sechs von zehn Spielen."
+   ],
+   [
+    7.95,
+    "Und wann holst du mit Leon auf?"
+   ],
+   [
+    10.4,
+    "Mit jedem gemeinsamen Spiel schrumpft der Abstand."
+   ],
+   [
+    13.0,
+    "Und nach fünfzehn Spielen ist er weg."
+   ],
+   [
+    15.5,
+    "Elo kennt das und rechnet es ein."
+   ],
+   [
+    17.95,
+    "Nur halten sich nicht alle Paare daran."
+   ],
+   [
+    21.8,
+    "Wie schaut’s bei euch aus?"
+   ],
+   [
+    23.35,
+    "Auf der Vereinsseite seht ihr, welche Paare besser oder schlechter spielen als erwartet."
+   ],
+   [
+    29.1,
+    "Mit wem läuft’s bei dir? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "pop",
+    0.45
+   ],
+   [
+    "ticks",
+    4.65,
+    5.3
+   ],
+   [
+    "pop",
+    7.9
+   ],
+   [
+    "whoosh",
+    10.2,
+    0.1
+   ],
+   [
+    "tap_soft",
+    10.7,
+    0
+   ],
+   [
+    "tap_soft",
+    11.15,
+    1
+   ],
+   [
+    "tap_soft",
+    11.6,
+    2
+   ],
+   [
+    "tap_soft",
+    12.05,
+    3
+   ],
+   [
+    "tap_soft",
+    12.5,
+    4
+   ],
+   [
+    "tap_soft",
+    12.95,
+    5
+   ],
+   [
+    "tap_soft",
+    13.4,
+    6
+   ],
+   [
+    "tap",
+    13.85,
+    7
+   ],
+   [
+    "pop",
+    14.3
+   ],
+   [
+    "whoosh",
+    16.6,
+    0.1
+   ],
+   [
+    "tap",
+    17.25,
+    2
+   ],
+   [
+    "tap",
+    17.85,
+    4
+   ],
+   [
+    "pop",
+    19.25
+   ],
+   [
+    "whoosh",
+    21.6,
+    0.1
+   ],
+   [
+    "tap",
+    23.65,
+    2
+   ],
+   [
+    "tap",
+    25.75,
+    3
+   ],
+   [
+    "tap",
+    26.5,
+    1
+   ],
+   [
+    "whoosh",
+    28.9,
+    0.1
+   ],
+   [
+    "end",
+    29.6,
+    69
+   ],
+   [
+    "cta",
+    29.95
+   ]
+  ],
+  "musik": {
+   "grid": 10.2333,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     10.2333,
+     "groove"
+    ],
+    [
+     28.9333,
+     "outro"
+    ]
+   ]
+  },
+  "stimme": [
+   [
+    0,
+    2.0334,
+    0.05
+   ],
+   [
+    2.37968,
+    4.26109,
+    2.4
+   ],
+   [
+    4.73964,
+    7.8866,
+    4.62
+   ],
+   [
+    65.04,
+    66.97,
+    7.95
+   ],
+   [
+    11.04,
+    13.7,
+    10.4
+   ],
+   [
+    14.0517,
+    15.9995,
+    14.2
+   ],
+   [
+    16.4284,
+    18.3855,
+    16.8
+   ],
+   [
+    18.7707,
+    20.8699,
+    19.25
+   ],
+   [
+    68.22,
+    69.41,
+    21.8
+   ],
+   [
+    69.85,
+    74.94,
+    23.35
+   ],
+   [
+    29.039,
+    31.0768,
+    29.1
+   ]
+  ]
+ }
+}

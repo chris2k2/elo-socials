@@ -1,0 +1,400 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.2,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "bericht",
+    "dur": 8.9,
+    "heads": [
+     [
+      0,
+      "Warum das HD1\nRefrath gegen Mülheim\n*keine* Überraschung war"
+     ],
+     [
+      4.4,
+      "Refrath gewinnt 6:1.\nNur das HD1 *nicht.*"
+     ]
+    ],
+    "focusAt": 6.6,
+    "rows": [
+     [
+      "1. Herrendoppel",
+      "0:3"
+     ],
+     [
+      "2. Herrendoppel",
+      "3:1"
+     ],
+     [
+      "Damendoppel",
+      "3:0"
+     ],
+     [
+      "1. Herreneinzel",
+      "3:1"
+     ],
+     [
+      "2. Herreneinzel",
+      "3:2"
+     ],
+     [
+      "Dameneinzel",
+      "3:1"
+     ],
+     [
+      "Mixed",
+      "3:1"
+     ]
+    ],
+    "fn": "1. Bundesliga, 29.11.2025",
+    "size": 76
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "kipp",
+    "dur": 8.4,
+    "heads": [
+     [
+      0,
+      "Eigentlich ein\n*Münzwurf*"
+     ],
+     [
+      6.15,
+      "Mülheim war\n*Favorit*"
+     ]
+    ],
+    "games": [
+     "0",
+     "25"
+    ],
+    "bonus": [
+     56,
+     40
+    ],
+    "from": 51,
+    "to": 38,
+    "at": [
+     2.75,
+     4.4
+    ],
+    "flipAt": 5.5,
+    "fn": "Siegchance laut ELO, Heimvorteil eingerechnet."
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "kurve",
+    "dur": 5.1,
+    "heads": [
+     [
+      0,
+      "Wann ist man\n*eingespielt?*"
+     ],
+     [
+      2.75,
+      "Nach etwa\n*15 Spielen.*"
+     ]
+    ],
+    "points": [
+     [
+      "0",
+      39,
+      1
+     ],
+     [
+      "1",
+      41
+     ],
+     [
+      "2",
+      42
+     ],
+     [
+      "3–4",
+      45,
+      1
+     ],
+     [
+      "5–6",
+      45
+     ],
+     [
+      "7–9",
+      46
+     ],
+     [
+      "10–14",
+      48
+     ],
+     [
+      "15+",
+      51,
+      1
+     ]
+    ],
+    "start": 0.4,
+    "step": 0.3,
+    "fn": "Siegquote gegen eingespielte Paare, alle Ligen und Turniere."
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "paarungen",
+    "dur": 7.3,
+    "title": "Wie schaut’s bei\n*euch* aus?",
+    "at": [
+     1.9,
+     4.0,
+     4.75
+    ],
+    "fn": "Beispielverein, Namen anonymisiert."
+   },
+   {
+    "type": "outro",
+    "headline": "Mit wem läuft’s bei *dir?*",
+    "dur": 3.3,
+    "lh": 1.02
+   }
+  ],
+  "sprechtext": [
+   [
+    0.05,
+    "Warum das erste Doppel Refrath gegen Mülheim keine Überraschung war."
+   ],
+   [
+    4.4,
+    "Refrath gewinnt sechs zu eins. Nur dieses Doppel geht glatt verloren."
+   ],
+   [
+    8.6,
+    "Nach Spielstärke war es ein Münzwurf."
+   ],
+   [
+    11.15,
+    "Aber Refrath war neu zusammen, Mülheim eingespielt."
+   ],
+   [
+    14.3,
+    "Plötzlich ist Mülheim Favorit."
+   ],
+   [
+    16.4,
+    "Und wann ist man eingespielt?"
+   ],
+   [
+    20.3,
+    "Nach etwa fünfzehn Spielen."
+   ],
+   [
+    22.5,
+    "Wie schaut’s bei euch aus?"
+   ],
+   [
+    24.05,
+    "Auf der Vereinsseite seht ihr, welche Paare besser oder schlechter spielen als erwartet."
+   ],
+   [
+    29.8,
+    "Mit wem läuft’s bei dir? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "tap",
+    0.4,
+    0
+   ],
+   [
+    "pop",
+    4.45
+   ],
+   [
+    "tap_soft",
+    6.65,
+    1
+   ],
+   [
+    "whoosh",
+    8.8,
+    0.1
+   ],
+   [
+    "tap",
+    11.7,
+    2
+   ],
+   [
+    "tap",
+    13.35,
+    4
+   ],
+   [
+    "ticks",
+    14.4,
+    15.1
+   ],
+   [
+    "whoosh",
+    17.2,
+    0.1
+   ],
+   [
+    "tap_soft",
+    17.7,
+    0
+   ],
+   [
+    "tap_soft",
+    18.0,
+    1
+   ],
+   [
+    "tap_soft",
+    18.3,
+    2
+   ],
+   [
+    "tap_soft",
+    18.6,
+    3
+   ],
+   [
+    "tap_soft",
+    18.9,
+    4
+   ],
+   [
+    "tap_soft",
+    19.2,
+    5
+   ],
+   [
+    "tap_soft",
+    19.5,
+    6
+   ],
+   [
+    "tap",
+    19.8,
+    7
+   ],
+   [
+    "pop",
+    20.1
+   ],
+   [
+    "whoosh",
+    22.3,
+    0.1
+   ],
+   [
+    "tap",
+    24.35,
+    2
+   ],
+   [
+    "tap",
+    26.45,
+    3
+   ],
+   [
+    "tap",
+    27.2,
+    1
+   ],
+   [
+    "whoosh",
+    29.6,
+    0.1
+   ],
+   [
+    "end",
+    30.3,
+    69
+   ],
+   [
+    "cta",
+    30.65
+   ]
+  ],
+  "musik": {
+   "grid": 8.8333,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     8.8333,
+     "groove"
+    ],
+    [
+     29.6333,
+     "outro"
+    ]
+   ]
+  },
+  "stimme": [
+   [
+    42.5435,
+    46.5512,
+    0.05
+   ],
+   [
+    46.9576,
+    51.3688,
+    4.4
+   ],
+   [
+    51.756,
+    53.765,
+    9.0
+   ],
+   [
+    54.1336,
+    57.6067,
+    11.4
+   ],
+   [
+    57.9304,
+    59.9206,
+    15.1
+   ],
+   [
+    60.2999,
+    61.8483,
+    17.4
+   ],
+   [
+    62.2127,
+    63.7524,
+    20.1
+   ],
+   [
+    68.22,
+    69.41,
+    22.5
+   ],
+   [
+    69.85,
+    74.94,
+    24.05
+   ],
+   [
+    29.039,
+    31.0768,
+    29.8
+   ]
+  ]
+ }
+}

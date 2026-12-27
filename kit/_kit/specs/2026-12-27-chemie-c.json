@@ -1,0 +1,355 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.2,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "texthook",
+    "dur": 4.0,
+    "title": "Wie lange,\nbis ihr ein\neingespieltes\n*Doppel* seid?",
+    "size": 142
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "zahlen",
+    "dur": 3.4000000000000004,
+    "title": "Neu zusammen?\nNur *39 %.*",
+    "win": 61,
+    "fn": "5.007 Spiele gegen gleich starke, eingespielte Paare.",
+    "size": 116
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "kurve",
+    "dur": 6.4,
+    "heads": [
+     [
+      0,
+      "So oft gewinnt\ndas *neue* Paar"
+     ],
+     [
+      3.95,
+      "Ab 15 Spielen:\n*gleichauf.*"
+     ]
+    ],
+    "points": [
+     [
+      "0",
+      39,
+      1
+     ],
+     [
+      "1",
+      41
+     ],
+     [
+      "2",
+      42
+     ],
+     [
+      "3–4",
+      45,
+      1
+     ],
+     [
+      "5–6",
+      45
+     ],
+     [
+      "7–9",
+      46
+     ],
+     [
+      "10–14",
+      48
+     ],
+     [
+      "15+",
+      51,
+      1
+     ]
+    ],
+    "start": 0.4,
+    "step": 0.45,
+    "fn": "Siegquote gegen gleich starke, eingespielte Paare."
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "bonus",
+    "dur": 5.0,
+    "title": "ELO *rechnet* das ein.",
+    "size": 132,
+    "rows": [
+     [
+      "0 Spiele",
+      -56,
+      0.5
+     ],
+     [
+      "15 Spiele",
+      40,
+      1.1
+     ]
+    ],
+    "fn": "ELO-Punkte für das Paar, Beispiel Herrendoppel.",
+    "twist": "Nur halten sich nicht *alle* daran.",
+    "twistAt": 2.5
+   },
+   {
+    "type": "custom",
+    "script": "custom/chemie.js",
+    "name": "paarungen",
+    "dur": 7.3,
+    "title": "Wie schaut’s bei\n*euch* aus?",
+    "at": [
+     1.9,
+     4.0,
+     4.75
+    ],
+    "fn": "Beispielverein, Namen anonymisiert."
+   },
+   {
+    "type": "outro",
+    "headline": "Mit wem läuft’s bei *dir?*",
+    "dur": 3.3,
+    "lh": 1.02
+   }
+  ],
+  "sprechtext": [
+   [
+    0.05,
+    "Wie lange, bis ihr ein eingespieltes Doppel seid?"
+   ],
+   [
+    2.85,
+    "Der Anfang ist hart."
+   ],
+   [
+    4.15,
+    "Neu zusammen gewinnt ihr nur vier von zehn Spielen."
+   ],
+   [
+    7.5,
+    "Aber mit jedem gemeinsamen Spiel schrumpft der Abstand."
+   ],
+   [
+    11.4,
+    "Und nach fünfzehn Spielen ist er weg."
+   ],
+   [
+    13.9,
+    "Elo kennt das und rechnet es ein."
+   ],
+   [
+    16.35,
+    "Nur halten sich nicht alle Paare daran."
+   ],
+   [
+    18.9,
+    "Wie schaut’s bei euch aus?"
+   ],
+   [
+    20.45,
+    "Auf der Vereinsseite seht ihr, welche Paare besser oder schlechter spielen als erwartet."
+   ],
+   [
+    26.2,
+    "Mit wem läuft’s bei dir? Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "whoosh",
+    3.9,
+    0.1
+   ],
+   [
+    "ticks",
+    4.05,
+    4.7
+   ],
+   [
+    "whoosh",
+    7.3,
+    0.1
+   ],
+   [
+    "tap_soft",
+    7.8,
+    0
+   ],
+   [
+    "tap_soft",
+    8.25,
+    1
+   ],
+   [
+    "tap_soft",
+    8.7,
+    2
+   ],
+   [
+    "tap_soft",
+    9.15,
+    3
+   ],
+   [
+    "tap_soft",
+    9.6,
+    4
+   ],
+   [
+    "tap_soft",
+    10.05,
+    5
+   ],
+   [
+    "tap_soft",
+    10.5,
+    6
+   ],
+   [
+    "tap",
+    10.95,
+    7
+   ],
+   [
+    "pop",
+    11.4
+   ],
+   [
+    "whoosh",
+    13.7,
+    0.1
+   ],
+   [
+    "tap",
+    14.35,
+    2
+   ],
+   [
+    "tap",
+    14.95,
+    4
+   ],
+   [
+    "pop",
+    16.35
+   ],
+   [
+    "whoosh",
+    18.7,
+    0.1
+   ],
+   [
+    "tap",
+    20.75,
+    2
+   ],
+   [
+    "tap",
+    22.85,
+    3
+   ],
+   [
+    "tap",
+    23.6,
+    1
+   ],
+   [
+    "whoosh",
+    26.0,
+    0.1
+   ],
+   [
+    "end",
+    26.7,
+    69
+   ],
+   [
+    "cta",
+    27.05
+   ]
+  ],
+  "musik": {
+   "grid": 7.3333,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     7.3333,
+     "groove"
+    ],
+    [
+     26.0333,
+     "outro"
+    ]
+   ]
+  },
+  "stimme": [
+   [
+    31.5794,
+    33.992,
+    0.05
+   ],
+   [
+    34.4122,
+    35.5959,
+    2.72
+   ],
+   [
+    35.9717,
+    38.643,
+    4.08
+   ],
+   [
+    39.0096,
+    42.012,
+    7.5
+   ],
+   [
+    14.0517,
+    15.9995,
+    11.3
+   ],
+   [
+    16.4284,
+    18.3855,
+    13.9
+   ],
+   [
+    18.7707,
+    20.8699,
+    16.35
+   ],
+   [
+    68.22,
+    69.41,
+    18.9
+   ],
+   [
+    69.85,
+    74.94,
+    20.45
+   ],
+   [
+    29.039,
+    31.0768,
+    26.2
+   ]
+  ]
+ }
+}
