@@ -130,3 +130,4 @@
 2026-12-28 | 2026-12-28-vereinsranking | Vereinsranking, Trials A/B/C freigegeben (08.01.2027 13:00/13:30/14:00), Zahlen werden vor dem Einplanen aktualisiert. Stimme: ElevenLabs. Fixture clubs.json (Spieler) bewusst nicht im Repo | in Arbeit
 2026-12-28 | 2026-11-27-favorit | verschoben (Chris): Trials A/B/C/D/G auf 23.01.2027 ab 13:00, Sieger-Reel 26.01.2027 16:00, Karussell 28.01.2027 16:00, Instagram über AWS. Medien im Ordner: A reel.mp4, B trial-1, C trial-3, D trial-4, G trial-g | Instagram
 2026-12-28 | 2026-12-28-vereinsranking | neuer Termin (Chris): Trials A/B/C 02.01.2027 13:00/13:30/14:00, Sieger-Reel 05.01.2027 16:00, Karussell 07.01.2027 16:00 | Instagram
+2026-12-28 | 2026-12-19-dreisatz | verschoben (Chris): Reel 29.01.2027 16:00, Story 17:00, Karussell 31.01.2027 16:00 | Instagram über AWS, Facebook/YouTube über Metricool
