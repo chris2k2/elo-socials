@@ -60,7 +60,7 @@ def main():
     def api(route):
         url = route.request.url
         seg = url.split("?")[0].rstrip("/").split("/")[-1]
-        if "?id=" in url and seg + "-id" in fixtures:   # clubs/ranking?id=... -> ranking-id.json (Liste: ranking.json)
+        if "?id=" in url and seg + "-id" in fixtures:   # z. B. clubs/ranking?id=… -> ranking-id.json (Liste: ranking.json)
             seg += "-id"
         for key in fixtures:
             if key == seg:
