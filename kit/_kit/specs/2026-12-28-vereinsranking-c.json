@@ -1,0 +1,359 @@
+{
+ "reel": {
+  "theme": "hell",
+  "progress": true,
+  "exit": 0.05,
+  "scenes": [
+   {
+    "type": "custom",
+    "script": "custom/vereinsranking.js",
+    "name": "vr-liste",
+    "hook": "Schätz mal: Auf welchem\nPlatz steht *dein Verein?*",
+    "halt": "Halt an bei *deinem Verein!*",
+    "kopf": "Platz nach Spielstärke",
+    "anzahl": "684 Vereine",
+    "cap": "684 Vereine, Platz nach Vereins-ELO, Stand 28.12.2026",
+    "lauf": [
+     0.3,
+     2.5
+    ],
+    "blaettern": {
+     "at": 3.6,
+     "takt": 0.65
+    },
+    "dur": 15.95,
+    "size": 76,
+    "auftakt": {
+     "felder": [
+      "Platz 1 bis 100",
+      "101 bis 300",
+      "301 bis 500",
+      "501 bis 684"
+     ],
+     "at": [
+      0.9,
+      1.5,
+      2.1,
+      2.7
+     ]
+    }
+   },
+   {
+    "type": "custom",
+    "script": "custom/vereinsranking.js",
+    "name": "vr-seite",
+    "title": "War’s zu schnell?\nSuch deinen Verein auf\n*badminton-elo.de!*",
+    "size": 82,
+    "suche": [
+     "screens/vereinssuche-0.png",
+     "screens/vereinssuche-1.png",
+     "screens/vereinssuche-2.png",
+     "screens/vereinssuche-3.png",
+     "screens/vereinssuche-4.png",
+     "screens/vereinssuche-5.png"
+    ],
+    "tippen": [
+     0.2,
+     0.35,
+     0.5,
+     0.65,
+     0.8
+    ],
+    "klick": 1.0,
+    "seiteAt": 1.1,
+    "src": "screens/vereinsseite-neuhofen-rang.png",
+    "h": 574,
+    "ar": 1.0483870967741935,
+    "box": [
+     6,
+     50.5,
+     67,
+     9.5
+    ],
+    "boxAt": 2.4,
+    "dur": 4.4
+   },
+   {
+    "type": "custom",
+    "script": "custom/vereinsranking.js",
+    "name": "vr-wer",
+    "title": "Für den Platz zählen\nnur *die Besten.*\nBist du dabei?",
+    "note": "Davon nehmen wir den Schnitt. Im Mixed\nzählen die 10 Besten, Damen wie Herren.",
+    "at": [
+     0.5,
+     2.2,
+     3.0
+    ],
+    "dur": 6.2,
+    "size": 88
+   },
+   {
+    "type": "outro",
+    "headline": "Schick das in *deine Vereinsgruppe!*",
+    "path": "Wer von euch gehört *zu den Besten?*",
+    "pathSize": 50,
+    "url": "badminton-elo.de, kostenlos",
+    "dur": 4.8,
+    "cta": "Verein suchen: Link in Bio"
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Schätz mal: Auf welchem Platz steht dein Verein?"
+   ],
+   [
+    3.6,
+    "Hier kommen alle, von A bis Z. Halt an, wenn deiner dran ist!"
+   ],
+   [
+    7.85,
+    "Jetzt kommt S, das dauert kurz."
+   ],
+   [
+    11.4,
+    "Und dann T. Auch nicht gerade wenige."
+   ],
+   [
+    16.05,
+    "War's zu schnell? Gib deinen Verein auf der Seite ein."
+   ],
+   [
+    20.45,
+    "Gerechnet wird mit euren zehn besten Herren und euren fünf besten Damen. Bist du dabei?"
+   ],
+   [
+    26.65,
+    "Schick das mal in deine Vereinsgruppe. Und deinen Verein findest du über den Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "whoosh",
+    3.6,
+    0.1
+   ],
+   [
+    "tap_soft",
+    4.25,
+    1
+   ],
+   [
+    "tap_soft",
+    4.9,
+    0
+   ],
+   [
+    "tap_soft",
+    5.55,
+    1
+   ],
+   [
+    "tap_soft",
+    6.2,
+    0
+   ],
+   [
+    "tap_soft",
+    6.85,
+    1
+   ],
+   [
+    "tap_soft",
+    7.5,
+    0
+   ],
+   [
+    "tap_soft",
+    8.15,
+    1
+   ],
+   [
+    "tap_soft",
+    8.8,
+    0
+   ],
+   [
+    "tap_soft",
+    9.45,
+    1
+   ],
+   [
+    "tap_soft",
+    10.1,
+    0
+   ],
+   [
+    "tap_soft",
+    10.75,
+    1
+   ],
+   [
+    "tap_soft",
+    11.4,
+    0
+   ],
+   [
+    "tap_soft",
+    12.05,
+    1
+   ],
+   [
+    "tap_soft",
+    12.7,
+    0
+   ],
+   [
+    "tap_soft",
+    13.35,
+    1
+   ],
+   [
+    "tap_soft",
+    14.0,
+    0
+   ],
+   [
+    "tap_soft",
+    14.65,
+    1
+   ],
+   [
+    "tap_soft",
+    15.3,
+    0
+   ],
+   [
+    "whoosh",
+    15.95,
+    0.1
+   ],
+   [
+    "typing",
+    [
+     16.15,
+     16.3,
+     16.45,
+     16.6,
+     16.75
+    ]
+   ],
+   [
+    "click",
+    16.95
+   ],
+   [
+    "pop",
+    18.35
+   ],
+   [
+    "whoosh",
+    20.35,
+    0.1
+   ],
+   [
+    "tap",
+    20.85,
+    0
+   ],
+   [
+    "tap",
+    22.55,
+    1
+   ],
+   [
+    "whoosh",
+    26.55,
+    0.1
+   ],
+   [
+    "end",
+    27.05,
+    69
+   ],
+   [
+    "cta",
+    27.4
+   ],
+   [
+    "tap",
+    0.9,
+    0
+   ],
+   [
+    "tap",
+    1.5,
+    1
+   ],
+   [
+    "tap",
+    2.1,
+    0
+   ],
+   [
+    "tap",
+    2.7,
+    1
+   ]
+  ],
+  "stimme": [
+   [
+    29.43,
+    32.11,
+    0.12
+   ],
+   [
+    2.26,
+    6.4,
+    3.55
+   ],
+   [
+    6.74,
+    8.72,
+    7.85
+   ],
+   [
+    9.05,
+    11.36,
+    11.4
+   ],
+   [
+    11.82,
+    14.66,
+    16.1
+   ],
+   [
+    15.05,
+    20.28,
+    20.45
+   ],
+   [
+    20.58,
+    25.12,
+    26.65
+   ]
+  ],
+  "musik": {
+   "grid": 3.6,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.6,
+     "groove"
+    ],
+    [
+     26.53,
+     "outro"
+    ]
+   ]
+  }
+ }
+}
