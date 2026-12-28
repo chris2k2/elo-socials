@@ -2,114 +2,239 @@
  "reel": {
   "theme": "hell",
   "progress": true,
-  "exit": 0.05,
+  "exit": 0.001,
   "scenes": [
    {
     "type": "custom",
     "script": "custom/vereinsranking.js",
-    "name": "vr-liste",
-    "hook": "Wo steht dein\n*Badminton-Verein?*",
-    "halt": "Halt an bei *deinem Verein!*",
-    "kopf": "Platz nach Spielstärke",
-    "anzahl": "684 Vereine",
-    "cap": "684 Vereine, Platz nach Vereins-ELO, Stand 28.12.2026",
-    "lauf": [
-     0.3,
-     2.5
-    ],
-    "blaettern": {
-     "at": 2.8,
-     "takt": 0.65
-    },
-    "dur": 15.15
-   },
-   {
-    "type": "custom",
-    "script": "custom/vereinsranking.js",
-    "name": "vr-seite",
-    "title": "War’s zu schnell?\nSuch deinen Verein auf\n*badminton-elo.de!*",
-    "size": 82,
-    "suche": [
-     "screens/vereinssuche-0.png",
-     "screens/vereinssuche-1.png",
-     "screens/vereinssuche-2.png",
-     "screens/vereinssuche-3.png",
-     "screens/vereinssuche-4.png",
-     "screens/vereinssuche-5.png"
-    ],
-    "tippen": [
-     0.2,
+    "name": "vr-dorf",
+    "pre": "Dieses Dorf",
+    "post": "im Badminton.",
+    "stupser": [
      0.35,
-     0.5,
-     0.65,
-     0.8
+     1.1
     ],
-    "klick": 1.0,
-    "seiteAt": 1.1,
-    "src": "screens/vereinsseite-neuhofen-rang.png",
-    "h": 574,
-    "ar": 1.0483870967741935,
-    "box": [
-     6,
-     50.5,
-     67,
-     9.5
+    "staedte": [
+     {
+      "at": 0,
+      "name": "Berlin",
+      "ew": "3,7 Mio.",
+      "n": 3685265
+     }
     ],
-    "boxAt": 2.4,
-    "dur": 4.4
+    "dorf": {
+     "n": 1600,
+     "zahl": "1.600",
+     "label": "Einwohner"
+    },
+    "dur": 2.3,
+    "raus": 2.05
    },
    {
     "type": "custom",
     "script": "custom/vereinsranking.js",
-    "name": "vr-wer",
-    "title": "Für den Platz zählen\nnur *die Besten.*\nBist du dabei?",
-    "note": "Davon nehmen wir den Schnitt. Im Mixed\nzählen die 10 Besten, Damen wie Herren.",
-    "at": [
-     0.5,
-     2.2,
-     3.0
+    "name": "vr-fahrt",
+    "keys": [
+     [
+      0,
+      640
+     ],
+     [
+      2.45,
+      27
+     ],
+     [
+      4.2,
+      27
+     ],
+     [
+      4.5,
+      24
+     ],
+     [
+      6.2,
+      24
+     ],
+     [
+      6.5,
+      15
+     ],
+     [
+      7.55,
+      15
+     ],
+     [
+      7.85,
+      8
+     ],
+     [
+      8.85,
+      8
+     ],
+     [
+      10.0,
+      2
+     ],
+     [
+      17.15,
+      2
+     ],
+     [
+      21.35,
+      684
+     ],
+     [
+      30,
+      684
+     ]
     ],
-    "dur": 6.2,
-    "size": 88
+    "halte": [
+     {
+      "von": 2.45,
+      "bis": 4.2,
+      "stadt": "Berlin",
+      "sub": "SV Berliner Brauereien"
+     },
+     {
+      "von": 4.5,
+      "bis": 6.2,
+      "stadt": "Hamburg",
+      "sub": "SSW Hamburg"
+     },
+     {
+      "von": 6.5,
+      "bis": 7.55,
+      "stadt": "Köln",
+      "sub": "1. CfB Köln"
+     },
+     {
+      "von": 7.85,
+      "bis": 8.85,
+      "stadt": "München",
+      "sub": "Neuhausen-Nymphenburg"
+     },
+     {
+      "von": 8.85,
+      "bis": 10.0,
+      "stadt": "Das Dorf",
+      "sub": "1.600 Einwohner",
+      "platz": "?",
+      "hl": true
+     },
+     {
+      "von": 10.0,
+      "bis": 12.95,
+      "stadt": "1. BC Wipperfeld",
+      "size": 66,
+      "sub": "Dorf mit 1.600 Einwohnern",
+      "hl": true,
+      "puls": 0.09
+     },
+     {
+      "von": 12.95,
+      "bis": 17.15,
+      "stadt": "1. BC Wipperfeld",
+      "size": 66,
+      "sub": "Dorf aus dem Bergischen Land",
+      "hl": true,
+      "puls": 0.04
+     }
+    ],
+    "dur": 19.25,
+    "titel": [
+     [
+      0,
+      "*684 Vereine*, sortiert\nnach Spielstärke"
+     ],
+     [
+      2.3,
+      "So gut ist der *beste*\n*Verein* aus …"
+     ],
+     [
+      8.85,
+      "Und das *Dorf*\nmit 1.600 Einwohnern?"
+     ],
+     [
+      10.0,
+      "Das Dorf schlägt\n*vier Großstädte*."
+     ],
+     [
+      17.15,
+      "684 Vereine.\nWo steht *deiner*?"
+     ]
+    ],
+    "geheim": [
+     2,
+     10.0
+    ],
+    "fakten": {
+     "von": 14.8,
+     "bis": 17.15,
+     "rows": [
+      [
+       14.8,
+       "Deutscher Meister *2022*"
+      ],
+      [
+       15.9,
+       "*5* Mannschaften\nplus Jugendteams"
+      ]
+     ]
+    }
    },
    {
     "type": "outro",
-    "headline": "Schick das in *deine Vereinsgruppe!*",
-    "path": "Wer von euch gehört *zu den Besten?*",
-    "pathSize": 50,
-    "url": "badminton-elo.de, kostenlos",
-    "dur": 4.8,
-    "cta": "Verein suchen: Link in Bio"
+    "headline": "Schick das einem *Großstädter.*",
+    "path": "Und wo steht *dein* Verein?",
+    "pathSize": 62,
+    "cta": "Finde ihn – Link in Bio",
+    "dur": 3.6
    }
   ],
   "sprechtext": [
    [
     0.1,
-    "Wo steht dein Badmintonverein?"
+    "Dieses Dorf schlägt Berlin im Badminton."
    ],
    [
-    2.8,
-    "Hier kommen alle, von A bis Z. Halt an, wenn deiner dran ist!"
+    2.7,
+    "Alle Vereine nach Spielstärke."
    ],
    [
-    7.05,
-    "Jetzt kommt S, das dauert kurz."
+    4.75,
+    "Berlin: Platz siebenundzwanzig."
    ],
    [
-    10.6,
-    "Und dann T. Auch nicht gerade wenige."
+    6.8,
+    "Hamburg: vierundzwanzig."
+   ],
+   [
+    8.8,
+    "Köln: fünfzehn."
+   ],
+   [
+    10.15,
+    "München: acht."
+   ],
+   [
+    11.3,
+    "Und das Dorf?"
+   ],
+   [
+    12.3,
+    "Platz zwei: der erste BC Wipperfeld."
    ],
    [
     15.25,
-    "War's zu schnell? Gib deinen Verein auf der Seite ein."
+    "Ein Dorf aus dem Bergischen Land, Deutscher Meister zweitausendzweiundzwanzig."
    ],
    [
-    19.65,
-    "Gerechnet wird mit euren zehn besten Herren und euren fünf besten Damen. Bist du dabei?"
+    19.6,
+    "Und wo steht dein Verein?"
    ],
    [
-    25.85,
-    "Schick das mal in deine Vereinsgruppe. Und deinen Verein findest du über den Link in Bio."
+    21.6,
+    "Schick das einem Großstädter. Und dein Verein? Link in Bio."
    ]
   ],
   "sfx": [
@@ -119,188 +244,171 @@
     0.15
    ],
    [
+    "pop",
+    0.35
+   ],
+   [
+    "pop",
+    1.1
+   ],
+   [
+    "pop",
+    2.05
+   ],
+   [
     "whoosh",
-    2.8,
+    2.3,
     0.1
    ],
    [
-    "tap_soft",
-    3.45,
-    1
+    "ticks",
+    2.5,
+    4.7
    ],
    [
-    "tap_soft",
-    4.1,
-    0
-   ],
-   [
-    "tap_soft",
+    "tap",
     4.75,
     1
    ],
    [
-    "tap_soft",
-    5.4,
-    0
+    "tap",
+    6.8,
+    2
    ],
    [
-    "tap_soft",
-    6.05,
-    1
+    "tap",
+    8.8,
+    3
    ],
    [
-    "tap_soft",
-    6.7,
-    0
-   ],
-   [
-    "tap_soft",
-    7.35,
-    1
-   ],
-   [
-    "tap_soft",
-    8.0,
-    0
-   ],
-   [
-    "tap_soft",
-    8.65,
-    1
-   ],
-   [
-    "tap_soft",
-    9.3,
-    0
-   ],
-   [
-    "tap_soft",
-    9.95,
-    1
-   ],
-   [
-    "tap_soft",
-    10.6,
-    0
-   ],
-   [
-    "tap_soft",
-    11.25,
-    1
-   ],
-   [
-    "tap_soft",
-    11.9,
-    0
-   ],
-   [
-    "tap_soft",
-    12.55,
-    1
-   ],
-   [
-    "tap_soft",
-    13.2,
-    0
-   ],
-   [
-    "tap_soft",
-    13.85,
-    1
-   ],
-   [
-    "tap_soft",
-    14.5,
-    0
-   ],
-   [
-    "whoosh",
-    15.15,
-    0.1
-   ],
-   [
-    "typing",
-    [
-     15.35,
-     15.5,
-     15.65,
-     15.8,
-     15.95
-    ]
-   ],
-   [
-    "click",
-    16.15
+    "tap",
+    10.15,
+    4
    ],
    [
     "pop",
-    17.55
-   ],
-   [
-    "whoosh",
-    19.55,
-    0.1
+    11.15
    ],
    [
     "tap",
-    20.05,
-    0
+    12.3,
+    5
+   ],
+   [
+    "tap_soft",
+    15.25,
+    2
    ],
    [
     "tap",
-    21.75,
-    1
+    17.1,
+    3
+   ],
+   [
+    "tap",
+    18.2,
+    4
+   ],
+   [
+    "ticks",
+    19.75,
+    21.35
    ],
    [
     "whoosh",
-    25.75,
+    21.45,
     0.1
    ],
    [
     "end",
-    26.25,
+    21.95,
     69
    ],
    [
     "cta",
-    26.6
+    22.25
    ]
   ],
   "stimme": [
    [
     0,
-    1.66,
-    0.12
+    2.418,
+    0.1,
+    1.06
    ],
    [
-    2.26,
-    6.4,
-    2.75
+    2.869,
+    4.518,
+    2.7
    ],
    [
-    6.74,
-    8.72,
-    7.05
+    4.986,
+    6.98,
+    4.75
    ],
    [
-    9.05,
-    11.36,
-    10.6
+    7.435,
+    9.02,
+    6.8
    ],
    [
-    11.82,
-    14.66,
-    15.3
+    9.436,
+    10.717,
+    8.8
    ],
    [
-    15.05,
-    20.28,
-    19.65
+    11.129,
+    12.361,
+    10.12,
+    1.06
    ],
    [
-    20.58,
-    25.12,
-    25.85
+    12.777,
+    13.47,
+    11.4
+   ],
+   [
+    13.838,
+    14.646,
+    12.3
+   ],
+   [
+    14.978,
+    16.986,
+    13.25,
+    1.06
+   ],
+   [
+    27.045,
+    28.931,
+    15.25,
+    1.08
+   ],
+   [
+    29.327,
+    31.87,
+    17.1,
+    1.08
+   ],
+   [
+    17.343,
+    18.633,
+    19.6
+   ],
+   [
+    22.056,
+    23.497,
+    21.6
+   ],
+   [
+    23.966,
+    24.746,
+    23.17
+   ],
+   [
+    25.143,
+    25.878,
+    24.07
    ]
   ]
  }
