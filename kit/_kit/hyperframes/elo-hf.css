@@ -1,0 +1,17 @@
+/* Gemeinsamer Rahmen aller Hyperframes-Reels (1080x1920). Farben und Schriften kommen aus ../elo.css. */
+html,body{width:1080px;height:1920px}
+#root{width:1080px;height:1920px;position:relative;overflow:hidden;background:#fff;color:var(--navy)}
+.circ{position:absolute;right:-220px;top:-40px;width:720px;height:720px;border-radius:50%;background:var(--circle)}
+#wipe{z-index:50;visibility:hidden}
+#header{position:absolute;left:96px;top:220px;display:flex;align-items:center;gap:22px;z-index:60}
+#header img{width:96px;height:96px}#header .wm{font-size:42px}
+#prog{position:absolute;left:96px;width:888px;top:360px;height:6px;border-radius:3px;background:var(--line);overflow:hidden;z-index:60}
+#prog div{height:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+/* Inhalt nur zwischen y 440 und 1640: darunter liegen Text und Knoepfe von Instagram */
+.scene{position:absolute;left:96px;width:888px;top:440px;height:1200px;z-index:10}
+/* Ueberschrift: je Zeile <span class="ln"><span class="li">Text</span></span> */
+.ln{display:block;overflow:hidden;padding:.06em 0;margin:-.06em 0;white-space:nowrap}.li{display:block}
+.card{border:2px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 30px 80px rgba(0,0,55,.10)}
+.zahl{font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums;line-height:.9;color:var(--red)}
+.pill{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:16px;padding:30px 48px;border-radius:999px;background:var(--red);color:#fff;font-size:46px;letter-spacing:.08em;white-space:nowrap}
+.sheen{position:absolute;top:-20px;bottom:-20px;left:0;width:110px;background:linear-gradient(90deg,#fff0,#ffffff66,#fff0)}

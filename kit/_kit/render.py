@@ -3,7 +3,9 @@
 Aufruf:  python3 _kit/render.py _kit/specs/2.json output/2
          -> output/2-1.png ... output/2-k.png (Karussell, je 2160x2700) und output/2.mp4 (1080x1920, 30 fps)
          Alte Specs mit "post" statt "carousel" ergeben weiterhin out.png (Einzelpost).
-Optionen: --only post | --only reel   (post = Karussell bzw. Einzelpost)   --preview (Kontaktbogen des Reels)
+Reel mit Hyperframes (Standard fuer neue Reels seit 28.12.2026): "reel": {"hyperframes": true, "scenes": [{"name": .., "dur": ..}]},
+         Projekt in _kit/hyperframes/<Name der Spec>/. Ohne das Feld rendert weiter reel.html (alte Reels).
+Optionen: --only post | --only reel   (post = Karussell bzw. Einzelpost)   --preview (Kontaktbogen des Reels)   --at 0,3.2 (nur Standbilder)   --entwurf (schneller); beide nur Hyperframes
 """
 import json, os, shutil, subprocess, sys, tempfile, argparse
 from playwright.sync_api import sync_playwright
@@ -104,9 +106,19 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--only", choices=["post", "reel"])
     ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--at", type=lambda x: [float(z) for z in x.split(",")])
+    ap.add_argument("--entwurf", action="store_true")
     a = ap.parse_args()
     spec = json.load(open(a.spec, encoding="utf-8"))
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
+    hf_reel = spec.get("reel", {}).get("hyperframes")
+    if hf_reel and a.only != "post":
+        sys.path.insert(0, os.path.join(KIT, "hyperframes"))
+        import hf
+        hf.reel(spec, os.path.splitext(os.path.basename(a.spec))[0], a.out, a.preview, a.at, a.entwurf)
+        if a.only == "reel" or a.preview or a.at or not ("carousel" in spec or "post" in spec):
+            return
+        a.only = "post"
     with sync_playwright() as pw:
         b = pw.chromium.launch(args=["--allow-file-access-from-files"])
         if a.only != "reel" and not a.preview:

@@ -24,7 +24,7 @@ insta/
 
 ## Regeln
 
-1. Immer die Templates aus `_kit/` benutzen (`carousel.html`, `reel.html`) – gleicher Stil bei jedem Beitrag.
+1. Immer die Vorlagen aus `_kit/` benutzen (Karussell: `carousel.html`, Reel: `hyperframes/_vorlage`) – gleicher Stil bei jedem Beitrag. **Neue Reels immer mit Hyperframes** (seit 28.12.2026, Anleitung: `_kit/hyperframes/LIESMICH.md`). `reel.html` rendert nur noch alte Reels, sie werden nicht umgebaut.
 2. Geht es um ein Feature von badminton-elo.de, zeigst du **echte Grafiken aus dem Repo `chris2k2/elo-frontend`**: Screenshots des gebauten Frontends mit `_kit/shot.py`, nie nachgebaute Oberflächen. Keine PRO-Features bewerben, außer der Auftrag verlangt es ausdrücklich.
 3. Immer im ELO-Design-System bleiben: Navy `#000037`, ein Rot `#BD2650` als Akzent, Barlow Semi Condensed 600/700 für Überschriften und Zahlen, Open Sans für Fließtext, Logo `_kit/assets/logo.png`. Keine weiteren Farben, Schriften, Emojis oder Verläufe.
 4. Karussell-Stil „Panorama“: heller Hintergrund, rosa Kreise oben und unten über den Folien-Grenzen, rote Linie läuft durch. Keine dunklen Folien.
@@ -127,7 +127,7 @@ Folientypen im Karussell (4–7 Folien, eine Aussage pro Folie):
 | `spielkarte` | `kicker`, `title`, `meta`, `delta`, `a`, `ra`, `sa`, `b`, `rb`, `sb`, `text`, `next` | Echtes Spielergebnis wie auf der Website |
 | `cta` | – | Endfolie, wird aus den Feldern gebaut (nicht in die Spec schreiben) |
 
-Reel-Szenentypen (Dauer `dur` in Sekunden ist optional, sonst automatisch):
+**Nur für alte Reels ohne `"hyperframes": true`** (bei neuen Reels Ideenvorrat, Szenen aus `custom/` laufen dort über `EHF.altszene`): Reel-Szenentypen (Dauer `dur` in Sekunden ist optional, sonst automatisch):
 
 | type | Felder | Wofür |
 | --- | --- | --- |

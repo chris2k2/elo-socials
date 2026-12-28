@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- Vorlage fuer ein Reel. Ordner nach _kit/hyperframes/<slug>/ kopieren, Texte und Szenen anpassen.
+     Dauer je Szene steht hier (data-start/data-duration) UND in _kit/specs/<slug>.json (reel.scenes[].dur); render.py prueft, dass beides gleich ist. -->
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=1080, height=1920"><title>Reel</title>
+<script src="assets/gsap.min.js"></script><link rel="stylesheet" href="elo.css"><link rel="stylesheet" href="elo-hf.css">
+<style>
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920" data-fps="30">
+<div class="circ" id="circle"></div>
+<div id="header"><img src="assets/logo.png" alt=""><div class="wm">Badminton <span class="acc">ELO</span></div></div>
+<div id="prog"><div></div></div>
+
+<!-- 1 Hook: Text steht ab Frame 0 komplett da, danach bewegt sich etwas -->
+<section class="scene clip" id="s1" data-start="0" data-duration="4" data-track-index="1">
+  <div class="bc" style="position:absolute;left:0;top:300px;font-size:150px;line-height:.94"><span class="ln"><span class="li">Bist du</span></span><span class="ln"><span class="li acc">Top 10 %?</span></span></div>
+  <div class="card" id="balken" style="position:absolute;left:0;top:660px;width:888px;height:90px;overflow:hidden"><div id="fuell" style="height:100%;background:var(--red);transform-origin:0 50%"></div></div>
+</section>
+
+<!-- 2 Antwort: eine Zahl, ein Satz -->
+<section class="scene clip" id="s2" data-start="4" data-duration="6" data-track-index="1">
+  <div class="bc ti" style="font-size:88px;line-height:.98"><span class="ln"><span class="li">So viele Vereine</span></span><span class="ln"><span class="li">sind <span class="acc">im Ranking.</span></span></span></div>
+  <div class="zahl" id="z" style="position:absolute;left:0;top:330px;font-size:330px">0</div>
+  <div id="satz" style="position:absolute;left:0;top:690px;font-size:44px;font-weight:600;line-height:1.35">Stand 28.12.2026</div>
+</section>
+
+<!-- 3 Schluss: Weiterschicken, Adresse, Link in Bio -->
+<section class="scene clip" id="s3" data-start="10" data-duration="5" data-track-index="1"><div style="position:absolute;left:0;top:210px;width:888px">
+  <div class="bc ti" style="font-size:122px;line-height:.95"><span class="ln"><span class="li">Schick das in</span></span><span class="ln"><span class="li acc">deine</span></span><span class="ln"><span class="li acc">Vereinsgruppe!</span></span></div>
+  <div class="bc" id="o2" style="margin-top:64px;font-size:62px;white-space:nowrap">badminton-elo.de, kostenlos</div>
+  <div style="margin-top:48px"><span id="pill" class="pill bc" data-layout-allow-overflow>Findet es heraus: Link in Bio <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg><i class="sheen"></i></span></div>
+</div></section>
+<div class="circ" id="wipe"></div>
+</div>
+<script src="elo-hf.js"></script>
+<script>
+const tl = gsap.timeline({paused: true}), S2 = 4, S3 = 10;
+EHF.rahmen(tl, [S2, S3]);
+tl.fromTo('#fuell', {scaleX: .08}, {scaleX: .9, duration: 2.4, ease: 'power2.inOut'}, .2);
+EHF.zeilen(tl, '#s2', S2); EHF.zaehlen(tl, '#z', 0, 684, S2 + .4); EHF.rein(tl, '#satz', S2 + 1.4);
+EHF.zeilen(tl, '#s3', S3); EHF.rein(tl, '#o2', S3 + .5); EHF.knopf(tl, '#pill', S3 + .8);
+window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl; tl.seek(0);
+</script></body></html>
