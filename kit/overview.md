@@ -136,3 +136,4 @@
 2026-12-29 | 2026-12-29-bugfix-jugendliche | Bugfix-Story „Bug gefixt.“ (Spieler fälschlich als Jugendliche eingestuft), direkt gepostet am 29.12.2026 über AWS (2026-12-29-bugfix-jugendliche-story) | Instagram
 2026-12-29 | 2026-12-29-bugfix-nrw | Bugfix-Story „Bug gefixt.“ (fehlende NRW-Ligaspiele nachgetragen), geplant für 30.12.2026 15:30 über AWS (2026-12-29-bugfix-nrw-story) | Instagram
 2026-12-29 | 2026-12-28-vereinsranking, -b, -c | Zahlen Stand 29.12.2026 (704 Vereine), geplant für 02.01.2027 13:00/13:30/14:00 über AWS (2026-12-28-vereinsranking-trial-a/-b/-c) | Instagram TRIAL_REEL
+2026-12-29 | 2026-12-24-ligaleiter-c | KI-Zeichen aus Video, Titelbild und Story entfernt, nur noch Instagram-Kennzeichnung (ai_label) | geplant für 16.01.2027 16:30 über AWS
