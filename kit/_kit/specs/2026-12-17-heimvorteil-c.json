@@ -1,0 +1,352 @@
+{
+ "reel": {
+  "hyperframes": true,
+  "scenes": [
+   {
+    "name": "hook",
+    "dur": 3.6
+   },
+   {
+    "name": "beleg",
+    "dur": 4.8
+   },
+   {
+    "name": "elo",
+    "dur": 3.9
+   },
+   {
+    "name": "einstufung",
+    "dur": 7.5
+   },
+   {
+    "name": "sieg",
+    "dur": 6.2
+   },
+   {
+    "name": "schluss",
+    "dur": 4.4
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "POV: Du gewinnst. In deren Halle."
+   ],
+   [
+    3.6,
+    "Heimstärke ist real: Dreiundfünfzig Prozent der Ligaspiele gewinnt das Heimteam."
+   ],
+   [
+    8.4,
+    "Und Elo? Deine Spielstärke als Zahl, aus deinen Spielen."
+   ],
+   [
+    12.35,
+    "Daheim stuft es dich achtundzwanzig bis siebenunddreißig Punkte höher ein, nur für dieses Spiel."
+   ],
+   [
+    17.55,
+    "Es erwartet dann mehr von dir."
+   ],
+   [
+    19.3,
+    "Und wenn du gewinnst? Daheim einundzwanzig, auswärts sechsundzwanzig."
+   ],
+   [
+    23.75,
+    "Schwerer, also fair."
+   ],
+   [
+    26.05,
+    "Und dein letzter Sieg?"
+   ],
+   [
+    27.35,
+    "Steht in deinem Spielerprofil. Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "tap_soft",
+    0.25,
+    2
+   ],
+   [
+    "tap_soft",
+    1.25,
+    1
+   ],
+   [
+    "pop",
+    1.3
+   ],
+   [
+    "whoosh",
+    3.36,
+    0.1
+   ],
+   [
+    "tap_soft",
+    3.75,
+    0
+   ],
+   [
+    "ticks",
+    4.3,
+    5.0
+   ],
+   [
+    "tap_soft",
+    5.9,
+    3
+   ],
+   [
+    "whoosh",
+    8.16,
+    0.1
+   ],
+   [
+    "tap_soft",
+    8.55,
+    0
+   ],
+   [
+    "tap_soft",
+    9.25,
+    1
+   ],
+   [
+    "tap_soft",
+    9.65,
+    2
+   ],
+   [
+    "tap_soft",
+    10.05,
+    3
+   ],
+   [
+    "tap_soft",
+    10.45,
+    4
+   ],
+   [
+    "whoosh",
+    12.06,
+    0.1
+   ],
+   [
+    "tap_soft",
+    12.5,
+    0
+   ],
+   [
+    "pop",
+    13.05
+   ],
+   [
+    "tap",
+    17.5,
+    3
+   ],
+   [
+    "tap_soft",
+    17.5,
+    1
+   ],
+   [
+    "click",
+    18.15
+   ],
+   [
+    "whoosh",
+    19.56,
+    0.1
+   ],
+   [
+    "tap_soft",
+    20.0,
+    0
+   ],
+   [
+    "pop",
+    21.1
+   ],
+   [
+    "pop",
+    22.75
+   ],
+   [
+    "tap",
+    23.75,
+    4
+   ],
+   [
+    "whoosh",
+    25.76,
+    0.1
+   ],
+   [
+    "tap_soft",
+    26.15,
+    0
+   ],
+   [
+    "cta",
+    26.45
+   ],
+   [
+    "tap",
+    27.0,
+    3
+   ]
+  ],
+  "musik": {
+   "grid": 3.1,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.6,
+     "groove"
+    ],
+    [
+     19.8,
+     "lift"
+    ],
+    [
+     26.0,
+     "outro"
+    ]
+   ]
+  },
+  "stimme": [
+   [
+    31.7,
+    35.04,
+    0.1,
+    1.0
+   ],
+   [
+    3.96,
+    9.0,
+    3.6,
+    1.08
+   ],
+   [
+    9.16,
+    13.12,
+    8.4,
+    1.05
+   ],
+   [
+    13.24,
+    18.8,
+    12.35,
+    1.08
+   ],
+   [
+    18.92,
+    20.62,
+    17.55,
+    1.0
+   ],
+   [
+    20.76,
+    25.46,
+    19.3,
+    1.06
+   ],
+   [
+    25.56,
+    27.54,
+    23.75,
+    1.0
+   ],
+   [
+    27.64,
+    28.86,
+    26.05,
+    1.0
+   ],
+   [
+    28.92,
+    31.62,
+    27.35,
+    1.0
+   ]
+  ]
+ },
+ "carousel": {
+  "deck": {
+   "thema": "Heimvorteil im Badminton",
+   "schlagzeile": "Wie viel ELO bist du daheim besser?",
+   "rot": "besser?",
+   "teaser": "Wir haben 1,7 Mio. Ligaspiele nachgerechnet. Schätz, bevor du wischst."
+  },
+  "end": {
+   "frage": "Wie heimstark seid ihr?",
+   "rot": "heimstark",
+   "schick das": "deinem Mannschaftsführer"
+  },
+  "style": "panorama",
+  "source": "Stand 17.12.2026",
+  "slides": [
+   {
+    "type": "stat",
+    "kicker": "Die Antwort",
+    "value": "27–39",
+    "unit": "ELO – je nach *Disziplin*",
+    "label": "So viel bist du daheim besser, gemessen in 1,7 Mio. Ligaspielen."
+   },
+   {
+    "type": "list",
+    "kicker": "Wie kommen wir darauf?",
+    "title": "Gemessen je *Disziplin*",
+    "boards": [
+     {
+      "label": "Disziplin",
+      "rows": [
+       [
+        "Herrendoppel",
+        "39 ELO"
+       ],
+       [
+        "Herreneinzel",
+        "38 ELO"
+       ],
+       [
+        "Damendoppel",
+        "31 ELO"
+       ],
+       [
+        "Mixed",
+        "30 ELO"
+       ],
+       [
+        "Dameneinzel",
+        "27 ELO"
+       ]
+      ]
+     }
+    ],
+    "cap": "Im Schnitt: **35 ELO**"
+   },
+   {
+    "type": "shot",
+    "kicker": "Jeder Punkt: ein Verein",
+    "title": "Und *euer* Verein?",
+    "src": "screens/heimvorteil-punktwolke.png",
+    "maxH": 640,
+    "cap": "1.196 aktive Vereine seit 2022. Ganz oben: TSG Grünstadt, daheim 190 ELO über Erwartung."
+   }
+  ]
+ }
+}

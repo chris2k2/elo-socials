@@ -1,293 +1,286 @@
 {
  "reel": {
-  "theme": "hell",
-  "progress": true,
+  "hyperframes": true,
   "scenes": [
    {
-    "type": "custom",
-    "script": "custom/heimvorteil.js",
-    "name": "heim-countdown",
-    "headline": "Wie viel ELO bist\ndu daheim *besser?*",
-    "zahl": "27–39",
-    "unit": "ELO",
-    "sub1": "",
-    "sub2": "Je nach *Disziplin*",
-    "countAt": 2.2,
-    "step": 0.6,
-    "dur": 7.7,
-    "headSize": 112,
-    "s1At": 0.35,
-    "s2At": 1.2
+    "name": "hook",
+    "dur": 3.6
    },
    {
-    "type": "custom",
-    "script": "custom/heimvorteil.js",
-    "name": "heim-ebenen",
-    "kicker": "Gemessen in ELO",
-    "title": "Heimvorteil je *Disziplin*",
-    "rows": [
-     [
-      "Herrendoppel",
-      39
-     ],
-     [
-      "Herreneinzel",
-      38
-     ],
-     [
-      "Damendoppel",
-      31
-     ],
-     [
-      "Mixed",
-      30
-     ],
-     [
-      "Dameneinzel",
-      27
-     ]
-    ],
-    "avg": 35,
-    "start": 0.5,
-    "step": 0.3,
-    "avgAt": 3.9,
-    "cap1At": 4.0,
-    "cap2At": 7.85,
-    "cap1": "Herren **38 bis 39 ELO**\nDamen und Mixed **27 bis 31**",
-    "cap2": "Im Schnitt: *35 ELO*",
-    "dur": 10.6,
-    "foot": "ELO-Aufschlag, der die Heimsiege erklärt. 1,7 Mio. Ligaspiele seit 2015.",
-    "lo": 0,
-    "hi": 45,
-    "unit": "ELO",
-    "zeroLabel": "0 = kein Vorteil",
-    "rh": 104,
-    "labSize": 44,
-    "valSize": 58,
-    "lab": 290,
-    "barW": 400
+    "name": "beleg",
+    "dur": 4.8
    },
    {
-    "type": "custom",
-    "script": "custom/heimvorteil.js",
-    "name": "heim-trichter",
-    "kicker": "Jeder Punkt: ein Verein",
-    "title": "Und je *Verein?*",
-    "foot": "Heimstärke über ELO-Erwartung, in ELO umgerechnet. 1.196 aktive Vereine, mind. 100 Heimspiele seit 01/2022.",
-    "top": {
-     "name": "TSG Grünstadt",
-     "dev": 190
-    },
-    "note": "87 von 107 gewonnen, erwartet: 65 %",
-    "dotAt": 0.7,
-    "dotDur": 2.0,
-    "hlAt": 3.7,
-    "resAt": 4.1,
-    "dur": 9.4,
-    "vr": 250,
-    "yticks": [
-     200,
-     0,
-     -200
-    ],
-    "devInt": true,
-    "resText": "**ELO** über Erwartung\nbei Heimspielen"
+    "name": "elo",
+    "dur": 3.9
    },
    {
-    "type": "outro",
-    "headline": "Wie *heimstark* seid ihr?",
-    "path": "Vereinsseite → *Statistik*",
-    "pathAt": 0.3,
+    "name": "einstufung",
+    "dur": 7.5
+   },
+   {
+    "name": "sieg",
+    "dur": 6.2
+   },
+   {
+    "name": "schluss",
     "dur": 4.4
    }
   ],
   "sprechtext": [
    [
     0.1,
-    "Wie viel Elo bist du daheim besser?"
+    "Gleicher Sieg, auswärts mehr Elo-Punkte. Fair?"
    ],
    [
-    3.95,
-    "Siebenundzwanzig bis neununddreißig."
+    3.6,
+    "Heimstärke ist real: Dreiundfünfzig Prozent der Ligaspiele gewinnt das Heimteam."
    ],
    [
-    6.15,
-    "Je nachdem, was du spielst."
+    8.4,
+    "Und Elo? Deine Spielstärke als Zahl, aus deinen Spielen."
    ],
    [
-    8.0,
-    "Im Herrendoppel und Herreneinzel am meisten."
+    12.35,
+    "Daheim stuft es dich achtundzwanzig bis siebenunddreißig Punkte höher ein, nur für dieses Spiel."
    ],
    [
-    11.75,
-    "Bei Damen und im Mixed etwas weniger."
+    17.55,
+    "Es erwartet dann mehr von dir."
    ],
    [
-    15.55,
-    "Im Schnitt also fünfunddreißig Elo."
+    19.3,
+    "Und wenn du gewinnst? Daheim einundzwanzig, auswärts sechsundzwanzig."
    ],
    [
-    18.35,
-    "Und wie unterscheidet sich das je Verein?"
+    23.75,
+    "Schwerer, also fair."
    ],
    [
-    21.6,
-    "Ganz oben: TSG Grünstadt. Daheim hundertneunzig Elo über Erwartung."
+    26.05,
+    "Und dein letzter Sieg?"
    ],
    [
-    27.9,
-    "Wie heimstark seid ihr? Schaut nach. Link in Bio."
+    27.35,
+    "Steht in deinem Spielerprofil. Link in Bio."
    ]
   ],
   "sfx": [
    [
     "hook",
-    0.0,
+    0,
     0.15
    ],
    [
-    "tap",
-    2.2,
-    0
-   ],
-   [
-    "tap",
-    2.8,
-    1
-   ],
-   [
-    "tap",
-    3.4,
+    "tap_soft",
+    0.8,
     2
    ],
    [
+    "tap_soft",
+    1.5,
+    1
+   ],
+   [
     "pop",
-    4.0
+    2.05
+   ],
+   [
+    "whoosh",
+    3.36,
+    0.1
    ],
    [
     "tap_soft",
-    4.35,
+    3.75,
+    0
+   ],
+   [
+    "ticks",
+    4.3,
+    5.0
+   ],
+   [
+    "tap_soft",
+    5.9,
+    3
+   ],
+   [
+    "whoosh",
+    8.16,
+    0.1
+   ],
+   [
+    "tap_soft",
+    8.55,
+    0
+   ],
+   [
+    "tap_soft",
+    9.25,
+    1
+   ],
+   [
+    "tap_soft",
+    9.65,
+    2
+   ],
+   [
+    "tap_soft",
+    10.05,
     3
    ],
    [
     "tap_soft",
-    5.2,
-    2
+    10.45,
+    4
    ],
    [
     "whoosh",
-    7.42,
+    12.06,
     0.1
    ],
    [
-    "ticks",
-    8.2,
-    10.1
+    "tap_soft",
+    12.5,
+    0
    ],
    [
     "pop",
-    11.6
+    13.05
+   ],
+   [
+    "tap",
+    17.5,
+    3
    ],
    [
     "tap_soft",
-    11.7,
+    17.5,
     1
    ],
    [
-    "tap_soft",
-    15.5,
-    2
+    "click",
+    18.15
    ],
    [
     "whoosh",
-    18.02,
+    19.56,
     0.1
    ],
    [
-    "swell",
-    19.0,
-    2.0
+    "tap_soft",
+    20.0,
+    0
    ],
    [
     "pop",
-    22.0
+    21.1
    ],
    [
-    "tap_soft",
-    22.4,
-    1
+    "pop",
+    22.75
    ],
    [
-    "ticks",
-    22.3,
-    23.3
+    "tap",
+    23.75,
+    4
    ],
    [
     "whoosh",
-    27.42,
+    25.76,
     0.1
    ],
    [
     "tap_soft",
-    28.2,
-    1
-   ],
-   [
-    "end",
-    28.2,
-    69
+    26.15,
+    0
    ],
    [
     "cta",
-    28.5
+    26.45
+   ],
+   [
+    "tap",
+    27.0,
+    3
    ]
   ],
+  "musik": {
+   "grid": 3.1,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.6,
+     "groove"
+    ],
+    [
+     19.8,
+     "lift"
+    ],
+    [
+     26.0,
+     "outro"
+    ]
+   ]
+  },
   "stimme": [
    [
-    0.9,
-    2.7,
-    0.1
+    0.0,
+    3.76,
+    0.1,
+    1.1
    ],
    [
-    58.78,
-    60.96,
-    3.95
+    3.96,
+    9.0,
+    3.6,
+    1.08
    ],
    [
-    61.44,
-    63.01,
-    6.15
+    9.16,
+    13.12,
+    8.4,
+    1.05
    ],
    [
-    63.52,
-    66.17,
-    8.0
+    13.24,
+    18.8,
+    12.35,
+    1.08
    ],
    [
-    66.63,
-    68.93,
-    11.75
+    18.92,
+    20.62,
+    17.55,
+    1.0
    ],
    [
-    53.04,
-    55.22,
-    15.55
+    20.76,
+    25.46,
+    19.3,
+    1.06
    ],
    [
-    55.69,
-    58.07,
-    18.35
+    25.56,
+    27.54,
+    23.75,
+    1.0
    ],
    [
-    38.82,
-    45.45,
-    21.6,
-    1.15
+    27.64,
+    28.86,
+    26.05,
+    1.0
    ],
    [
-    22.7,
-    26.04,
-    27.9
+    28.92,
+    31.62,
+    27.35,
+    1.0
    ]
   ]
  },

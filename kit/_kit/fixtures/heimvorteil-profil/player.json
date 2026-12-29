@@ -1,0 +1,41 @@
+{
+ "name": "Dein Name",
+ "id": "id-0001",
+ "sex": "M",
+ "currentClub": {
+  "id": "id-club",
+  "name": "Dein Verein"
+ },
+ "lastLeague": "",
+ "ratingSingles": 1617,
+ "phiRdSingles": 60,
+ "lockedSingles": false,
+ "matches": [
+  {
+   "id": "id-m1",
+   "sortIndex": 1,
+   "date": "2026-12-05T10:00:00",
+   "discipline": "MS",
+   "result": "17-21 18-21",
+   "resultSummary": "AWAY_2_SET",
+   "team1": {
+    "player1Name": "Dein Gegner",
+    "player1Id": "id-0002",
+    "player1OldRating": 1562,
+    "player1NewRating": 1540
+   },
+   "team2": {
+    "player1Name": "Dein Name",
+    "player1Id": "id-0001",
+    "player1OldRating": 1591,
+    "player1NewRating": 1617
+   }
+  }
+ ],
+ "ratingDoubles": 1500,
+ "phiRdDoubles": 60,
+ "lockedDoubles": true,
+ "ratingMixed": 1500,
+ "phiRdMixed": 60,
+ "lockedMixed": true
+}
