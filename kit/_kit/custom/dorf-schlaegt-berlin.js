@@ -1,7 +1,7 @@
 window.ELO_CUSTOM = window.ELO_CUSTOM || {};
 document.write('<script src="custom/vereinsranking-daten.js"><\/script>');
 // Dorf schlägt Berlin (Reel 2026-12-28-dorf-schlaegt-berlin): vr-dorf (Hook: Dorfpunkt schlägt Stadtkreis aus dem Bild, flächentreu), vr-fahrt (Fahrt
-// durch alle 684 Vereine mit Halt bei den Städten, Auflösung Dorf, zurück durch alle Vereine).
+// durch alle Vereine mit Halt bei den Städten, Auflösung Dorf, zurück durch alle Vereine).
 (function () {
   const RED = '#BD2650', NAVY = '#000037', ROSA = '#FCE8E8', C = window.ELO_CUSTOM, md = s => ELO.md(s), esc = s => ELO.esc(s), P = (...a) => ELO.p(...a);
   const mk = h => { const el = document.createElement('div'); el.className = 'scene'; el.innerHTML = h; return el; };

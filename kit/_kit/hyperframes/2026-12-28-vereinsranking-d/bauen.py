@@ -6,13 +6,16 @@ K=os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))+'
 raw=open(K+'custom/vereinsranking-daten.js',encoding='utf8').read()
 D=json.loads(raw[raw.index('=')+1:].strip().rstrip(';'))
 RED,NAVY,MUT='#BD2650','#000037','#6A6A78'
-N=18;RH=42;SP=412;X=[18,450];AT=2.8;TAKT=.88;A,B,C,END=19.52,23.92,30.12,34.92
+SP=412;X=[18,450];AT=2.8;TAKT=.88;A,B,C,END=19.52,23.92,30.12,34.92
 R=[dict(n=re.sub(r'\s*/\s*','/',re.sub(r'/$','',d[0])),r=i+1) for i,d in enumerate(D)]
 def key(x):
     x=''.join(c for c in unicodedata.normalize('NFKD',x) if not 0x300<=ord(c)<=0x36f)
     return re.sub(r'^1\.\s*','1. ',x).lower()
 S=sorted(R,key=lambda a:key(a['n']))
-pages=[R[:36]]+[S[i:i+36] for i in range(0,len(S),36)]
+# Zeilen je Spalte so waehlen, dass die Liste immer auf 19 Seiten passt (Zeiten und Ton bleiben gleich)
+N=max(18,-(-len(S)//38)); RH=756/N; Z=2*N
+assert N<=21, 'Zu viele Vereine fuer 19 Seiten: Zeiten und Ton anpassen'
+pages=[R[:Z]]+[S[i:i+Z] for i in range(0,len(S),Z)]
 SA=json.load(open(K+'specs/2026-12-28-vereinsranking.json',encoding='utf8'))['reel']['scenes']
 ANZ,CAP=SA[0]['anzahl'],SA[0]['cap']
 GR=int(re.search(r"d\.r > (\d+) \? '",open(K+'custom/vereinsranking.js',encoding='utf8').read())[1])
@@ -86,7 +89,7 @@ html,body{{width:1080px;height:1920px}}
  <div class="top"><div id="h0" class="bc" style="font-size:102px;line-height:.96">{line('Wo steht dein','<span class="acc">Badminton-Verein?</span>')}</div>
  <div id="h1"><div class="bc" style="font-size:73px;line-height:1">{line('Halt an bei <span class="acc">deinem Verein!</span>')}</div>{labels}</div></div>
  <div id="pad"><div class="st" id="st3" style="left:36px;width:816px;top:868px"></div><div class="st" id="st2" style="left:24px;width:840px;top:857px"></div><div class="st" id="st1" style="left:12px;width:864px;top:846px"></div>
- {sheets}<div id="bar" class="bc"><span>Platz nach Spielstärke</span><div id="kr"><span id="k0">Platz 1 bis 36</span><span id="k1">{ANZ}</span></div></div></div>
+ {sheets}<div id="bar" class="bc"><span>Platz nach Spielstärke</span><div id="kr"><span id="k0">Platz 1 bis {Z}</span><span id="k1">{ANZ}</span></div></div></div>
  <div id="cap">{CAP}</div>
 </section>
 
@@ -122,7 +125,7 @@ const zeilen=(s,t)=>tl.fromTo(s+' .ti .li',{{yPercent:110}},{{yPercent:0,duratio
 
 // 1 Hook: Block steht ab Bild 0; rote Markierung mit Kometenschweif laeuft Platz 1 bis 36 ab
 tl.fromTo('#pad',{{rotationX:9,scale:.985}},{{rotationX:0,scale:1,duration:.9,ease:'power2.out'}},0);
-q('#p0 .r').forEach((r,k)=>{{const t=.3+k*2.2/36,e=r.children;gsap.set(r,{{transformOrigin:k<18?'100% 50%':'0% 50%'}});
+q('#p0 .r').forEach((r,k)=>{{const t=.3+k*2.2/{Z},e=r.children;gsap.set(r,{{transformOrigin:k<{N}?'100% 50%':'0% 50%'}});
  tl.set(r,{{backgroundColor:'{RED}'}},t).set(e[0],{{color:'#fff'}},t).set(e[1],{{color:'#fff'}},t)
  .to(r,{{backgroundColor:'rgba(189,38,80,0)',duration:.1,ease:'none'}},t+.061).to(e[0],{{color:'{NAVY}',duration:.04}},t+.09).to(e[1],{{color:'{RED}',duration:.04}},t+.09);}});
 tl.set('#h0',{{visibility:'hidden'}},AT);

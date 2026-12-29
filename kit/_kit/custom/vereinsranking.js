@@ -1,6 +1,6 @@
 window.ELO_CUSTOM = window.ELO_CUSTOM || {};
 if (!window.VEREINSRANKING) document.write('<script src="custom/vereinsranking-daten.js"><\/script>');
-// Vereinsranking (Reel 2026-12-28-vereinsranking): vr-liste (Hook mit Platz 1 bis 36, dann alle Vereine von A bis Z, Seite für Seite),
+// Vereinsranking (Reel 2026-12-28-vereinsranking): vr-liste (Hook mit Platz 1 bis 2N, dann alle Vereine von A bis Z, Seite für Seite),
 // vr-seite (echte Suche der Startseite wird getippt, echte Vereinsseite erscheint, Rang wird eingekreist), vr-wer (10 Herren + 5 Damen).
 (function () {
   const RED = '#BD2650', NAVY = '#000037', MUT = '#707080', PINK = '#FCE8E8';
@@ -8,8 +8,8 @@ if (!window.VEREINSRANKING) document.write('<script src="custom/vereinsranking-d
   const mk = (h, c = '') => { const el = document.createElement('div'); el.className = 'scene ' + c; el.innerHTML = h; return el; };
   const fade = (e, t, a, d = 0.3) => { const k = ELO.clamp(ELO.p(t, a, a + d)); e.style.opacity = k; e.style.transform = `translateY(${(1 - ELO.out(k)) * 26}px)`; };
 
-  // Seite 0 (Hook): Platz 1 bis 36 in Rangfolge, eine rote Markierung läuft von lauf[0] bis lauf[1] Platz für Platz nach unten.
-  // Ab blaettern.at: alle Vereine von A bis Z, 36 je Seite (zwei Spalten), alle takt Sekunden die nächste. Darüber groß, was gerade zu sehen ist, und was gleich kommt.
+  // Seite 0 (Hook): Platz 1 bis 2N in Rangfolge, eine rote Markierung läuft von lauf[0] bis lauf[1] Platz für Platz nach unten.
+  // Ab blaettern.at: alle Vereine von A bis Z, 2N je Seite (zwei Spalten), alle takt Sekunden die nächste. Darüber groß, was gerade zu sehen ist, und was gleich kommt.
   // Plätze über 600 stehen als „600+“ da (niemanden bloßstellen).
   // auftakt (Trial-Varianten): ersetzt die Rangliste im Hook. {balken: [[Verein, ELO], …]} = Stärkebalken mit „Dein Verein ?“ (null = eigene Zeile),
   // {felder: [Text, …], at: [t, …]} = Tippfelder, die Markierung springt zu den Zeiten at der Reihe nach weiter.
@@ -17,7 +17,8 @@ if (!window.VEREINSRANKING) document.write('<script src="custom/vereinsranking-d
     ? a.balken.map(b => `<div class="${b ? '' : 'ich'}" style="${b ? '' : `background:${PINK};border-radius:18px;margin:0 -16px;padding:12px 16px 16px`}"><div class="bc" style="font-size:${b ? 42 : 58}px;line-height:1.1;color:${b ? NAVY : RED}">${b ? esc(b[0]) : 'Dein Verein'}</div><div style="margin-top:6px;display:flex;align-items:center;gap:20px"><i class="ba" style="display:block;height:${b ? 36 : 64}px;border-radius:10px;background:${b ? NAVY : RED};width:${b ? 100 * b[1] / 3000 : 60}%"></i>${b ? '' : `<b class="bc" style="font-size:86px;line-height:.75;color:${RED}">?</b>`}</div></div>`).join('')
     : a.felder.map(f => `<div class="fe bc" style="height:176px;border-radius:22px;border:4px solid var(--line);display:flex;align-items:center;padding:0 44px;font-size:84px;line-height:1">${esc(f)}</div>`).join('')) + '</div>';
   C['vr-liste'] = s => {
-    const N = 18, RH = 42, SP = 412, B = s.blaettern, X = [18, 450], bc = `font-family:'Barlow Semi Condensed'`;
+    const N = Math.max(18, Math.ceil(window.VEREINSRANKING.length / 38)), RH = 756 / N, SP = 412,   // immer 19 Seiten A bis Z, sonst fehlt das Ende
+      B = s.blaettern, X = [18, 450], bc = `font-family:'Barlow Semi Condensed'`;
     const key = x => x.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/^1\.\s*/, '1. ').toLowerCase();
     const R = window.VEREINSRANKING.map((d, i) => ({n: d[0].replace(/\/$/, '').replace(/\s*\/\s*/g, '/'), r: i + 1})), D = [...R].sort((a, b) => key(a.n) < key(b.n) ? -1 : 1);
     const kurz = x => { const w = x.split(' ')[0]; return /^\d/.test(w) ? '1.' : w.length > 3 ? w[0].toUpperCase() : w; };
@@ -44,7 +45,7 @@ q('.gl').textContent = n && n + 1 < seiten.length ? 'gleich: ' + ab(n + 1) : '';
         if (s.auftakt.balken) q('.ich .ba').style.width = 60 + 24 * Math.sin(t * 3.4) + '%';
         else el.querySelectorAll('.fe').forEach((f, i) => { const on = i === s.auftakt.at.filter(a => t >= a).length - 1; f.style.background = on ? RED : '#fff'; f.style.color = on ? '#fff' : NAVY; f.style.borderColor = on ? RED : ''; }); }
       const m = n || t < s.lauf[0] ? -1 : Math.min(2 * N - 1, Math.floor(ELO.p(t, s.lauf[0], s.lauf[1]) * 2 * N));
-      rs.forEach((r, k) => { const d = S[k], on = k === m, p = d.r > 600 ? '600+' : String(d.r), e = r.children[0]; e.textContent = d.n; r.children[1].textContent = p;
+      rs.forEach((r, k) => { const d = S[k]; r.style.visibility = d ? 'visible' : 'hidden'; if (!d) return; const on = k === m, p = d.r > 600 ? '600+' : String(d.r), e = r.children[0]; e.textContent = d.n; r.children[1].textContent = p;
         const f = Math.min(1, (SP - 20 - (p.length > 3 ? 72 : 58)) / w34(d.n)), h = Math.max(f, Math.min(1, f / .8));   // lange Namen erst schmaler (bis 80 %), dann kleiner
         e.style.fontSize = 34 * h + 'px'; e.style.transform = `scaleX(${f / h})`;
         r.style.background = on ? RED : 'transparent'; e.style.color = on ? '#fff' : NAVY; r.children[1].style.color = on ? '#fff' : RED; });
