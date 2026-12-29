@@ -59,7 +59,7 @@
 | 2026-12-06 | 2026-12-08-vereinsstatistik | geplant: Karussell 09.12.2026, 10:30 (zum Feedback-Reel), Doppel-Reel 29.12.2026 | Karussell: Instagram, Facebook · Reel: Instagram, Facebook, YouTube |
 | 2026-12-06 | 2026-12-08-festung | geplant für 14.12.2026, 18:00 | Instagram, Facebook, YouTube |
 | 2026-12-06 | 2026-12-08-feedback | geplant für 07.12.2026, 18:00 | Instagram, Facebook, YouTube |
-| 2026-12-07 | 2026-12-29-wrapped | Badminton ELO Wrapped 2026 (Jahresrückblick) | Wrapped-Look statt ELO-Design, Reel ohne Stimme mit Musik, 37,6 s; Karussell 7 Folien; Zahlen aktualisiert, Datenstand 21.12.2026 |
+| 2026-12-07 | 2026-12-29-wrapped | Badminton ELO Wrapped 2026 (Jahresrückblick) | Wrapped-Look statt ELO-Design, Reel ohne Stimme mit Musik, 37,6 s; Karussell 7 Folien; Zahlen aktualisiert, Datenstand 29.12.2026 (Hook 22 Millionen, Comeback-Quote ohne Best-of-5) |
 | 2026-12-07 | 2026-12-29-wrapped-reel | geplant für 29.12.2026, 16:00 | Instagram, Facebook, YouTube |
 | 2026-12-07 | 2026-12-29-wrapped-carousel | geplant für 30.12.2026, 16:00 | Instagram, Facebook |
 | 2026-12-08 | 2026-12-15-bis15-ausrede | Neu berechnet: Bis 15 ist keine Ausrede (Gegenthese zu „bis 15 ist Lotterie“) | POC, Computerstimme. Athena 08.12.2026: 69.150 Erwachsenen-Turnierspiele seit 08/2025 ohne Jugend/Hobby/Walkover (12.644 bis 15). Favorit gewinnt bis 15/21: 59,0/58,3, 74,4/74,3, 87,4/88,6, 94,1/95,6, 98,1/98,4; standardisiert −0,1 Pp. Knappe Sätze (≤2 Pkt) bei 80–90 %: 19/14 %. Ersetzt 2026-12-01-aussenseiter (in Metricool auf Entwurf gesetzt, Effekt kam vor allem aus Jugendturnieren). |

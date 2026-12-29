@@ -11,15 +11,14 @@
     "i": 0,
     "n": 8,
     "dur": 3.8,
-    "kicker": "Das Badminton-Jahr 2026",
-    "headline": "21 *Millionen* Ballwechsel.",
+    "headline": "22 *Millionen* Ballwechsel.",
     "size": 136,
-    "count": 21444250,
+    "count": 22033006,
     "countAt": 1.9,
     "countDur": 0.4,
-    "countLabel": "um genau zu sein.",
+    "countLabel": "im Jahr 2026, um genau zu sein.",
     "headCount": {
-     "to": 21,
+     "to": 22,
      "at": 0.0,
      "dur": 1.6
     },
@@ -37,11 +36,11 @@
     "step": 0.6,
     "rows": [
      [
-      294170,
+      301825,
       "Matches"
      ],
      [
-      49833,
+      50111,
       "Spieler:innen"
      ],
      [
@@ -63,17 +62,17 @@
     "blocks": [
      {
       "pre": "Die Hälfte von euch spielte",
-      "big": "10",
+      "big": "11",
       "size": 210,
       "post": "Matches oder weniger.",
       "at": 0.15
      },
      {
       "pre": "Der Fleißigste spielte",
-      "big": "232",
+      "big": "238",
       "size": 260,
-      "countTo": 232,
-      "post": "Matches an 48 Spieltagen.\nBis zu *12* an einem Tag.",
+      "countTo": 238,
+      "post": "Matches an 51 Spieltagen.\nBis zu *12* an einem Tag.",
       "at": 2.2
      }
     ]
@@ -86,8 +85,8 @@
     "i": 3,
     "n": 8,
     "dur": 4.6,
-    "l1": "Jedes *vierte* Match (24,6 %) ging in den dritten Satz.",
-    "l2": "Fast jedes zweite davon (48,9 %):",
+    "l1": "Jedes *vierte* Match (24,8 %) ging in den dritten Satz.",
+    "l2": "Mehr als jedes zweite davon (51,1 %):",
     "l2At": 2.1,
     "big": "ein Comeback."
    },
@@ -119,7 +118,7 @@
     ],
     "setAt": 1.0,
     "setStep": 0.8,
-    "sub": "Nur *191* Sätze endeten 2026 mit 30:29.",
+    "sub": "Nur *198* Sätze endeten 2026 mit 30:29.",
     "subAt": 3.4
    },
    {
@@ -199,8 +198,7 @@
     "n": 8,
     "dur": 3.2,
     "headline": "Auf ein *starkes* 2027!",
-    "kicker": "Danke für 2026.",
-    "sub": "Wir sehen uns auf dem Feld.",
+    "sub": "Danke für 2026.\nWir sehen uns auf dem Feld.",
     "subAt": 0.8,
     "size": 140,
     "btnAt": 1.7,
@@ -436,27 +434,22 @@
    ],
    [
     "whoosh",
-    34.27,
+    34.45,
     0.12
    ],
    [
-    "end",
-    34.8,
-    69
+    "tap_soft",
+    35.23,
+    0
    ],
    [
     "tap_soft",
-    35.7,
-    1
+    35.75,
+    2
    ],
    [
     "cta",
-    36.1
-   ],
-   [
-    "end",
-    36.4,
-    76
+    36.15
    ]
   ],
   "musik": {
@@ -484,7 +477,7 @@
  },
  "carousel": {
   "wrapped": {
-   "source": "Datenstand 21.12.2026 · Namen anonymisiert",
+   "source": "Datenstand 29.12.2026 · Namen anonymisiert",
    "slides": [
     {
      "kind": "deck",
@@ -492,7 +485,7 @@
      "top": 260,
      "thema": "Jahresrückblick 2026",
      "schlagzeile": "Das war dein *Badminton-Jahr.*",
-     "teaser": "21 Millionen Ballwechsel, jedes vierte Match im dritten Satz, eine riesige Überraschung.",
+     "teaser": "22 Millionen Ballwechsel, jedes vierte Match im dritten Satz, eine riesige Überraschung.",
      "size": 128
     },
     {
@@ -502,16 +495,16 @@
      "title": "Das Badminton-Jahr in Zahlen",
      "rows": [
       [
-       "21.444.250",
+       "22.033.006",
        "Ballwechsel",
        120
       ],
       [
-       "294.170",
+       "301.825",
        "Matches"
       ],
       [
-       "49.833",
+       "50.111",
        "Spieler:innen"
       ],
       [
@@ -527,15 +520,15 @@
      "blocks": [
       {
        "pre": "Die Hälfte von euch spielte",
-       "big": "10",
+       "big": "11",
        "size": 200,
        "post": "Matches oder weniger."
       },
       {
        "pre": "Der Fleißigste spielte",
-       "big": "232",
+       "big": "238",
        "size": 250,
-       "post": "Matches an 48 Spieltagen.\nBis zu *12* an einem Tag."
+       "post": "Matches an 51 Spieltagen.\nBis zu *12* an einem Tag."
       }
      ]
     },
@@ -543,8 +536,8 @@
      "kind": "drei",
      "look": "drei",
      "top": 280,
-     "l1": "Jedes *vierte* Match (24,6 %) ging in den dritten Satz.",
-     "l2": "Fast jedes zweite davon (48,9 %):",
+     "l1": "Jedes *vierte* Match (24,8 %) ging in den dritten Satz.",
+     "l2": "Mehr als jedes zweite davon (51,1 %):",
      "big": "ein Comeback."
     },
     {
@@ -569,7 +562,7 @@
        "29"
       ]
      ],
-     "sub": "Nur *191* Sätze endeten 2026 mit 30:29."
+     "sub": "Nur *198* Sätze endeten 2026 mit 30:29."
     },
     {
      "kind": "match",
@@ -612,9 +605,8 @@
      "kind": "ende",
      "look": "ende",
      "top": 280,
-     "kicker": "Danke für 2026.",
      "headline": "Auf ein *starkes* 2027!",
-     "sub": "Wir sehen uns auf dem Feld.",
+     "sub": "Danke für 2026.\nWir sehen uns auf dem Feld.",
      "url": "badminton-elo.de"
     }
    ]

@@ -48,7 +48,7 @@ def slide(f, i, n, source):
             (f'<div style="margin-top:18px">' + ''.join(f'<div class="lab" style="font-size:{f.get("itemSize",44)}px;line-height:1.16">{M(x)}</div>' for x in f['items']) + '</div>' if f.get('items') else '') + \
             card(f, a2) + f'<div class="lab" style="font-size:48px;line-height:1.12;margin-top:38px">{M(f["sub"])}</div>'
     elif k == 'ende':
-        body = f'''<div class="lab" style="font-size:56px">{M(f['kicker'])}</div><div class="blk" style="font-size:150px;margin-top:26px">{M(f['headline'])}</div>
+        body = f'''<div class="lab" style="font-size:56px">{M(f.get('kicker',''))}</div><div class="blk" style="font-size:150px;margin-top:26px">{M(f['headline'])}</div>
           <div class="lab" style="font-size:56px;margin-top:50px">{M(f['sub'])}</div>
           <div class="lab" style="font-size:66px;font-weight:800;margin-top:90px">{html.escape(f['url'])}</div>
           <div class="lab" style="margin-top:30px;display:inline-flex;gap:18px;background:{C['plum']};color:{C['lime']};border-radius:999px;padding:30px 48px;font-size:44px;font-weight:800">Link in Bio <span>→</span></div>'''
