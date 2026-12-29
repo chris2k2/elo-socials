@@ -71,7 +71,7 @@ def main():
 
     with sync_playwright() as pw:
         b = pw.chromium.launch()
-        pg = b.new_page(viewport={"width": a.width, "height": a.height}, device_scale_factor=a.scale)
+        pg = b.new_page(viewport={"width": a.width, "height": a.height}, device_scale_factor=a.scale, locale="de-DE")
         pg.route("**/*", lambda r: api(r) if "amazonaws.com" in r.request.url or "kinde" in r.request.url
                  else (r.continue_() if r.request.url.startswith(f"http://127.0.0.1:{port}") or "fonts" in r.request.url else r.abort()))
         pg.goto(f"http://127.0.0.1:{port}{a.route}", wait_until="networkidle")

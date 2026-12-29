@@ -1,0 +1,142 @@
+{
+ "reel": {
+  "hyperframes": true,
+  "scenes": [
+   {
+    "name": "hook",
+    "dur": 5.6
+   },
+   {
+    "name": "tipps",
+    "dur": 16.2
+   },
+   {
+    "name": "schluss",
+    "dur": 4.2
+   }
+  ],
+  "sprechtext": [
+   [
+    0.1,
+    "Die spannendste Liga ist nicht die Bundesliga."
+   ],
+   [
+    3.05,
+    "Sondern deine. Spiel sie selbst durch!"
+   ],
+   [
+    5.7,
+    "Die Bayernliga Nord: zweiundneunzig Prozent für Niederndorf. Schon entschieden?"
+   ],
+   [
+    10.2,
+    "Tipp auf Sieg für Erlangen: Sofort sind es siebenundzwanzig."
+   ],
+   [
+    14.0,
+    "Und jetzt patzt Niederndorf noch einmal: achtundvierzig!"
+   ],
+   [
+    17.9,
+    "Jeder Tipp rechnet die ganze Restsaison neu: fünftausend Mal."
+   ],
+   [
+    21.9,
+    "Welches Spiel dreht deine Liga? Spiel sie durch: Link in Bio."
+   ]
+  ],
+  "sfx": [
+   [
+    "hook",
+    0,
+    0.15
+   ],
+   [
+    "tap",
+    0.75,
+    1
+   ],
+   [
+    "pop",
+    3.05
+   ],
+   [
+    "whoosh",
+    5.44,
+    0.1
+   ],
+   [
+    "ticks",
+    6.0,
+    7.0
+   ],
+   [
+    "tap_soft",
+    10.13,
+    1
+   ],
+   [
+    "click",
+    11.05
+   ],
+   [
+    "ticks",
+    11.15,
+    12.05
+   ],
+   [
+    "tap_soft",
+    13.93,
+    2
+   ],
+   [
+    "click",
+    14.85
+   ],
+   [
+    "ticks",
+    14.95,
+    15.85
+   ],
+   [
+    "pop",
+    17.85
+   ],
+   [
+    "whoosh",
+    21.64,
+    0.1
+   ],
+   [
+    "tap_soft",
+    22.25,
+    0
+   ],
+   [
+    "cta",
+    22.45
+   ]
+  ],
+  "musik": {
+   "grid": 3.0,
+   "abschnitte": [
+    [
+     0,
+     "intro"
+    ],
+    [
+     3.0,
+     "groove"
+    ],
+    [
+     10.1,
+     "lift"
+    ],
+    [
+     21.8,
+     "outro"
+    ]
+   ]
+  }
+ }
+}
