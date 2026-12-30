@@ -14,7 +14,6 @@ insta/
                             Karussell und Reel werden immer beide erzeugt, liegen aber in zwei eigenen Ordnern,
                             damit Chris sie unverändert kopieren kann. In diese zwei Ordner kommt nichts anderes.
                             Alte Ordner umstellen: _kit/ordner_aufteilen.bat (Doppelklick auf Chris' Rechner).
-  overview.md             Liste aller erzeugten Beiträge (Datum | Slug | Thema | Anmerkungen)
   CLAUDE.md               diese Anleitung
   _kit/                   Templates, Skripte, Fonts, Specs, Screenshots, Fixtures
   0.md … 10.md            alte Prompt-Dateien (nur noch Archiv, nicht mehr bearbeiten)
@@ -57,7 +56,7 @@ Will der Nutzer ausdrücklich über eine Grenze hinaus („trotzdem!“), das Fe
 
 ## Ablauf im Chat
 
-1. **Kit holen.** Im Chat (Standard): `add_repo` chris2k2/elo-socials (access `push`), `git clone --depth 1 https://github.com/chris2k2/elo-socials /home/claude/elo-socials`, dann in `/home/claude/elo-socials/kit/` arbeiten (dieses Verzeichnis = Kit-Wurzel mit `CLAUDE.md`, `overview.md`, `_kit/`). Alternativ, wenn Chris' Rechner verbunden ist: Ordner `C:\Users\xbox\Desktop\ELO\insta` per `device_stage_files` holen.
+1. **Kit holen.** Im Chat (Standard): `add_repo` chris2k2/elo-socials (access `push`), `git clone --depth 1 https://github.com/chris2k2/elo-socials /home/claude/elo-socials`, dann in `/home/claude/elo-socials/kit/` arbeiten (dieses Verzeichnis = Kit-Wurzel mit `CLAUDE.md`, `_kit/`). Alternativ, wenn Chris' Rechner verbunden ist: Ordner `C:\Users\xbox\Desktop\ELO\insta` per `device_stage_files` holen.
 2. **Auftrag verstehen.** Was soll beworben/erklärt werden, für wen? Bei Features im Repo `elo-frontend` nachsehen, was es wirklich kann (und ob es PRO ist).
 3. **Alle Werte abfragen.** Einen vollständigen Vorschlag machen und bestätigen lassen – nichts davon still selbst festlegen:
    - die festen Felder (Thema, Schlagzeile, Rot, Teaser, Frage, Rot, Schick das) – mit Vorschlägen, die die Grenzen einhalten;
@@ -80,7 +79,7 @@ Will der Nutzer ausdrücklich über eine Grenze hinaus („trotzdem!“), das Fe
 7b. **Beschreibung (Pflicht):** `output/<slug>-carousel/beschreibung.txt` schreiben – ein Text, der für Karussell und Reel passt – und mit `python3 _kit/ablegen.py <slug>` nach `output/<slug>-reel/` spiegeln (die neuere Fassung gewinnt). Aufbau: Hook-Zeile (Schlagzeile oder Reel-Hook), 2–4 kurze Sätze mit den geprüften Zahlen aus dem Beitrag (nichts Neues erfinden), dann die Frage der Endfolie + „Schick das <Feld>.“, dann „👉 Link in Bio“, zum Schluss 5–6 Hashtags (`#badminton #badmintondeutschland #badmintonliga #elo #badmintonelo` + eins zum Thema). Höchstens ein, zwei Emojis, keine Gedankenstriche (–/—), du-Form. Datei als UTF-8 mit BOM und Windows-Zeilenenden speichern, damit sie im Editor sauber aufgeht.
 7c. **Story-Bild (Pflicht für jedes Reel, auch jede Trial-Variante):** `python3 _kit/story.py <slug>` → `output/<slug>-story/story.png` (1080×1920). Feste Vorlage `_kit/story.html` („New reel dropped“, Entwurf A „Dropshot“, Chris 25.12.2026), nur das Titelbild wechselt: Frame bei 1 s, mit `--t` ein anderer Zeitpunkt, mit `--bild` ein fertiges Titelbild. Bild ansehen: Hook vollständig lesbar, nichts Wichtiges abgeschnitten (sonst `--y`). Gepostet wird sie 1 Stunde nach dem normalen Reel (Skill `elo-schedule-insta`).
 7d. **Bugfix-Story (nur auf Wunsch, ohne Reel):** `python3 _kit/story_bugfix.py <slug> "Was war falsch." "Was ist jetzt."` → `output/<slug>-story/story.png` und `story.jpg` (1080×1920). Feste Vorlage `_kit/story_bugfix.html` („Bug gefixt.“, Entwurf A, Chris 29.12.2026), nur die zwei Sätze wechseln, der Knopf „Danke fürs Melden!“ optional mit `--schluss`. Meldet das Skript „ZU LANG“, kürzere Sätze vorschlagen. Vorher prüfen, dass der Fix wirklich live ist und die Daten stimmen. Keine Namen von Meldern ohne Einwilligung.
-8. **Zurückschreiben.** Kit-Änderungen (Specs, `custom/`, neue Fixtures und Screens, Skripte, `overview.md`) in elo-socials committen und pushen (`git -c push.negotiate=true push`, Commit `<slug>: Kit`). Das Repo ist öffentlich: echte Spieler-IDs in Fixtures vorher durch Platzhalter ersetzen (`id-0001` …), keine Namen ohne Einwilligung, nichts aus `_kit/arbeit/` und `output/` committen (stehen in `.gitignore`). Ist Chris' Rechner verbunden, zusätzlich mit `device_commit_files` dorthin schreiben.
+8. **Zurückschreiben.** Kit-Änderungen (Specs, `custom/`, neue Fixtures und Screens, Skripte) in elo-socials committen und pushen (`git -c push.negotiate=true push`, Commit `<slug>: Kit`). Das Repo ist öffentlich: echte Spieler-IDs in Fixtures vorher durch Platzhalter ersetzen (`id-0001` …), keine Namen ohne Einwilligung, nichts aus `_kit/arbeit/` und `output/` committen (stehen in `.gitignore`). Ist Chris' Rechner verbunden, zusätzlich mit `device_commit_files` dorthin schreiben.
 9. **Abliefern.** Folien und Reel mit `SendUserFile` in den Chat schicken, die Beschreibung als Text im Chat mitliefern, kurz sagen, was zu sehen ist und was offen ist. Änderungswünsche im Chat einarbeiten und unter demselben Slug neu erzeugen.
 
 ## Live-Daten
