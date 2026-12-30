@@ -1,4 +1,179 @@
 {
+ "carousel": {
+  "deck": {
+   "thema": "Die Rangliste",
+   "schlagzeile": "Wo steht dein\nBadminton-Verein?",
+   "rot": "Badminton-Verein",
+   "teaser": "704 Vereine nach Spielstärke. Schätz, bevor du wischst.",
+   "bild": "vr-deck"
+  },
+  "end": {
+   "frage": "Welcher Platz seid ihr?",
+   "rot": "ihr",
+   "schick das": "deiner Vereinsgruppe"
+  },
+  "style": "panorama",
+  "source": "Stand 29.12.2026",
+  "scripts": [
+   "custom/chemie.js",
+   "custom/chemie-folien.js",
+   "custom/vereinsranking-folien.js"
+  ],
+  "slides": [
+   {
+    "type": "tabelle",
+    "title": "Das sind die *Top 10*",
+    "noMv": true,
+    "col": "Vereins-ELO",
+    "rowH": 66,
+    "rows": [
+     [
+      "1. BC Wipperfeld",
+      0,
+      "2965",
+      true
+     ],
+     [
+      "Saarbrücken-Bischmisheim",
+      0,
+      "2958",
+      false
+     ],
+     [
+      "SV Fun-Ball Dortelweil",
+      0,
+      "2951",
+      false
+     ],
+     [
+      "TV Refrath",
+      0,
+      "2794",
+      false
+     ],
+     [
+      "SC Union Lüdinghausen",
+      0,
+      "2782",
+      false
+     ],
+     [
+      "Blau-Weiss Wittorf-NMS",
+      0,
+      "2725",
+      false
+     ],
+     [
+      "Spvgg Sterkrade-Nord",
+      0,
+      "2671",
+      false
+     ],
+     [
+      "Neuhausen-Nymphenburg",
+      0,
+      "2630",
+      false
+     ],
+     [
+      "Gladbecker FC",
+      0,
+      "2628",
+      false
+     ],
+     [
+      "1. BC Beuel",
+      0,
+      "2624",
+      false
+     ]
+    ],
+    "cap": "Wie kommen diese Zahlen *zustande?*"
+   },
+   {
+    "type": "custom",
+    "name": "herleitung",
+    "title": "Es zählen nur\n*die Besten*",
+    "rows": [
+     [
+      "10",
+      "beste Herren\nim Einzel und im Doppel"
+     ],
+     [
+      "5",
+      "beste Damen\nim Einzel und im Doppel"
+     ],
+     [
+      "10",
+      "Beste im Mixed,\nDamen wie Herren"
+     ]
+    ],
+    "next": "Daraus der Schnitt.\n*Reicht das bei euch?*"
+   },
+   {
+    "type": "ladder",
+    "title": "So viel braucht ihr für die *Top 100*",
+    "rows": [
+     [
+      "500",
+      "1678",
+      false
+     ],
+     [
+      "350",
+      "1808",
+      false
+     ],
+     [
+      "200",
+      "1979",
+      false
+     ],
+     [
+      "100",
+      "2152",
+      true
+     ],
+     [
+      "50",
+      "2302",
+      false
+     ],
+     [
+      "10",
+      "2624",
+      false
+     ]
+    ],
+    "cap": "Vereins-ELO auf diesem Platz, bei 704 Vereinen.\n**Und wo steht ihr genau?**",
+    "gap": 44
+   },
+   {
+    "type": "selbst",
+    "title": "Euer Platz in\n*3 Schritten*",
+    "steps": [
+     {
+      "t": "Such deinen **Verein** auf **badminton-elo.de**",
+      "imgs": [
+       "screens/vr-kar-suche.png"
+      ]
+     },
+     {
+      "t": "Unter **Gesamt-ELO** steht euer **Rang**",
+      "imgs": [
+       "screens/vr-kar-rang.png"
+      ]
+     },
+     {
+      "t": "Tippe auf **Vereine** für die ganze Liste",
+      "imgs": [
+       "screens/vr-kar-reiter.png"
+      ]
+     }
+    ]
+   }
+  ]
+ },
  "reel": {
   "theme": "hell",
   "progress": true,
