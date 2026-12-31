@@ -44,86 +44,82 @@
       28
      ],
      [
-      4.2,
+      4.35,
       28
      ],
      [
-      4.5,
-      23
-     ],
-     [
-      6.2,
+      4.65,
       23
      ],
      [
       6.5,
+      23
+     ],
+     [
+      6.8,
       14
      ],
      [
-      7.55,
+      8.2,
       14
      ],
      [
-      7.85,
+      8.5,
       8
      ],
      [
-      8.85,
+      9.9,
       8
      ],
      [
-      10.0,
+      11.15,
       1
      ],
      [
-      17.15,
+      18.4,
       1
-     ],
-     [
-      21.35,
-      704
      ],
      [
       30,
-      704
+      1
      ]
     ],
     "halte": [
      {
       "von": 2.45,
-      "bis": 4.2,
+      "bis": 4.35,
       "stadt": "Berlin",
       "sub": "SV Berliner Brauereien"
      },
      {
-      "von": 4.5,
-      "bis": 6.2,
+      "von": 4.65,
+      "bis": 6.5,
       "stadt": "Hamburg",
       "sub": "SSW Hamburg"
      },
      {
-      "von": 6.5,
-      "bis": 7.55,
+      "von": 6.8,
+      "bis": 8.2,
       "stadt": "Köln",
       "sub": "1. CfB Köln"
      },
      {
-      "von": 7.85,
-      "bis": 8.85,
+      "von": 8.5,
+      "bis": 9.9,
       "stadt": "München",
       "sub": "Neuhausen-Nymphenburg"
      },
      {
-      "von": 8.85,
-      "bis": 10.0,
+      "von": 9.9,
+      "bis": 11.15,
       "stadt": "Das Dorf",
       "sub": "1.600 Einwohner",
       "platz": "?",
       "hl": true
      },
      {
-      "von": 10.0,
-      "bis": 12.95,
+      "von": 11.15,
+      "bis": 14.2,
       "stadt": "1. BC Wipperfeld",
       "size": 66,
       "sub": "Dorf mit 1.600 Einwohnern",
@@ -131,8 +127,8 @@
       "puls": 0.09
      },
      {
-      "von": 12.95,
-      "bis": 17.15,
+      "von": 14.2,
+      "bis": 20.5,
       "stadt": "1. BC Wipperfeld",
       "size": 66,
       "sub": "Dorf aus dem Bergischen Land",
@@ -140,7 +136,7 @@
       "puls": 0.04
      }
     ],
-    "dur": 19.25,
+    "dur": 20.3,
     "titel": [
      [
       0,
@@ -151,44 +147,46 @@
       "So gut ist der *beste*\n*Verein* aus …"
      ],
      [
-      8.85,
+      9.9,
       "Und das *Dorf*\nmit 1.600 Einwohnern?"
      ],
      [
-      10.0,
+      11.15,
       "Das Dorf schlägt\n*vier Großstädte*."
-     ],
-     [
-      17.15,
-      "704 Vereine.\nWo steht *deiner*?"
      ]
     ],
     "geheim": [
      1,
-     10.0
+     11.15
     ],
     "fakten": {
-     "von": 14.8,
-     "bis": 17.15,
+     "von": 16.05,
+     "bis": 21,
      "rows": [
       [
-       14.8,
+       16.05,
        "Deutscher Meister *2022*"
       ],
       [
-       15.9,
+       18.2,
        "*5* Mannschaften\nplus Jugendteams"
       ]
      ]
     }
    },
    {
+    "type": "custom",
+    "script": "custom/rechnung.js",
+    "name": "vr-rechnung",
+    "dur": 9.2
+   },
+   {
     "type": "outro",
-    "headline": "Schick das einem *Großstädter.*",
-    "path": "Und wo steht *dein* Verein?",
-    "pathSize": 62,
-    "cta": "Finde ihn – Link in Bio",
-    "dur": 3.6
+    "headline": "Welchen Platz *habt ihr?*",
+    "path": "Schick das deiner *Vereinsgruppe.*",
+    "pathSize": 58,
+    "cta": "Link in Bio",
+    "dur": 3.2
    }
   ],
   "sprechtext": [
@@ -205,36 +203,48 @@
     "Berlin: Platz achtundzwanzig."
    ],
    [
-    6.8,
+    7.2,
     "Hamburg: dreiundzwanzig."
    ],
    [
-    8.8,
+    9.1,
     "Köln: vierzehn."
    ],
    [
-    10.15,
+    10.8,
     "München: acht."
    ],
    [
-    11.3,
+    12.34,
     "Und das Dorf?"
    ],
    [
-    12.3,
+    13.35,
     "Platz eins: der erste BC Wipperfeld."
    ],
    [
-    15.25,
+    16.55,
     "Ein Dorf aus dem Bergischen Land, Deutscher Meister zweitausendzweiundzwanzig."
    ],
    [
-    19.6,
-    "Und wo steht dein Verein?"
+    20.85,
+    "Fünf Mannschaften plus Jugendteams."
    ],
    [
-    21.6,
-    "Schick das einem Großstädter. Und dein Verein? Link in Bio."
+    22.95,
+    "Aber wie rechnen wir das?"
+   ],
+   [
+    24.62,
+    "Zehn Herren, fünf Damen, im Mixed die besten zehn."
+   ],
+   [
+    28.2,
+    "So zählt nicht nur, wer die besten Stars hat, sondern auch die Tiefe!"
+   ],
+   [
+    31.95,
+    "Welchen Platz habt ihr? Schick das deiner Vereinsgruppe."
    ]
   ],
   "sfx": [
@@ -272,144 +282,160 @@
    ],
    [
     "tap",
-    6.8,
+    7.2,
     2
    ],
    [
     "tap",
-    8.8,
+    9.1,
     3
    ],
    [
     "tap",
-    10.15,
+    10.8,
     4
    ],
    [
     "pop",
-    11.15
+    12.2
    ],
    [
     "tap",
-    12.3,
+    13.45,
     5
    ],
    [
     "tap_soft",
-    15.25,
+    16.5,
     2
    ],
    [
     "tap",
-    17.1,
+    18.35,
     3
    ],
    [
     "tap",
-    18.2,
+    20.5,
     4
    ],
    [
-    "ticks",
-    19.75,
-    21.35
+    "whoosh",
+    22.5,
+    0.1
+   ],
+   [
+    "tap",
+    24.5,
+    1
+   ],
+   [
+    "tap",
+    25.3,
+    2
+   ],
+   [
+    "tap",
+    26.4,
+    3
+   ],
+   [
+    "tap",
+    27.7,
+    4
    ],
    [
     "whoosh",
-    21.45,
+    31.7,
     0.1
    ],
    [
     "end",
-    21.95,
+    32.2,
     69
    ],
    [
     "cta",
-    22.25
+    32.5
    ]
   ],
   "stimme": [
    [
     0,
-    2.47,
+    2.68,
     0.1,
     1.06
    ],
    [
-    2.91,
-    4.65,
+    2.88,
+    4.84,
     2.7
    ],
    [
-    5.12,
+    5.04,
     7.2,
-    4.75,
-    1.04
+    4.75
    ],
    [
     7.6,
-    9.31,
-    6.8
+    9.28,
+    7.2
    ],
    [
-    9.75,
-    11.03,
-    8.8
+    9.68,
+    11.12,
+    9.1
    ],
    [
-    11.41,
-    12.67,
-    10.12,
-    1.06
+    11.24,
+    12.6,
+    10.8
    ],
    [
-    13.03,
-    13.75,
-    11.4
+    12.8,
+    13.68,
+    12.34
    ],
    [
-    14.13,
-    15.09,
-    12.3
+    13.84,
+    17.28,
+    13.35,
+    1.1
    ],
    [
-    15.27,
-    17.33,
-    13.25,
-    1.06
+    17.44,
+    22.08,
+    16.55,
+    1.12
    ],
    [
-    17.62,
-    19.31,
-    15.25,
+    22.2,
+    24.4,
+    20.85,
+    1.1
+   ],
+   [
+    24.56,
+    26.12,
+    22.95
+   ],
+   [
+    26.32,
+    30.12,
+    24.62,
+    1.1
+   ],
+   [
+    30.24,
+    34.04,
+    28.2,
     1.08
    ],
    [
-    19.64,
-    22.11,
-    17.1,
+    34.24,
+    37.44,
+    31.95,
     1.08
-   ],
-   [
-    22.55,
-    23.99,
-    19.6
-   ],
-   [
-    24.27,
-    25.74,
-    21.6
-   ],
-   [
-    26.11,
-    26.92,
-    23.17
-   ],
-   [
-    27.25,
-    28.05,
-    24.07
    ]
   ]
  }
