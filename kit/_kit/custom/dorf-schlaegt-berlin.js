@@ -93,11 +93,11 @@ document.write('<script src="custom/vereinsranking-daten.js"><\/script>');
   C['dorf-frage'] = s => {
     const el = mk(`<h1 class="bc" style="margin:0;font-size:${s.titelSize || 84}px;line-height:.98;white-space:nowrap;transform-origin:left center">${md(s.titel)}</h1>
       <div style="margin:44px ${s.rand}px 40px 0;height:200px;border-radius:24px;background:${RED};color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 34px;box-shadow:0 24px 60px rgba(0,0,55,.22)"><div><div class="bc" style="font-size:66px;line-height:1">${esc(s.verein)}</div><div style="margin-top:12px;font-size:38px;font-weight:600">${esc(s.sub)}</div></div><div class="bc" style="display:flex;align-items:baseline;gap:14px"><span style="font-size:52px">Platz</span><span style="font-size:132px;line-height:1">1</span></div></div>
-      ${s.fakten.map(x => `<div class="fa" style="display:flex;align-items:stretch;gap:28px;margin-bottom:30px"><span style="flex:none;width:14px;border-radius:7px;background:${RED}"></span><b class="bc" style="font-size:68px;line-height:1.02;padding:4px 0;white-space:nowrap">${md(x[1])}</b></div>`).join('')}`);
+      ${s.fakten.map(x => `<div class="fa" style="display:flex;align-items:stretch;gap:28px;margin-bottom:30px"><span style="flex:none;width:14px;border-radius:7px;background:${RED}"></span><b class="bc" style="font-size:68px;line-height:1.02;padding:4px 0;white-space:nowrap;position:relative"><i class="fq" style="position:absolute;left:0;top:50%;transform:translateY(-50%);font-style:normal;color:${RED}">?</i><span class="ft" style="display:block">${md(x[1])}</span></b></div>`).join('')}`);
     const h = el.querySelector('h1'), fa = [...el.querySelectorAll('.fa')];
     return {el, dur: s.dur, tick: t => {
       h.style.transform = `scale(${0.94 + 0.06 * ELO.back(P(t, 0, 0.4))})`;
-      fa.forEach((x, i) => { const v = ELO.out(P(t, s.fakten[i][0], s.fakten[i][0] + 0.35)); x.style.opacity = v; x.style.transform = `translateX(${(1 - v) * 40}px)`; });
+      fa.forEach((x, i) => { const v = ELO.out(P(t, s.fakten[i][0], s.fakten[i][0] + 0.35)), e = ELO.out(P(t, 0.25 + i * 0.18, 0.5 + i * 0.18)), f = x.querySelector('.ft'); x.style.opacity = e; x.style.transform = `translateY(${(1 - e) * 24}px)`; f.style.opacity = v; f.style.transform = `translateX(${(1 - v) * 40}px)`; x.querySelector('.fq').style.opacity = t < s.fakten[i][0] ? 1 : 0; });
     }};
   };
 
@@ -112,6 +112,19 @@ document.write('<script src="custom/vereinsranking-daten.js"><\/script>');
         z.querySelector('.fill').style.opacity = f; z.style.transform = `scale(${pz})`; z.querySelector('.tx').style.color = f > 0.5 ? '#fff' : NAVY;
         z.querySelector('.n').textContent = n; });
     }); }};
+  };
+
+  // dorf-duell: zwei Vereine nebeneinander. vereine [{logo, name, platz}], reihen [{label, ab, werte: [a, b], sieger, siegAb}]; Logos und Plaetze stehen ab dem ersten Bild
+  C['dorf-duell'] = s => {
+    const F = [RED, NAVY], el = mk(`<h1 class="bc" style="margin:0 0 26px;font-size:104px;line-height:.98"><span style="font-size:${s.titelSize}px;white-space:nowrap">${md(s.titel)}</span><br><span class="t2" style="display:inline-block;transform-origin:left center">${md(s.antwort)}</span></h1>
+      <div style="margin-right:${s.rand}px"><div style="display:flex;gap:20px">${s.vereine.map((v, i) => `<div class="ve" style="flex:1;min-width:0;height:366px;box-sizing:border-box;border:4px solid var(--line);border-radius:24px;background:#fff;display:flex;flex-direction:column;align-items:center;padding:18px 12px 12px;text-align:center"><div style="height:150px;display:flex;align-items:center"><img src="${v.logo}" style="max-width:330px;max-height:150px;display:block"></div><div style="height:88px;margin-top:10px;display:flex;align-items:center;font-size:34px;line-height:1.15;font-weight:600">${md(v.name)}</div><div class="bc" style="font-size:74px;line-height:1;color:${F[i]}">Platz ${v.platz}</div></div>`).join('')}</div>
+      ${s.reihen.map(g => `<div class="g" style="margin-top:20px"><div class="bc" style="font-size:44px;line-height:1;margin-bottom:10px">${md(g.label)}</div><div style="display:flex;gap:20px">${g.werte.map((w, i) => `<div class="z bc" style="flex:1;height:100px;box-sizing:border-box;border:4px solid ${F[i]};border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:80px;font-weight:700;color:${F[i]}">${w}</div>`).join('')}</div></div>`).join('')}</div>`);
+    const gs = [...el.querySelectorAll('.g')], t2 = el.querySelector('.t2');
+    return {el, dur: s.dur, tick: t => {
+      t2.style.opacity = P(t, s.antwortAb, s.antwortAb + 0.12); t2.style.transform = `scale(${0.8 + 0.2 * ELO.back(P(t, s.antwortAb, s.antwortAb + 0.35))})`;
+      gs.forEach((g, i) => { const G = s.reihen[i], a = ELO.out(P(t, G.ab, G.ab + 0.3)); g.style.opacity = a; g.style.transform = `translateY(${(1 - a) * 30}px)`;
+        [...g.querySelectorAll('.z')].forEach((z, j) => { const w = j === G.sieger && t >= G.siegAb; z.style.background = w ? F[j] : 'transparent'; z.style.color = w ? '#fff' : F[j]; z.style.transform = `scale(${w ? 1 + 0.05 * Math.sin(Math.PI * P(t, G.siegAb, G.siegAb + 0.3)) : 1})`; }); });
+    }};
   };
 
   // dorf-klick: echte Website: Verein eintippen, Finden, Vereinsseite mit Rang; danach Weiterschicken und Knopf
